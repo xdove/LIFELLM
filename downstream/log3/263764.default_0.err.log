@@ -1,0 +1,129 @@
+Loading libs/nccl/2.17.1-1_cuda11.0
+  ERROR: Module cannot be loaded due to a conflict.
+    HINT: Might try "module unload libs/nccl" first.
+W0802 10:34:33.441000 70371207041280 torch/distributed/run.py:779] 
+W0802 10:34:33.441000 70371207041280 torch/distributed/run.py:779] *****************************************
+W0802 10:34:33.441000 70371207041280 torch/distributed/run.py:779] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0802 10:34:33.441000 70371207041280 torch/distributed/run.py:779] *****************************************
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/ops/selective_scan_interface.py:164: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  def forward(ctx, xz, conv1d_weight, conv1d_bias, x_proj_weight, delta_proj_weight,
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/ops/selective_scan_interface.py:164: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  def forward(ctx, xz, conv1d_weight, conv1d_bias, x_proj_weight, delta_proj_weight,
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/ops/selective_scan_interface.py:164: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  def forward(ctx, xz, conv1d_weight, conv1d_bias, x_proj_weight, delta_proj_weight,
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/ops/selective_scan_interface.py:164: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  def forward(ctx, xz, conv1d_weight, conv1d_bias, x_proj_weight, delta_proj_weight,
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/ops/selective_scan_interface.py:240: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, dout):
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/ops/selective_scan_interface.py:240: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, dout):
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/ops/selective_scan_interface.py:240: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, dout):
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/ops/selective_scan_interface.py:240: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, dout):
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/ops/triton/layer_norm.py:986: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  def forward(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/ops/triton/layer_norm.py:986: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  def forward(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/ops/triton/layer_norm.py:986: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  def forward(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/ops/triton/layer_norm.py:986: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  def forward(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/ops/triton/layer_norm.py:1045: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, dout, *args):
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/ops/triton/layer_norm.py:1045: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, dout, *args):
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/ops/triton/layer_norm.py:1045: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, dout, *args):
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/ops/triton/layer_norm.py:1045: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, dout, *args):
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/distributed/tensor_parallel.py:26: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  def forward(ctx, x, weight, bias, process_group=None, sequence_parallel=True):
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/distributed/tensor_parallel.py:26: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  def forward(ctx, x, weight, bias, process_group=None, sequence_parallel=True):
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/distributed/tensor_parallel.py:26: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  def forward(ctx, x, weight, bias, process_group=None, sequence_parallel=True):
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/distributed/tensor_parallel.py:26: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  def forward(ctx, x, weight, bias, process_group=None, sequence_parallel=True):
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/distributed/tensor_parallel.py:62: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, grad_output):
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/distributed/tensor_parallel.py:62: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, grad_output):
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/distributed/tensor_parallel.py:62: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, grad_output):
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/distributed/tensor_parallel.py:62: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, grad_output):
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/ops/triton/ssd_combined.py:758: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  def forward(ctx, zxbcdt, conv1d_weight, conv1d_bias, dt_bias, A, D, chunk_size, initial_states=None, seq_idx=None, dt_limit=(0.0, float("inf")), return_final_states=False, activation="silu",
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/ops/triton/ssd_combined.py:758: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  def forward(ctx, zxbcdt, conv1d_weight, conv1d_bias, dt_bias, A, D, chunk_size, initial_states=None, seq_idx=None, dt_limit=(0.0, float("inf")), return_final_states=False, activation="silu",
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/ops/triton/ssd_combined.py:758: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  def forward(ctx, zxbcdt, conv1d_weight, conv1d_bias, dt_bias, A, D, chunk_size, initial_states=None, seq_idx=None, dt_limit=(0.0, float("inf")), return_final_states=False, activation="silu",
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/ops/triton/ssd_combined.py:836: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, dout, *args):
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/ops/triton/ssd_combined.py:836: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, dout, *args):
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/ops/triton/ssd_combined.py:836: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, dout, *args):
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/ops/triton/ssd_combined.py:758: FutureWarning: `torch.cuda.amp.custom_fwd(args...)` is deprecated. Please use `torch.amp.custom_fwd(args..., device_type='cuda')` instead.
+  def forward(ctx, zxbcdt, conv1d_weight, conv1d_bias, dt_bias, A, D, chunk_size, initial_states=None, seq_idx=None, dt_limit=(0.0, float("inf")), return_final_states=False, activation="silu",
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/mamba_ssm/ops/triton/ssd_combined.py:836: FutureWarning: `torch.cuda.amp.custom_bwd(args...)` is deprecated. Please use `torch.amp.custom_bwd(args..., device_type='cuda')` instead.
+  def backward(ctx, dout, *args):
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/training_args.py:1575: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/training_args.py:1575: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/training_args.py:1575: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/training_args.py:1575: FutureWarning: `evaluation_strategy` is deprecated and will be removed in version 4.46 of 🤗 Transformers. Use `eval_strategy` instead
+  warnings.warn(
+[INFO|modeling_utils.py:3950] 2025-08-02 10:34:45,634 >> loading weights file /home/share/huadjyin/home/baiyong01/repo/genomix/model/clm/integrated/512X1024/checkpoint-6000/pytorch_model.bin
+[INFO|configuration_utils.py:1140] 2025-08-02 10:34:45,993 >> Generate config GenerationConfig {
+  "bos_token_id": 5,
+  "eos_token_id": 6,
+  "pad_token_id": 6
+}
+
+[INFO|modeling_utils.py:4849] 2025-08-02 10:34:46,620 >> All model checkpoint weights were used when initializing GenoMixForCausalLM.
+
+[INFO|modeling_utils.py:4857] 2025-08-02 10:34:46,621 >> All the weights of GenoMixForCausalLM were initialized from the model checkpoint at /home/share/huadjyin/home/baiyong01/repo/genomix/model/clm/integrated/512X1024/checkpoint-6000.
+If your task is similar to the task the model of the checkpoint was trained on, you can already use GenoMixForCausalLM for predictions without further training.
+[INFO|configuration_utils.py:1093] 2025-08-02 10:34:46,630 >> loading configuration file /home/share/huadjyin/home/baiyong01/repo/genomix/model/clm/integrated/512X1024/checkpoint-6000/generation_config.json
+[INFO|configuration_utils.py:1140] 2025-08-02 10:34:46,631 >> Generate config GenerationConfig {
+  "bos_token_id": 5,
+  "eos_token_id": 6,
+  "pad_token_id": 6
+}
+
+/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_variant_gpn_causal.py:307: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_input_ids = torch.tensor(mask_input_ids, dtype=torch.long)
+/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_variant_gpn_causal.py:307: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_input_ids = torch.tensor(mask_input_ids, dtype=torch.long)
+/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_variant_gpn_causal.py:307: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_input_ids = torch.tensor(mask_input_ids, dtype=torch.long)
+/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_variant_gpn_causal.py:307: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_input_ids = torch.tensor(mask_input_ids, dtype=torch.long)
+/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_variant_gpn_causal.py:307: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_input_ids = torch.tensor(mask_input_ids, dtype=torch.long)
+/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_variant_gpn_causal.py:307: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_input_ids = torch.tensor(mask_input_ids, dtype=torch.long)
+/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_variant_gpn_causal.py:307: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_input_ids = torch.tensor(mask_input_ids, dtype=torch.long)
+/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_variant_gpn_causal.py:307: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_input_ids = torch.tensor(mask_input_ids, dtype=torch.long)
+/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_variant_gpn_causal.py:307: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_input_ids = torch.tensor(mask_input_ids, dtype=torch.long)
+/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_variant_gpn_causal.py:307: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_input_ids = torch.tensor(mask_input_ids, dtype=torch.long)
+/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_variant_gpn_causal.py:307: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_input_ids = torch.tensor(mask_input_ids, dtype=torch.long)
+/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_variant_gpn_causal.py:307: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_input_ids = torch.tensor(mask_input_ids, dtype=torch.long)
+/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_variant_gpn_causal.py:307: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_input_ids = torch.tensor(mask_input_ids, dtype=torch.long)
+/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_variant_gpn_causal.py:307: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_input_ids = torch.tensor(mask_input_ids, dtype=torch.long)
+/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_variant_gpn_causal.py:307: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_input_ids = torch.tensor(mask_input_ids, dtype=torch.long)
+/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_variant_gpn_causal.py:307: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask_input_ids = torch.tensor(mask_input_ids, dtype=torch.long)

@@ -1,0 +1,2407 @@
+/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_multi_node_launch_finetune.sh: line 26: tmp/CCS_ALLOC_FILE: No such file or directory
+gcc-12.2.0 loaded successful
+cuda-11.8.0 loaded successful
+[INFO|configuration_utils.py:1140] 2025-03-01 00:37:21,564 >> Generate config GenerationConfig {
+  "bos_token_id": 5,
+  "eos_token_id": 6,
+  "pad_token_id": 9
+}
+
+[INFO|trainer.py:684] 2025-03-01 00:37:27,646 >> max_steps is given, it will override any value given in num_train_epochs
+[INFO|trainer.py:734] 2025-03-01 00:37:27,646 >> Using auto half precision backend
+[INFO|trainer.py:2362] 2025-03-01 00:37:29,569 >> ***** Running training *****
+[INFO|trainer.py:2363] 2025-03-01 00:37:29,569 >>   Num examples = 24,000
+[INFO|trainer.py:2364] 2025-03-01 00:37:29,569 >>   Num Epochs = 33,334
+[INFO|trainer.py:2365] 2025-03-01 00:37:29,569 >>   Instantaneous batch size per device = 1
+[INFO|trainer.py:2368] 2025-03-01 00:37:29,569 >>   Total train batch size (w. parallel, distributed & accumulation) = 40
+[INFO|trainer.py:2369] 2025-03-01 00:37:29,569 >>   Gradient Accumulation steps = 10
+[INFO|trainer.py:2370] 2025-03-01 00:37:29,570 >>   Total optimization steps = 20,000,000
+[INFO|trainer.py:2371] 2025-03-01 00:37:29,576 >>   Number of trainable parameters = 1,008,642
+[INFO|trainer.py:4203] 2025-03-01 00:44:54,089 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 00:44:54,091 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 00:44:54,091 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 00:52:00,052 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 00:52:00,052 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 00:52:00,052 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 00:59:05,690 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 00:59:05,690 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 00:59:05,690 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 01:06:09,422 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 01:06:09,422 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 01:06:09,422 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 01:13:23,338 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 01:13:23,338 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 01:13:23,338 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 01:20:31,913 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 01:20:31,913 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 01:20:31,913 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 01:27:38,853 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 01:27:38,853 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 01:27:38,853 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 01:34:47,736 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 01:34:47,736 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 01:34:47,736 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 01:41:56,763 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 01:41:56,763 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 01:41:56,763 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 01:49:01,294 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 01:49:01,294 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 01:49:01,294 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-01 01:51:21,332 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 01:51:21,377 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 01:51:21,455 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 01:51:21,458 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-01 01:51:21,460 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-01 01:51:21,463 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-500/special_tokens_map.json
+[INFO|trainer.py:4203] 2025-03-01 01:56:11,533 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 01:56:11,533 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 01:56:11,533 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 02:03:24,415 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 02:03:24,415 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 02:03:24,415 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 02:10:32,673 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 02:10:32,673 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 02:10:32,673 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 02:17:40,935 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 02:17:40,935 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 02:17:40,935 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 02:24:51,368 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 02:24:51,368 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 02:24:51,368 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 02:32:00,244 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 02:32:00,245 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 02:32:00,245 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 02:39:09,274 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 02:39:09,274 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 02:39:09,274 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 02:46:18,253 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 02:46:18,253 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 02:46:18,253 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 02:53:26,683 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 02:53:26,683 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 02:53:26,683 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 03:00:37,035 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 03:00:37,035 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 03:00:37,035 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-01 03:02:58,516 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 03:02:58,572 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 03:02:58,596 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-01 03:02:58,598 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-1000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-01 03:02:58,601 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-1000/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-01 03:02:58,608 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:4203] 2025-03-01 03:07:42,860 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 03:07:42,860 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 03:07:42,860 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 03:14:50,126 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 03:14:50,128 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 03:14:50,129 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 03:22:01,435 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 03:22:01,435 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 03:22:01,435 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 03:29:11,825 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 03:29:11,825 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 03:29:11,825 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 03:36:15,611 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 03:36:15,611 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 03:36:15,611 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 03:43:20,381 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 03:43:20,381 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 03:43:20,381 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 03:50:31,945 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 03:50:31,945 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 03:50:31,945 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 03:57:38,582 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 03:57:38,583 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 03:57:38,583 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 04:04:41,491 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 04:04:41,491 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 04:04:41,491 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 04:11:44,972 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 04:11:44,972 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 04:11:44,972 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-01 04:14:06,629 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-01 04:14:06,632 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-1500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-01 04:14:06,634 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-1500/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-01 04:14:06,644 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 04:14:06,644 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 04:14:06,895 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:4203] 2025-03-01 04:18:49,719 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 04:18:49,719 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 04:18:49,719 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 04:25:53,324 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 04:25:53,324 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 04:25:53,324 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 04:32:55,206 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 04:32:55,206 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 04:32:55,206 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 04:40:04,450 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 04:40:04,450 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 04:40:04,450 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 04:47:09,022 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 04:47:09,022 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 04:47:09,022 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 04:54:11,619 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 04:54:11,619 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 04:54:11,619 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 05:01:24,106 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 05:01:24,107 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 05:01:24,107 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 05:08:30,393 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 05:08:30,394 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 05:08:30,394 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 05:15:34,264 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 05:15:34,264 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 05:15:34,264 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 05:22:36,320 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 05:22:36,320 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 05:22:36,320 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-01 05:24:54,934 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-01 05:24:54,937 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-2000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-01 05:24:54,940 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-2000/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-01 05:24:54,947 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 05:24:54,971 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 05:24:55,012 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-01 05:24:55,287 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-500] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-01 05:29:43,347 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 05:29:43,347 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 05:29:43,347 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 05:36:45,995 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 05:36:45,995 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 05:36:45,995 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 05:43:50,388 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 05:43:50,388 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 05:43:50,388 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 05:50:50,952 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 05:50:50,953 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 05:50:50,953 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 05:57:54,377 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 05:57:54,377 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 05:57:54,377 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 06:05:05,717 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 06:05:05,717 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 06:05:05,717 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 06:12:11,862 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 06:12:11,863 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 06:12:11,863 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 06:19:14,444 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 06:19:14,446 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 06:19:14,446 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 06:26:23,412 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 06:26:23,413 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 06:26:23,413 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 06:33:32,301 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 06:33:32,301 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 06:33:32,301 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-01 06:35:54,815 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 06:35:54,877 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 06:35:54,882 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-01 06:35:54,884 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-2500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-01 06:35:54,886 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-2500/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-01 06:35:54,918 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-01 06:35:54,976 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-1000] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-01 06:40:39,698 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 06:40:39,698 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 06:40:39,698 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 06:47:44,003 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 06:47:44,003 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 06:47:44,003 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 06:54:53,696 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 06:54:53,697 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 06:54:53,697 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 07:01:58,181 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 07:01:58,181 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 07:01:58,181 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 07:09:00,890 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 07:09:00,890 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 07:09:00,890 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 07:16:06,929 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 07:16:06,930 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 07:16:06,930 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 07:23:12,590 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 07:23:12,590 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 07:23:12,590 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 07:30:19,701 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 07:30:19,702 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 07:30:19,702 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 07:37:28,500 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 07:37:28,500 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 07:37:28,500 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 07:44:32,310 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 07:44:32,310 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 07:44:32,310 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-01 07:46:49,760 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 07:46:49,776 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-01 07:46:49,779 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-3000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-01 07:46:49,781 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-3000/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-01 07:46:49,808 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 07:46:49,850 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-01 07:46:49,864 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-1500] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-01 07:51:32,586 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 07:51:32,586 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 07:51:32,586 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 07:58:39,381 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 07:58:39,382 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 07:58:39,382 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 08:05:41,571 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 08:05:41,571 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 08:05:41,572 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 08:12:47,221 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 08:12:47,221 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 08:12:47,221 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 08:19:54,117 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 08:19:54,117 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 08:19:54,117 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 08:27:03,476 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 08:27:03,477 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 08:27:03,477 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 08:34:12,951 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 08:34:12,951 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 08:34:12,951 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 08:41:16,060 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 08:41:16,060 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 08:41:16,060 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 08:48:21,705 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 08:48:21,705 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 08:48:21,706 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 08:55:29,325 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 08:55:29,325 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 08:55:29,325 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-01 08:57:55,561 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 08:57:55,637 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-01 08:57:55,640 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-3500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-01 08:57:55,642 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-3500/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-01 08:57:55,684 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 08:57:55,690 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-01 08:57:55,785 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-2000] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-01 09:02:39,453 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 09:02:39,453 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 09:02:39,453 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 09:09:44,796 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 09:09:44,796 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 09:09:44,796 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 09:16:48,238 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 09:16:48,238 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 09:16:48,238 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 09:23:56,867 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 09:23:56,867 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 09:23:56,867 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 09:31:04,718 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 09:31:04,719 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 09:31:04,719 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 09:38:09,964 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 09:38:09,964 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 09:38:09,964 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 09:45:15,031 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 09:45:15,032 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 09:45:15,032 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 09:52:17,816 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 09:52:17,816 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 09:52:17,816 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 09:59:20,271 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 09:59:20,271 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 09:59:20,271 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 10:06:20,299 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 10:06:20,299 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 10:06:20,299 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-01 10:08:39,677 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 10:08:39,717 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-01 10:08:39,719 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-4000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-01 10:08:39,722 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-4000/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-01 10:08:39,793 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-01 10:08:39,812 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-2500] due to args.save_total_limit
+[WARNING|trainer.py:796] 2025-03-01 10:08:39,844 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:4203] 2025-03-01 10:13:25,121 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 10:13:25,121 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 10:13:25,121 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 10:20:32,209 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 10:20:32,209 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 10:20:32,210 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 10:27:40,710 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 10:27:40,711 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 10:27:40,711 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 10:34:48,660 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 10:34:48,661 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 10:34:48,661 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 10:41:58,251 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 10:41:58,252 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 10:41:58,252 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 10:49:04,449 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 10:49:04,449 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 10:49:04,449 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 10:56:11,305 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 10:56:11,305 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 10:56:11,305 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 11:03:18,364 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 11:03:18,366 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 11:03:18,366 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 11:10:20,027 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 11:10:20,029 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 11:10:20,029 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 11:17:29,520 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 11:17:29,521 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 11:17:29,521 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-01 11:19:50,629 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 11:19:50,682 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-01 11:19:50,685 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-4500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-01 11:19:50,687 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-4500/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-01 11:19:50,718 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 11:19:50,752 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-01 11:19:50,772 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-3000] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-01 11:24:35,613 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 11:24:35,613 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 11:24:35,613 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 11:31:43,135 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 11:31:43,135 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 11:31:43,135 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 11:38:51,190 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 11:38:51,190 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 11:38:51,190 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 11:45:53,561 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 11:45:53,561 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 11:45:53,562 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 11:53:00,160 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 11:53:00,160 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 11:53:00,160 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 12:00:05,451 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 12:00:05,452 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 12:00:05,452 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 12:07:11,143 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 12:07:11,143 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 12:07:11,143 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 12:14:20,607 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 12:14:20,607 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 12:14:20,607 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 12:21:27,918 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 12:21:27,918 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 12:21:27,918 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 12:28:38,223 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 12:28:38,223 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 12:28:38,223 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-01 12:30:57,670 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-01 12:30:57,673 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-5000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-01 12:30:57,679 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-5000/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-01 12:30:57,704 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 12:30:57,757 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-01 12:30:57,782 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-3500] due to args.save_total_limit
+[WARNING|trainer.py:796] 2025-03-01 12:30:57,789 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:4203] 2025-03-01 12:35:43,882 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 12:35:43,882 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 12:35:43,882 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 12:42:49,464 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 12:42:49,464 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 12:42:49,464 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 12:49:53,962 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 12:49:53,962 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 12:49:53,962 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 12:56:56,012 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 12:56:56,015 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 12:56:56,015 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 13:04:03,258 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 13:04:03,258 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 13:04:03,258 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 13:11:08,140 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 13:11:08,140 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 13:11:08,140 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 13:18:13,300 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 13:18:13,300 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 13:18:13,300 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 13:25:17,237 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 13:25:17,237 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 13:25:17,237 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 13:32:25,890 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 13:32:25,890 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 13:32:25,890 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 13:39:31,383 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 13:39:31,384 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 13:39:31,384 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-01 13:41:49,767 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-01 13:41:49,770 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-5500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-01 13:41:49,774 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-5500/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-01 13:41:49,839 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 13:41:49,847 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 13:41:49,854 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-01 13:41:49,965 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-4000] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-01 13:46:36,344 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 13:46:36,344 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 13:46:36,344 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 13:53:41,680 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 13:53:41,680 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 13:53:41,680 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 14:00:46,339 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 14:00:46,339 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 14:00:46,339 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 14:07:48,604 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 14:07:48,604 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 14:07:48,604 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 14:14:51,169 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 14:14:51,170 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 14:14:51,170 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 14:21:52,319 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 14:21:52,319 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 14:21:52,321 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 14:28:57,264 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 14:28:57,264 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 14:28:57,264 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 14:36:01,937 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 14:36:01,937 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 14:36:01,937 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 14:43:05,640 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 14:43:05,640 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 14:43:05,640 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 14:50:09,849 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 14:50:09,849 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 14:50:09,849 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-01 14:52:27,155 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-01 14:52:27,157 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-6000/tokenizer_config.json
+[WARNING|trainer.py:796] 2025-03-01 14:52:27,161 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 14:52:27,163 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 14:52:27,163 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2494] 2025-03-01 14:52:27,164 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-6000/special_tokens_map.json
+[INFO|trainer.py:3979] 2025-03-01 14:52:27,287 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-4500] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-01 14:57:14,442 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 14:57:14,442 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 14:57:14,442 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 15:04:21,117 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 15:04:21,117 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 15:04:21,117 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 15:11:22,683 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 15:11:22,683 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 15:11:22,683 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 15:18:25,959 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 15:18:25,959 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 15:18:25,959 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 15:25:28,977 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 15:25:28,977 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 15:25:28,977 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 15:32:29,708 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 15:32:29,708 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 15:32:29,708 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 15:39:38,319 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 15:39:38,319 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 15:39:38,319 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 15:46:49,892 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 15:46:49,892 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 15:46:49,892 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 15:53:51,225 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 15:53:51,225 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 15:53:51,225 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 16:01:02,067 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 16:01:02,067 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 16:01:02,067 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-01 16:03:24,878 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-01 16:03:24,880 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-6500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-01 16:03:24,882 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-6500/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-01 16:03:24,909 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 16:03:24,949 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-01 16:03:24,972 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-5000] due to args.save_total_limit
+[WARNING|trainer.py:796] 2025-03-01 16:03:25,010 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:4203] 2025-03-01 16:08:12,336 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 16:08:12,336 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 16:08:12,337 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 16:15:22,369 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 16:15:22,370 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 16:15:22,370 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 16:22:30,394 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 16:22:30,394 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 16:22:30,394 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 16:29:38,147 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 16:29:38,148 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 16:29:38,148 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 16:36:40,890 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 16:36:40,891 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 16:36:40,891 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 16:43:52,178 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 16:43:52,178 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 16:43:52,178 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 16:50:58,647 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 16:50:58,647 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 16:50:58,647 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 16:58:09,720 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 16:58:09,720 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 16:58:09,720 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 17:05:19,212 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 17:05:19,212 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 17:05:19,212 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 17:12:30,045 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 17:12:30,045 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 17:12:30,045 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-01 17:14:57,068 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 17:14:57,097 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 17:14:57,151 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-01 17:14:57,153 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-7000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-01 17:14:57,156 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-7000/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-01 17:14:57,176 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-01 17:14:57,249 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-5500] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-01 17:19:45,241 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 17:19:45,241 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 17:19:45,241 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 17:26:55,078 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 17:26:55,078 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 17:26:55,078 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 17:34:04,054 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 17:34:04,054 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 17:34:04,054 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 17:41:10,048 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 17:41:10,048 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 17:41:10,048 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 17:48:21,778 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 17:48:21,779 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 17:48:21,779 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 17:55:28,793 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 17:55:28,794 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 17:55:28,794 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 18:02:35,949 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 18:02:35,949 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 18:02:35,949 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 18:09:46,176 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 18:09:46,177 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 18:09:46,177 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 18:16:48,803 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 18:16:48,803 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 18:16:48,803 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 18:23:51,509 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 18:23:51,509 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 18:23:51,509 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-01 18:26:10,291 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 18:26:10,396 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 18:26:10,448 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-01 18:26:10,451 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-7500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-01 18:26:10,453 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-7500/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-01 18:26:10,480 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-01 18:26:10,542 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-6000] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-01 18:30:53,828 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 18:30:53,828 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 18:30:53,828 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 18:37:57,251 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 18:37:57,252 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 18:37:57,252 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 18:45:06,750 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 18:45:06,750 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 18:45:06,750 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 18:52:21,607 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 18:52:21,607 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 18:52:21,607 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 18:59:30,657 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 18:59:30,657 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 18:59:30,657 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 19:06:41,387 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 19:06:41,387 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 19:06:41,387 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 19:13:53,439 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 19:13:53,440 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 19:13:53,440 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 19:21:03,252 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 19:21:03,252 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 19:21:03,252 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 19:28:12,923 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 19:28:12,924 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 19:28:12,924 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 19:35:20,307 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 19:35:20,308 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 19:35:20,308 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-01 19:37:45,101 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 19:37:45,113 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 19:37:45,114 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-01 19:37:45,117 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-8000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-01 19:37:45,120 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-8000/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-01 19:37:45,179 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-01 19:37:45,215 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-6500] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-01 19:42:30,875 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 19:42:30,875 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 19:42:30,875 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 19:49:38,912 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 19:49:38,912 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 19:49:38,912 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 19:56:50,273 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 19:56:50,274 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 19:56:50,274 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 20:03:59,018 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 20:03:59,018 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 20:03:59,018 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 20:11:07,081 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 20:11:07,082 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 20:11:07,082 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 20:18:16,248 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 20:18:16,248 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 20:18:16,249 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 20:25:26,013 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 20:25:26,013 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 20:25:26,013 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 20:32:34,711 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 20:32:34,711 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 20:32:34,711 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 20:39:41,856 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 20:39:41,856 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 20:39:41,856 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 20:46:47,722 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 20:46:47,723 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 20:46:47,723 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-01 20:49:05,636 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-01 20:49:05,639 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-8500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-01 20:49:05,643 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-8500/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-01 20:49:05,691 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 20:49:05,698 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 20:49:05,700 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-01 20:49:05,740 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-7000] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-01 20:53:51,034 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 20:53:51,035 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 20:53:51,035 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 21:01:01,057 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 21:01:01,058 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 21:01:01,059 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 21:08:11,909 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 21:08:11,909 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 21:08:11,909 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 21:15:25,124 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 21:15:25,124 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 21:15:25,124 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 21:22:35,671 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 21:22:35,671 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 21:22:35,671 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 21:29:43,664 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 21:29:43,664 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 21:29:43,664 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 21:36:48,214 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 21:36:48,215 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 21:36:48,215 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 21:43:55,385 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 21:43:55,385 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 21:43:55,385 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 21:51:03,129 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 21:51:03,129 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 21:51:03,129 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 21:58:13,643 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 21:58:13,643 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 21:58:13,643 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-01 22:00:36,718 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 22:00:36,767 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-01 22:00:36,770 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-9000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-01 22:00:36,773 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-9000/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-01 22:00:36,810 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 22:00:36,873 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-01 22:00:36,901 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-7500] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-01 22:05:23,980 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 22:05:23,980 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 22:05:23,980 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 22:12:34,046 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 22:12:34,046 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 22:12:34,046 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 22:19:41,390 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 22:19:41,390 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 22:19:41,390 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 22:26:45,155 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 22:26:45,155 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 22:26:45,155 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 22:33:48,316 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 22:33:48,316 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 22:33:48,316 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 22:40:54,948 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 22:40:54,948 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 22:40:54,949 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 22:48:00,719 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 22:48:00,719 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 22:48:00,719 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 22:55:06,179 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 22:55:06,179 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 22:55:06,180 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 23:02:18,512 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 23:02:18,512 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 23:02:18,513 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 23:09:25,796 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 23:09:25,798 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 23:09:25,798 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-01 23:11:50,073 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-01 23:11:50,075 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-9500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-01 23:11:50,080 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-9500/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-01 23:11:50,110 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-01 23:11:50,155 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-01 23:11:50,201 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-8000] due to args.save_total_limit
+[WARNING|trainer.py:796] 2025-03-01 23:11:50,217 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:4203] 2025-03-01 23:16:36,960 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 23:16:36,960 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 23:16:36,960 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 23:23:42,736 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 23:23:42,736 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 23:23:42,736 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 23:30:48,761 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 23:30:48,761 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 23:30:48,761 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 23:37:56,252 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 23:37:56,252 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 23:37:56,253 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 23:45:04,806 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 23:45:04,806 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 23:45:04,806 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 23:52:16,499 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 23:52:16,500 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 23:52:16,500 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-01 23:59:22,361 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-01 23:59:22,363 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-01 23:59:22,363 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 00:06:26,732 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 00:06:26,732 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 00:06:26,732 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 00:13:31,979 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 00:13:31,979 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 00:13:31,979 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 00:20:37,730 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 00:20:37,731 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 00:20:37,731 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-02 00:22:59,516 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-02 00:22:59,518 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-10000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-02 00:22:59,522 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-10000/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-02 00:22:59,595 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 00:22:59,636 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 00:22:59,670 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-02 00:22:59,701 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-8500] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-02 00:27:48,947 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 00:27:48,947 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 00:27:48,947 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 00:34:58,405 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 00:34:58,405 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 00:34:58,405 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 00:42:07,605 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 00:42:07,605 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 00:42:07,605 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 00:49:19,186 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 00:49:19,186 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 00:49:19,186 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 00:56:24,907 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 00:56:24,908 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 00:56:24,908 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 01:03:30,941 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 01:03:30,941 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 01:03:30,942 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 01:10:41,585 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 01:10:41,585 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 01:10:41,585 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 01:17:53,832 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 01:17:53,832 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 01:17:53,832 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 01:25:02,920 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 01:25:02,920 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 01:25:02,922 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 01:32:09,443 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 01:32:09,444 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 01:32:09,444 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-02 01:34:29,283 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 01:34:29,303 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 01:34:29,304 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-02 01:34:29,307 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-10500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-02 01:34:29,309 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-10500/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-02 01:34:29,367 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-02 01:34:29,738 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-9000] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-02 01:39:16,346 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 01:39:16,346 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 01:39:16,346 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 01:46:18,688 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 01:46:18,688 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 01:46:18,688 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 01:53:25,741 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 01:53:25,741 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 01:53:25,741 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 02:00:32,264 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 02:00:32,265 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 02:00:32,265 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 02:07:40,583 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 02:07:40,583 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 02:07:40,583 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 02:14:45,574 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 02:14:45,574 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 02:14:45,574 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 02:21:56,240 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 02:21:56,240 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 02:21:56,240 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 02:29:06,989 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 02:29:06,989 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 02:29:06,989 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 02:36:17,390 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 02:36:17,390 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 02:36:17,390 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 02:43:26,996 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 02:43:26,997 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 02:43:26,997 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-02 02:45:48,048 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-02 02:45:48,051 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-11000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-02 02:45:48,057 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-11000/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-02 02:45:48,075 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 02:45:48,076 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 02:45:48,114 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-02 02:45:48,163 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-9500] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-02 02:50:34,456 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 02:50:34,456 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 02:50:34,456 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 02:57:45,891 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 02:57:45,891 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 02:57:45,891 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 03:04:55,912 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 03:04:55,912 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 03:04:55,912 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 03:12:07,156 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 03:12:07,156 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 03:12:07,156 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 03:19:16,946 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 03:19:16,947 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 03:19:16,947 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 03:26:25,556 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 03:26:25,556 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 03:26:25,556 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 03:33:36,882 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 03:33:36,882 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 03:33:36,882 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 03:40:45,989 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 03:40:45,989 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 03:40:45,989 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 03:47:48,545 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 03:47:48,546 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 03:47:48,546 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 03:54:55,991 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 03:54:55,991 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 03:54:55,991 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-02 03:57:15,203 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-02 03:57:15,206 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-11500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-02 03:57:15,211 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-11500/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-02 03:57:15,317 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-02 03:57:15,333 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-10000] due to args.save_total_limit
+[WARNING|trainer.py:796] 2025-03-02 03:57:15,374 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 03:57:15,421 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:4203] 2025-03-02 04:01:59,383 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 04:01:59,383 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 04:01:59,383 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 04:09:03,634 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 04:09:03,635 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 04:09:03,635 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 04:16:11,226 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 04:16:11,226 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 04:16:11,226 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 04:23:17,818 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 04:23:17,818 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 04:23:17,818 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 04:30:26,184 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 04:30:26,184 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 04:30:26,184 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 04:37:31,483 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 04:37:31,483 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 04:37:31,483 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 04:44:38,797 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 04:44:38,797 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 04:44:38,797 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 04:51:44,625 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 04:51:44,625 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 04:51:44,625 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 04:58:54,870 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 04:58:54,870 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 04:58:54,871 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 05:05:57,642 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 05:05:57,642 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 05:05:57,642 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-02 05:08:17,189 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-02 05:08:17,192 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-12000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-02 05:08:17,196 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-12000/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-02 05:08:17,221 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-02 05:08:17,305 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-10500] due to args.save_total_limit
+[WARNING|trainer.py:796] 2025-03-02 05:08:17,333 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 05:08:17,358 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:4203] 2025-03-02 05:13:02,053 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 05:13:02,054 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 05:13:02,054 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 05:20:06,481 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 05:20:06,481 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 05:20:06,481 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 05:27:12,866 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 05:27:12,866 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 05:27:12,867 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 05:34:20,554 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 05:34:20,555 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 05:34:20,555 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 05:41:25,835 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 05:41:25,835 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 05:41:25,835 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 05:48:28,762 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 05:48:28,762 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 05:48:28,762 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 05:55:31,161 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 05:55:31,161 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 05:55:31,161 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 06:02:40,510 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 06:02:40,510 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 06:02:40,510 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 06:09:49,070 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 06:09:49,070 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 06:09:49,070 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 06:16:57,250 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 06:16:57,250 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 06:16:57,250 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-02 06:19:20,096 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 06:19:20,105 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 06:19:20,147 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 06:19:20,153 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-02 06:19:20,156 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-12500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-02 06:19:20,158 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-12500/special_tokens_map.json
+[INFO|trainer.py:3979] 2025-03-02 06:19:20,294 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-11000] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-02 06:24:09,422 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 06:24:09,422 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 06:24:09,422 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 06:31:21,125 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 06:31:21,126 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 06:31:21,126 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 06:38:33,089 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 06:38:33,091 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 06:38:33,091 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 06:45:44,457 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 06:45:44,457 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 06:45:44,457 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 06:52:53,632 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 06:52:53,633 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 06:52:53,633 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 06:59:57,081 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 06:59:57,081 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 06:59:57,081 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 07:06:59,832 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 07:06:59,832 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 07:06:59,832 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 07:14:03,145 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 07:14:03,145 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 07:14:03,145 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 07:21:09,249 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 07:21:09,250 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 07:21:09,250 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 07:28:18,697 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 07:28:18,697 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 07:28:18,697 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-02 07:30:40,090 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 07:30:40,125 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-02 07:30:40,128 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-13000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-02 07:30:40,130 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-13000/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-02 07:30:40,165 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 07:30:40,205 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-02 07:30:40,543 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-11500] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-02 07:35:31,669 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 07:35:31,669 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 07:35:31,670 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 07:42:35,642 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 07:42:35,643 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 07:42:35,643 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 07:49:43,846 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 07:49:43,846 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 07:49:43,846 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 07:56:51,139 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 07:56:51,139 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 07:56:51,139 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 08:04:01,702 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 08:04:01,703 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 08:04:01,705 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 08:11:12,385 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 08:11:12,386 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 08:11:12,386 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 08:18:23,427 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 08:18:23,427 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 08:18:23,427 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 08:25:34,983 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 08:25:34,983 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 08:25:34,984 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 08:32:45,504 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 08:32:45,505 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 08:32:45,505 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 08:39:55,275 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 08:39:55,275 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 08:39:55,275 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-02 08:42:17,606 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 08:42:17,679 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 08:42:17,680 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 08:42:17,680 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-02 08:42:17,682 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-13500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-02 08:42:17,684 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-13500/special_tokens_map.json
+[INFO|trainer.py:3979] 2025-03-02 08:42:17,790 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-12000] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-02 08:47:08,372 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 08:47:08,372 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 08:47:08,372 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 08:54:22,364 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 08:54:22,364 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 08:54:22,365 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 09:01:30,869 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 09:01:30,869 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 09:01:30,869 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 09:08:40,281 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 09:08:40,282 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 09:08:40,282 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 09:15:51,676 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 09:15:51,676 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 09:15:51,676 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 09:22:57,469 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 09:22:57,469 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 09:22:57,470 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 09:30:02,912 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 09:30:02,912 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 09:30:02,912 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 09:37:08,120 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 09:37:08,121 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 09:37:08,121 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 09:44:15,557 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 09:44:15,557 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 09:44:15,557 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 09:51:23,325 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 09:51:23,326 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 09:51:23,326 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-02 09:53:41,625 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-02 09:53:41,628 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-14000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-02 09:53:41,633 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-14000/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-02 09:53:41,669 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 09:53:41,728 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 09:53:41,729 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-02 09:53:41,739 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-12500] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-02 09:58:27,608 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 09:58:27,609 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 09:58:27,609 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 10:05:32,153 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 10:05:32,153 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 10:05:32,153 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 10:12:37,455 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 10:12:37,455 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 10:12:37,455 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 10:19:45,245 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 10:19:45,245 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 10:19:45,245 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 10:26:50,112 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 10:26:50,112 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 10:26:50,112 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 10:34:00,425 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 10:34:00,425 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 10:34:00,425 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 10:41:11,406 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 10:41:11,406 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 10:41:11,406 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 10:48:18,343 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 10:48:18,344 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 10:48:18,344 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 10:55:27,957 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 10:55:27,957 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 10:55:27,957 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 11:02:36,180 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 11:02:36,182 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 11:02:36,182 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-02 11:04:57,607 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 11:04:57,668 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 11:04:57,685 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 11:04:57,716 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-02 11:04:57,718 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-14500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-02 11:04:57,720 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-14500/special_tokens_map.json
+[INFO|trainer.py:3979] 2025-03-02 11:04:57,886 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-13000] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-02 11:09:45,882 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 11:09:45,882 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 11:09:45,882 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 11:16:58,176 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 11:16:58,176 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 11:16:58,177 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 11:24:08,361 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 11:24:08,361 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 11:24:08,361 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 11:31:16,657 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 11:31:16,657 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 11:31:16,657 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 11:38:26,553 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 11:38:26,553 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 11:38:26,553 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 11:45:35,638 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 11:45:35,638 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 11:45:35,639 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 11:52:44,002 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 11:52:44,002 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 11:52:44,002 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 11:59:56,647 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 11:59:56,647 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 11:59:56,647 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 12:07:04,158 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 12:07:04,158 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 12:07:04,158 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 12:14:11,283 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 12:14:11,284 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 12:14:11,284 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-02 12:16:34,907 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-02 12:16:34,910 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-15000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-02 12:16:34,915 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-15000/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-02 12:16:34,977 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 12:16:35,039 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 12:16:35,047 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-02 12:16:35,129 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-13500] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-02 12:21:21,683 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 12:21:21,683 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 12:21:21,683 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 12:28:23,066 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 12:28:23,066 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 12:28:23,066 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 12:35:30,752 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 12:35:30,752 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 12:35:30,752 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 12:42:41,766 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 12:42:41,766 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 12:42:41,766 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 12:49:41,807 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 12:49:41,807 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 12:49:41,807 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 12:56:49,399 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 12:56:49,399 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 12:56:49,399 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 13:04:01,951 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 13:04:01,951 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 13:04:01,952 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 13:11:08,038 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 13:11:08,038 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 13:11:08,038 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 13:18:12,813 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 13:18:12,813 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 13:18:12,813 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 13:25:22,523 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 13:25:22,523 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 13:25:22,523 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-02 13:27:46,755 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 13:27:46,815 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 13:27:46,820 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-02 13:27:46,823 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-15500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-02 13:27:46,825 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-15500/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-02 13:27:46,836 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-02 13:27:47,039 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-14000] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-02 13:32:35,342 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 13:32:35,342 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 13:32:35,342 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 13:39:41,120 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 13:39:41,120 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 13:39:41,120 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 13:46:45,944 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 13:46:45,944 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 13:46:45,945 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 13:53:52,448 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 13:53:52,449 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 13:53:52,449 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 14:00:56,598 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 14:00:56,598 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 14:00:56,598 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 14:08:05,479 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 14:08:05,479 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 14:08:05,479 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 14:15:13,626 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 14:15:13,626 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 14:15:13,626 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 14:22:20,971 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 14:22:20,972 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 14:22:20,972 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 14:29:27,000 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 14:29:27,000 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 14:29:27,000 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 14:36:32,461 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 14:36:32,461 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 14:36:32,461 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-02 14:38:55,244 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 14:38:55,299 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 14:38:55,349 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-02 14:38:55,352 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-16000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-02 14:38:55,354 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-16000/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-02 14:38:55,369 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-02 14:38:55,477 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-14500] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-02 14:43:42,306 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 14:43:42,308 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 14:43:42,308 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 14:50:48,991 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 14:50:48,992 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 14:50:48,992 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 14:57:53,145 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 14:57:53,145 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 14:57:53,145 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 15:04:57,164 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 15:04:57,164 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 15:04:57,164 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 15:12:02,697 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 15:12:02,697 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 15:12:02,697 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 15:19:06,888 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 15:19:06,889 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 15:19:06,889 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 15:26:14,938 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 15:26:14,939 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 15:26:14,939 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 15:33:19,637 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 15:33:19,637 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 15:33:19,637 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 15:40:29,422 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 15:40:29,422 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 15:40:29,422 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 15:47:39,520 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 15:47:39,520 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 15:47:39,521 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-02 15:50:01,069 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 15:50:01,084 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 15:50:01,085 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 15:50:01,085 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-02 15:50:01,087 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-16500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-02 15:50:01,090 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-16500/special_tokens_map.json
+[INFO|trainer.py:3979] 2025-03-02 15:50:01,206 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-15000] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-02 15:54:46,534 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 15:54:46,535 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 15:54:46,535 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 16:01:54,657 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 16:01:54,657 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 16:01:54,658 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 16:09:01,910 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 16:09:01,910 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 16:09:01,912 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 16:16:10,987 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 16:16:10,987 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 16:16:10,987 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 16:23:15,399 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 16:23:15,399 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 16:23:15,399 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 16:30:21,548 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 16:30:21,548 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 16:30:21,548 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 16:37:31,300 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 16:37:31,301 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 16:37:31,301 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 16:44:39,732 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 16:44:39,732 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 16:44:39,732 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 16:51:45,275 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 16:51:45,275 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 16:51:45,275 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 16:58:51,873 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 16:58:51,873 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 16:58:51,873 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-02 17:01:16,148 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-02 17:01:16,151 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-17000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-02 17:01:16,156 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-17000/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-02 17:01:16,189 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 17:01:16,193 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 17:01:16,252 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-02 17:01:16,366 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-15500] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-02 17:06:07,669 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 17:06:07,669 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 17:06:07,669 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 17:13:17,341 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 17:13:17,341 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 17:13:17,341 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 17:20:30,184 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 17:20:30,184 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 17:20:30,184 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 17:27:39,632 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 17:27:39,632 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 17:27:39,632 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 17:34:48,603 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 17:34:48,604 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 17:34:48,604 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 17:41:56,627 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 17:41:56,627 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 17:41:56,627 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 17:49:02,592 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 17:49:02,592 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 17:49:02,592 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 17:56:10,859 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 17:56:10,859 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 17:56:10,859 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 18:03:21,635 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 18:03:21,635 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 18:03:21,635 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 18:10:32,014 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 18:10:32,014 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 18:10:32,014 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-02 18:12:53,079 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 18:12:53,116 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 18:12:53,119 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-02 18:12:53,122 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-17500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-02 18:12:53,123 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-17500/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-02 18:12:53,163 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-02 18:12:53,240 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-16000] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-02 18:17:42,729 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 18:17:42,729 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 18:17:42,729 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 18:24:57,673 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 18:24:57,673 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 18:24:57,673 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 18:32:11,719 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 18:32:11,719 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 18:32:11,719 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 18:39:22,286 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 18:39:22,286 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 18:39:22,286 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 18:46:33,919 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 18:46:33,919 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 18:46:33,919 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 18:53:44,445 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 18:53:44,445 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 18:53:44,445 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 19:00:55,263 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 19:00:55,263 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 19:00:55,263 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 19:08:08,048 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 19:08:08,049 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 19:08:08,050 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 19:15:18,859 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 19:15:18,859 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 19:15:18,859 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 19:22:29,828 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 19:22:29,828 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 19:22:29,828 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-02 19:24:53,710 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 19:24:53,733 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 19:24:53,813 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 19:24:53,843 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-02 19:24:53,846 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-18000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-02 19:24:53,849 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-18000/special_tokens_map.json
+[INFO|trainer.py:3979] 2025-03-02 19:24:54,075 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-16500] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-02 19:29:41,850 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 19:29:41,850 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 19:29:41,850 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 19:36:47,550 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 19:36:47,550 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 19:36:47,550 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 19:43:54,273 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 19:43:54,273 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 19:43:54,273 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 19:51:00,633 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 19:51:00,634 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 19:51:00,634 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 19:58:07,145 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 19:58:07,145 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 19:58:07,145 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 20:05:17,902 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 20:05:17,902 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 20:05:17,902 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 20:12:24,230 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 20:12:24,231 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 20:12:24,231 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 20:19:31,834 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 20:19:31,834 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 20:19:31,834 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 20:26:38,071 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 20:26:38,071 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 20:26:38,071 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 20:33:42,339 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 20:33:42,339 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 20:33:42,339 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-02 20:36:06,432 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-02 20:36:06,434 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-18500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-02 20:36:06,440 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-18500/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-02 20:36:06,495 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 20:36:06,506 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 20:36:06,542 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-02 20:36:06,559 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-17000] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-02 20:40:54,287 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 20:40:54,287 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 20:40:54,287 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 20:48:02,874 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 20:48:02,874 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 20:48:02,874 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 20:55:14,818 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 20:55:14,818 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 20:55:14,818 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 21:02:25,331 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 21:02:25,331 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 21:02:25,331 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 21:09:36,734 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 21:09:36,734 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 21:09:36,734 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 21:16:47,394 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 21:16:47,394 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 21:16:47,394 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 21:23:58,802 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 21:23:58,803 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 21:23:58,803 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 21:31:07,911 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 21:31:07,911 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 21:31:07,911 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 21:38:20,388 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 21:38:20,388 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 21:38:20,388 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 21:45:32,177 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 21:45:32,177 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 21:45:32,177 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-02 21:47:54,200 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-02 21:47:54,203 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-19000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-02 21:47:54,206 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-19000/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-02 21:47:54,324 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-02 21:47:54,344 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-17500] due to args.save_total_limit
+[WARNING|trainer.py:796] 2025-03-02 21:47:54,381 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 21:47:54,409 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:4203] 2025-03-02 21:52:43,347 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 21:52:43,347 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 21:52:43,347 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 21:59:57,215 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 21:59:57,215 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 21:59:57,215 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 22:07:09,795 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 22:07:09,795 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 22:07:09,795 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 22:14:19,467 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 22:14:19,467 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 22:14:19,467 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 22:21:31,288 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 22:21:31,289 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 22:21:31,289 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 22:28:46,141 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 22:28:46,141 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 22:28:46,141 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 22:35:55,661 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 22:35:55,661 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 22:35:55,661 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 22:43:01,453 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 22:43:01,453 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 22:43:01,453 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 22:50:11,915 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 22:50:11,915 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 22:50:11,915 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 22:57:23,156 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 22:57:23,157 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 22:57:23,157 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-02 22:59:42,738 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-02 22:59:42,745 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-19500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-02 22:59:42,749 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-19500/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-02 22:59:42,765 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 22:59:42,768 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-02 22:59:42,771 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-02 22:59:42,930 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-18000] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-02 23:04:29,247 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 23:04:29,247 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 23:04:29,247 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 23:11:41,466 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 23:11:41,466 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 23:11:41,466 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 23:18:52,624 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 23:18:52,624 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 23:18:52,624 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 23:26:01,722 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 23:26:01,722 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 23:26:01,722 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 23:33:14,802 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 23:33:14,803 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 23:33:14,803 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 23:40:31,822 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 23:40:31,822 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 23:40:31,822 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 23:47:42,710 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 23:47:42,710 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 23:47:42,710 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-02 23:54:51,489 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 23:54:51,489 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-02 23:54:51,489 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 00:02:00,222 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 00:02:00,222 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 00:02:00,222 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 00:09:08,908 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 00:09:08,908 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 00:09:08,908 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-03 00:11:29,191 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-03 00:11:29,214 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-03 00:11:29,244 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-03 00:11:29,246 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-20000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-03 00:11:29,248 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-20000/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-03 00:11:29,292 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-03 00:11:29,459 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-18500] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-03 00:16:18,287 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 00:16:18,287 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 00:16:18,287 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 00:23:24,302 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 00:23:24,302 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 00:23:24,303 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 00:30:35,043 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 00:30:35,043 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 00:30:35,043 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 00:37:39,727 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 00:37:39,727 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 00:37:39,727 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 00:44:45,252 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 00:44:45,252 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 00:44:45,252 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 00:51:52,122 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 00:51:52,123 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 00:51:52,123 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 00:58:59,557 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 00:58:59,557 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 00:58:59,557 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 01:06:08,346 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 01:06:08,346 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 01:06:08,346 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 01:13:17,149 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 01:13:17,149 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 01:13:17,149 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 01:20:24,452 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 01:20:24,452 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 01:20:24,452 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-03 01:22:45,207 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-03 01:22:45,209 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-20500/tokenizer_config.json
+[WARNING|trainer.py:796] 2025-03-03 01:22:45,210 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-03 01:22:45,211 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2494] 2025-03-03 01:22:45,211 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-20500/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-03 01:22:45,232 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-03 01:22:45,376 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-19000] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-03 01:27:31,361 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 01:27:31,361 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 01:27:31,361 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 01:34:38,245 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 01:34:38,245 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 01:34:38,245 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 01:41:44,195 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 01:41:44,195 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 01:41:44,195 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 01:48:49,622 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 01:48:49,624 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 01:48:49,624 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 01:55:58,077 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 01:55:58,077 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 01:55:58,077 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 02:03:12,184 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 02:03:12,184 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 02:03:12,185 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 02:10:22,640 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 02:10:22,640 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 02:10:22,640 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 02:17:35,257 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 02:17:35,257 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 02:17:35,257 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 02:24:45,845 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 02:24:45,845 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 02:24:45,845 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 02:31:54,905 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 02:31:54,905 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 02:31:54,905 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-03 02:34:14,648 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-03 02:34:14,665 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-03 02:34:14,668 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-21000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-03 02:34:14,670 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-21000/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-03 02:34:14,706 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-03 02:34:14,824 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-03 02:34:14,873 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-19500] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-03 02:39:02,145 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 02:39:02,145 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 02:39:02,145 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 02:46:17,307 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 02:46:17,307 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 02:46:17,307 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 02:53:30,972 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 02:53:30,972 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 02:53:30,972 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 03:00:42,923 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 03:00:42,923 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 03:00:42,923 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 03:07:54,594 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 03:07:54,594 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 03:07:54,594 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 03:15:07,515 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 03:15:07,515 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 03:15:07,516 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 03:22:20,915 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 03:22:20,915 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 03:22:20,916 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 03:29:38,926 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 03:29:38,926 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 03:29:38,926 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 03:36:49,347 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 03:36:49,347 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 03:36:49,347 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 03:43:57,995 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 03:43:57,995 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 03:43:57,995 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-03 03:46:21,553 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-03 03:46:21,556 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-03 03:46:21,557 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-03 03:46:21,598 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-03 03:46:21,601 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-21500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-03 03:46:21,603 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-21500/special_tokens_map.json
+[INFO|trainer.py:3979] 2025-03-03 03:46:21,779 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-20000] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-03 03:51:08,153 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 03:51:08,153 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 03:51:08,153 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 03:58:18,419 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 03:58:18,419 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 03:58:18,419 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 04:05:28,419 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 04:05:28,419 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 04:05:28,419 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 04:12:39,846 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 04:12:39,847 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 04:12:39,847 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 04:19:48,968 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 04:19:48,969 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 04:19:48,969 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 04:26:58,926 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 04:26:58,926 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 04:26:58,926 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 04:34:10,705 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 04:34:10,705 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 04:34:10,705 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 04:41:23,125 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 04:41:23,125 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 04:41:23,125 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 04:48:34,201 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 04:48:34,201 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 04:48:34,201 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 04:55:46,133 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 04:55:46,133 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 04:55:46,133 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-03 04:58:07,842 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-03 04:58:07,916 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-03 04:58:07,957 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-03 04:58:07,986 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-03 04:58:07,988 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-22000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-03 04:58:07,991 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-22000/special_tokens_map.json
+[INFO|trainer.py:3979] 2025-03-03 04:58:08,215 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-20500] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-03 05:02:55,982 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 05:02:55,982 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 05:02:55,982 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 05:10:07,417 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 05:10:07,418 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 05:10:07,418 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 05:17:16,536 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 05:17:16,536 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 05:17:16,537 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 05:24:24,097 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 05:24:24,097 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 05:24:24,097 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 05:31:30,887 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 05:31:30,887 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 05:31:30,887 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 05:38:35,378 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 05:38:35,378 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 05:38:35,378 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 05:45:46,979 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 05:45:46,979 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 05:45:46,979 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 05:52:58,374 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 05:52:58,374 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 05:52:58,374 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 06:00:09,339 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 06:00:09,339 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 06:00:09,339 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 06:07:22,695 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 06:07:22,695 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 06:07:22,695 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-03 06:09:47,492 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-03 06:09:47,515 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-03 06:09:47,516 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-03 06:09:47,531 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-03 06:09:47,533 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-22500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-03 06:09:47,535 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-22500/special_tokens_map.json
+[INFO|trainer.py:3979] 2025-03-03 06:09:47,741 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-21000] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-03 06:14:37,617 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 06:14:37,617 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 06:14:37,617 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 06:21:47,297 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 06:21:47,297 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 06:21:47,297 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 06:28:58,369 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 06:28:58,369 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 06:28:58,369 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 06:36:09,994 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 06:36:09,994 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 06:36:09,994 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 06:43:21,774 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 06:43:21,774 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 06:43:21,774 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 06:50:33,910 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 06:50:33,910 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 06:50:33,910 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 06:57:47,610 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 06:57:47,611 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 06:57:47,611 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 07:05:02,721 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 07:05:02,721 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 07:05:02,721 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 07:12:12,636 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 07:12:12,636 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 07:12:12,636 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 07:19:18,090 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 07:19:18,090 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 07:19:18,090 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-03 07:21:37,422 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-03 07:21:37,425 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-23000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-03 07:21:37,431 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-23000/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-03 07:21:37,445 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-03 07:21:37,454 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-03 07:21:37,467 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-03 07:21:37,828 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-21500] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-03 07:26:24,580 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 07:26:24,580 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 07:26:24,580 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 07:33:30,096 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 07:33:30,096 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 07:33:30,096 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 07:40:36,296 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 07:40:36,296 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 07:40:36,296 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 07:47:44,812 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 07:47:44,812 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 07:47:44,812 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 07:54:50,151 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 07:54:50,151 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 07:54:50,151 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 08:01:59,069 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 08:01:59,069 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 08:01:59,069 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 08:09:08,650 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 08:09:08,651 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 08:09:08,651 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 08:16:17,755 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 08:16:17,756 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 08:16:17,756 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 08:23:26,528 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 08:23:26,528 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 08:23:26,528 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 08:30:36,335 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 08:30:36,336 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 08:30:36,336 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-03 08:32:58,704 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-03 08:32:58,870 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-03 08:32:58,882 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-03 08:32:58,885 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-23500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-03 08:32:58,887 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-23500/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-03 08:32:58,930 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-03 08:32:59,101 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-22000] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-03 08:37:45,429 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 08:37:45,429 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 08:37:45,429 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 08:44:57,976 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 08:44:57,977 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 08:44:57,977 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 08:52:07,948 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 08:52:07,948 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 08:52:07,948 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 08:59:16,173 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 08:59:16,173 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 08:59:16,173 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 09:06:31,014 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 09:06:31,014 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 09:06:31,014 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 09:13:41,155 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 09:13:41,157 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 09:13:41,157 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 09:20:49,932 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 09:20:49,932 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 09:20:49,932 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 09:27:56,539 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 09:27:56,539 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 09:27:56,539 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 09:35:06,299 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 09:35:06,299 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 09:35:06,299 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 09:42:17,077 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 09:42:17,078 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 09:42:17,078 >>   Batch size = 1
+[WARNING|trainer.py:796] 2025-03-03 09:44:40,081 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-03 09:44:40,112 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-03-03 09:44:40,150 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-03-03 09:44:40,154 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-24000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-03 09:44:40,156 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-24000/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-03-03 09:44:40,194 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:3979] 2025-03-03 09:44:40,288 >> Deleting older checkpoint [/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/checkpoint-22500] due to args.save_total_limit
+[INFO|trainer.py:4203] 2025-03-03 09:49:26,534 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 09:49:26,535 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 09:49:26,535 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 09:56:37,516 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 09:56:37,519 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 09:56:37,519 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 10:03:48,648 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 10:03:48,649 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 10:03:48,649 >>   Batch size = 1
+[INFO|trainer.py:4203] 2025-03-03 10:11:01,148 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 10:11:01,149 >>   Num examples = 3000
+[INFO|trainer.py:4208] 2025-03-03 10:11:01,149 >>   Batch size = 1
+Exception in thread Thread-2:
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_finetune_genomix.py", line 655, in <module>
+  File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_finetune_genomix.py", line 625, in main
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 2164, in train
+    return inner_training_loop(
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 2591, in _inner_training_loop
+    self._maybe_log_save_evaluate(
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 3045, in _maybe_log_save_evaluate
+    self.log(logs, start_time)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 3570, in log
+    self.control = self.callback_handler.on_log(self.args, self.state, self.control, logs)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer_callback.py", line 512, in on_log
+    return self.call_event("on_log", args, state, control, logs=logs)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer_callback.py", line 519, in call_event
+    result = getattr(callback, event)(
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/integrations/integration_utils.py", line 706, in on_log
+    self.tb_writer.flush()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/torch/utils/tensorboard/writer.py", line 1194, in flush
+    writer.flush()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/torch/utils/tensorboard/writer.py", line 153, in flush
+    self.event_writer.flush()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/tensorboard/summary/writer/event_file_writer.py", line 125, in flush
+    self._async_writer.flush()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/tensorboard/summary/writer/event_file_writer.py", line 194, in flush
+    self._check_worker_status()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/tensorboard/summary/writer/event_file_writer.py", line 212, in _check_worker_status
+    raise exception
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/threading.py", line 1016, in _bootstrap_inner
+    self.run()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/tensorboard/summary/writer/event_file_writer.py", line 244, in run
+    self._run()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/tensorboard/summary/writer/event_file_writer.py", line 275, in _run
+    self._record_writer.write(data)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/tensorboard/summary/writer/record_writer.py", line 40, in write
+    self._writer.write(header + header_crc + data + footer_crc)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/tensorboard/compat/tensorflow_stub/io/gfile.py", line 775, in write
+    self.fs.append(self.filename, file_content, self.binary_mode)[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_finetune_genomix.py", line 655, in <module>
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_finetune_genomix.py", line 625, in main
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 2164, in train
+[rank0]:     return inner_training_loop(
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 2591, in _inner_training_loop
+[rank0]:     self._maybe_log_save_evaluate(
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 3045, in _maybe_log_save_evaluate
+[rank0]:     self.log(logs, start_time)
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 3570, in log
+[rank0]:     self.control = self.callback_handler.on_log(self.args, self.state, self.control, logs)
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer_callback.py", line 512, in on_log
+[rank0]:     return self.call_event("on_log", args, state, control, logs=logs)
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer_callback.py", line 519, in call_event
+[rank0]:     result = getattr(callback, event)(
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/integrations/integration_utils.py", line 706, in on_log
+[rank0]:     self.tb_writer.flush()
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/torch/utils/tensorboard/writer.py", line 1194, in flush
+[rank0]:     writer.flush()
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/torch/utils/tensorboard/writer.py", line 153, in flush
+[rank0]:     self.event_writer.flush()
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/tensorboard/summary/writer/event_file_writer.py", line 125, in flush
+[rank0]:     self._async_writer.flush()
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/tensorboard/summary/writer/event_file_writer.py", line 194, in flush
+[rank0]:     self._check_worker_status()
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/tensorboard/summary/writer/event_file_writer.py", line 212, in _check_worker_status
+[rank0]:     raise exception
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/threading.py", line 1016, in _bootstrap_inner
+[rank0]:     self.run()
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/tensorboard/summary/writer/event_file_writer.py", line 244, in run
+[rank0]:     self._run()
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/tensorboard/summary/writer/event_file_writer.py", line 275, in _run
+[rank0]:     self._record_writer.write(data)
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/tensorboard/summary/writer/record_writer.py", line 40, in write
+[rank0]:     self._writer.write(header + header_crc + data + footer_crc)
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/tensorboard/compat/tensorflow_stub/io/gfile.py", line 775, in write
+[rank0]:     self.fs.append(self.filename, file_content, self.binary_mode)
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/tensorboard/compat/tensorflow_stub/io/gfile.py", line 167, in append
+[rank0]:     self._write(filename, file_content, "ab" if binary_mode else "a")
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/tensorboard/compat/tensorflow_stub/io/gfile.py", line 171, in _write
+[rank0]:     with io.open(filename, mode, encoding=encoding) as f:
+[rank0]: FileNotFoundError: [Errno 2] No such file or directory: b'/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/log/events.out.tfevents.1740760649.cyclone001-agent-51.1924306.0'
+
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/tensorboard/compat/tensorflow_stub/io/gfile.py", line 167, in append
+    self._write(filename, file_content, "ab" if binary_mode else "a")
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/tensorboard/compat/tensorflow_stub/io/gfile.py", line 171, in _write
+    with io.open(filename, mode, encoding=encoding) as f:
+FileNotFoundError: [Errno 2] No such file or directory: b'/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_T2T/promoter/genomix-causal_lm-1048576-sr128-ks129/log/events.out.tfevents.1740760649.cyclone001-agent-51.1924306.0'
+W0303 10:18:15.794000 70373964337184 torch/distributed/elastic/multiprocessing/api.py:858] Sending process 1924307 closing signal SIGTERM
+W0303 10:18:15.797000 70373964337184 torch/distributed/elastic/multiprocessing/api.py:858] Sending process 1924308 closing signal SIGTERM
+W0303 10:18:15.798000 70373964337184 torch/distributed/elastic/multiprocessing/api.py:858] Sending process 1924309 closing signal SIGTERM
+E0303 10:18:16.515000 70373964337184 torch/distributed/elastic/multiprocessing/api.py:833] failed (exitcode: 1) local_rank: 0 (pid: 1924306) of binary: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/bin/python
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/bin/torchrun", line 33, in <module>
+    sys.exit(load_entry_point('torch==2.4.1+cuda118', 'console_scripts', 'torchrun')())
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 348, in wrapper
+    return f(*args, **kwargs)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/torch/distributed/run.py", line 901, in main
+    run(args)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/torch/distributed/run.py", line 892, in run
+    elastic_launch(
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 133, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 264, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+run_finetune_genomix.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2025-03-03_10:18:15
+  host      : cyclone001-agent-51
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 1924306)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_multi_node_launch_finetune.sh: line 32: dsub: command not found

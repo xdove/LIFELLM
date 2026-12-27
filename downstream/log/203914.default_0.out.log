@@ -1,0 +1,8 @@
+cyclone001-agent-59
+02/28/2025 22:39:18 - WARNING - __main__ - Process rank: 0, device: cuda:0, n_gpu: 2, distributed training: False, 16-bits training: False
+02/28/2025 22:39:18 - INFO - __main__ - seq HF datasets: 
+/home/share/huadjyin/home/xiaodefu/project/MambaLLM/biomlm/dataset_finetune/NT2/H3K27ac/raw_seq_dataset
+1000
+{'seq': Value(dtype='string', id=None), 'label': Value(dtype='int64', id=None)}
+02/28/2025 22:39:18 - INFO - datasets.arrow_dataset - Caching processed dataset at /home/share/huadjyin/home/xiaodefu/project/MambaLLM/biomlm/dataset_finetune/NT2/H3K27ac/raw_seq_dataset/train/cache-6b07a41dd45c3285.arrow
+

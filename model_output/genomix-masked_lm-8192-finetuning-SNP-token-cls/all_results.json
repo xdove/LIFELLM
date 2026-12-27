@@ -1,0 +1,20 @@
+{
+    "epoch": 25.0,
+    "eval_f1_pathogenic": 0.3332299484133671,
+    "eval_f1_snp": 0.49975574010747437,
+    "eval_loss": 0.001423026667907834,
+    "eval_precision_pathogenic": 0.33312662760416667,
+    "eval_precision_snp": 0.49951171875,
+    "eval_recall_pathogenic": 0.3333333333333333,
+    "eval_recall_snp": 0.5,
+    "eval_runtime": 43.0416,
+    "eval_samples": 600,
+    "eval_samples_per_second": 13.94,
+    "eval_steps_per_second": 0.232,
+    "perplexity": 1.0014240396508003,
+    "train_loss": 2.0186597061157228,
+    "train_runtime": 1674.8958,
+    "train_samples": 2000,
+    "train_samples_per_second": 38.211,
+    "train_steps_per_second": 0.06
+}

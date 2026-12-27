@@ -1,0 +1,36 @@
+
+07/18/2025 17:46:50 - INFO - __main__ - ref长于8192的序列有：127
+07/18/2025 17:46:50 - INFO - __main__ - ref长于4096的序列有：616
+07/18/2025 17:46:50 - INFO - __main__ - ref最长的序列长度为：9983
+07/18/2025 17:46:50 - INFO - __main__ - alt长于8192的序列有：12
+07/18/2025 17:46:50 - INFO - __main__ - alt长于4096的序列有：84
+07/18/2025 17:46:50 - INFO - __main__ - alt最长的序列长度为：9837
+07/18/2025 17:46:50 - INFO - __main__ - CLNSIG list 有：['Likely_benign', 'Uncertain_significance', 'Benign', 'Conflicting_classifications_of_pathogenicity', 'Benign/Likely_benign', 'Pathogenic', 'Likely_pathogenic', 'Pathogenic/Likely_pathogenic', 'not_provided', 'risk_factor', 'no_classification_for_the_single_variant', 'association', 'Benign|other', 'Pathogenic|risk_factor', 'Benign/Likely_benign|other', 'drug_response', 'Conflicting_classifications_of_pathogenicity|association', 'Affects', 'Benign|association', 'Uncertain_risk_allele', 'Conflicting_classifications_of_pathogenicity|other', 'other', 'Likely_benign|association', 'no_classifications_from_unflagged_records', 'Likely_risk_allele', 'Pathogenic/Likely_pathogenic/Pathogenic', 'Pathogenic/Likely_pathogenic|other', 'Benign|drug_response', 'protective', 'Pathogenic/Likely_pathogenic|risk_factor', 'Conflicting_classifications_of_pathogenicity|risk_factor', 'Uncertain_significance/Uncertain_risk_allele', 'Pathogenic|association|protective', 'protective|risk_factor', 'Benign|protective', 'Benign|risk_factor', 'Benign/Likely_benign|other|risk_factor', 'Benign/Likely_benign|association', 'Uncertain_significance|risk_factor', 'Benign|Affects|association|other', 'Conflicting_classifications_of_pathogenicity|drug_response', 'Likely_pathogenic|other', 'Pathogenic|other', 'Conflicting_classifications_of_pathogenicity|protective', 'Likely_pathogenic|risk_factor', 'Likely_pathogenic/Likely_risk_allele', 'association_not_found', 'Likely_benign|Affects|association', 'Uncertain_significance|association', 'Uncertain_significance|other', 'Likely_benign|other', 'Conflicting_classifications_of_pathogenicity|association|risk_factor', 'Pathogenic|association', 'Benign/Likely_benign|risk_factor', 'Likely_benign|drug_response', 'Pathogenic/Pathogenic', 'Uncertain_significance|drug_response', 'other|risk_factor', 'Pathogenic/Likely_pathogenic/Likely_risk_allele', 'Likely_pathogenic|drug_response', 'Pathogenic|drug_response', 'Conflicting_classifications_of_pathogenicity|Affects', 'Uncertain_significance|Affects', 'association|drug_response|risk_factor', 'Pathogenic|Affects', 'Likely_pathogenic|protective', 'confers_sensitivity', 'Likely_pathogenic|association', 'Likely_pathogenic|Affects', 'Uncertain_risk_allele|risk_factor', 'Pathogenic/Likely_risk_allele', 'Likely_benign|drug_response|other', 'Benign/Likely_benign|drug_response', 'drug_response|other', 'Benign/Likely_benign|drug_response|other', 'Pathogenic|confers_sensitivity', 'Benign|Affects', 'Likely_benign|risk_factor', 'association|risk_factor', 'Pathogenic/Likely_pathogenic|association', 'Benign|confers_sensitivity', 'Conflicting_classifications_of_pathogenicity|other|risk_factor', 'confers_sensitivity|other']
+07/18/2025 17:46:50 - INFO - __main__ - chroms list 有：['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', 'X', 'Y', 'MT', 'NT_113889.1', 'NT_187633.1', 'NT_187661.1', 'NT_187693.1']
+07/18/2025 17:46:50 - INFO - __main__ - CLNSIG list 为空的数是：410 
+07/18/2025 17:46:50 - INFO - __main__ - AF list 为空的数是：1617734 , 占比为：0.5012521615703089
+07/18/2025 17:46:50 - INFO - __main__ - SVN的变异数目为：3243591，svn 占的比例为：0.9225692184819263
+========================================
+特征 'AF' 的统计信息:
+ mean: 0.017028
+median: 0.000026
+  std: 0.092258
+  min: 0.000000
+  max: 1.000000
+  25%: 0.000009
+  75%: 0.000100
+========================================
+
+详细分布描述:
+count    1.617734e+06
+mean     1.702842e-02
+std      9.225800e-02
+min      0.000000e+00
+25%      8.904000e-06
+50%      2.628000e-05
+75%      1.000000e-04
+max      1.000000e+00
+Name: AF, dtype: float64
+
+Shapiro-Wilk正态性检验: statistic=0.183, p-value=0.000
+数据可能不符合正态分布

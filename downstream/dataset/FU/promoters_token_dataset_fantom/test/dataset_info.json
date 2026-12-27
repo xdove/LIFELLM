@@ -1,0 +1,58 @@
+{
+  "builder_name": "csv",
+  "citation": "",
+  "config_name": "Clinvar_annotation_seq_dataset",
+  "dataset_name": "csv",
+  "dataset_size": 1077292,
+  "description": "",
+  "download_checksums": {
+    "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/data/promoters_seq_token_fantom.csv": {
+      "num_bytes": 1012156,
+      "checksum": null
+    }
+  },
+  "download_size": 1012156,
+  "features": {
+    "seq": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "label": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "chr": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "start": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "end": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "seq_id": {
+      "dtype": "string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 2089448,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 1077292,
+      "num_examples": 8616,
+      "dataset_name": "csv"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}

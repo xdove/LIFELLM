@@ -1,0 +1,185 @@
+cyclone001-agent-188
+08/27/2025 15:41:46 - WARNING - __main__ - Process rank: 3, device: cuda:3, n_gpu: 1, distributed training: True, 16-bits training: False
+08/27/2025 15:41:46 - WARNING - __main__ - Process rank: 2, device: cuda:2, n_gpu: 1, distributed training: True, 16-bits training: False
+08/27/2025 15:41:46 - WARNING - __main__ - Process rank: 0, device: cuda:0, n_gpu: 1, distributed training: True, 16-bits training: False
+08/27/2025 15:41:46 - INFO - __main__ - loading last pretrain model from:/home/share/huadjyin/home/baiyong01/repo/genomix/model/mlm/integrated
+08/27/2025 15:41:46 - WARNING - __main__ - Process rank: 1, device: cuda:1, n_gpu: 1, distributed training: True, 16-bits training: False
+08/27/2025 15:41:46 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+08/27/2025 15:41:46 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+08/27/2025 15:41:46 - INFO - __main__ - vocab size load by tokenizer: 10
+08/27/2025 15:41:46 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+08/27/2025 15:41:46 - INFO - __main__ - number of layers: 35
+08/27/2025 15:41:46 - INFO - __main__ - backbone_blocks_idx (end inclusive): ((0, 3), (5, 8), (10, 13), (15, 18), (20, 23), (25, 28), (30, 33))
+08/27/2025 15:41:46 - INFO - __main__ - attn_layer_idx: [4, 9, 14, 19, 24, 29, 34]
+08/27/2025 15:41:46 - INFO - __main__ - ffn_layer_idx: [0, 1, 2, 4, 5, 6, 7, 9, 10, 11, 12, 14, 15, 16, 17, 19, 20, 21, 22, 24, 25, 26, 27, 29, 30, 31, 32, 34]
+08/27/2025 15:41:46 - INFO - __main__ - moe_layer_idx: [3, 8, 13, 18, 23, 28, 33]
+08/27/2025 15:41:46 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+08/27/2025 15:41:48 - INFO - __main__ - Start generate dataset for /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809
+08/27/2025 15:42:07 - INFO - __main__ - generate finetune  dataset is DatasetDict({
+    train: Dataset({
+        features: ['input_ids', 'input_ner', 'variant_type', 'variant_id', 'gene_name', 'CLNSIG_id', 'CLNSIG', 'AF', 'AF_id', 'MC', 'chr', 'pos', 'ref', 'alt', 'location'],
+        num_rows: 13691914
+    })
+    vali: Dataset({
+        features: ['input_ids', 'input_ner', 'variant_type', 'variant_id', 'gene_name', 'CLNSIG_id', 'CLNSIG', 'AF', 'AF_id', 'MC', 'chr', 'pos', 'ref', 'alt', 'location'],
+        num_rows: 1521324
+    })
+    test: Dataset({
+        features: ['input_ids', 'input_ner', 'variant_type', 'variant_id', 'gene_name', 'CLNSIG_id', 'CLNSIG', 'AF', 'AF_id', 'MC', 'chr', 'pos', 'ref', 'alt', 'location'],
+        num_rows: 200390
+    })
+})
+08/27/2025 15:42:10 - WARNING - bitsandbytes.cextension - Could not find the bitsandbytes CUDA binary at PosixPath('/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cuda118.so')
+08/27/2025 15:42:10 - ERROR - bitsandbytes.cextension - Could not load bitsandbytes native library: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+08/27/2025 15:42:10 - WARNING - bitsandbytes.cextension - Could not find the bitsandbytes CUDA binary at PosixPath('/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cuda118.so')
+08/27/2025 15:42:10 - WARNING - bitsandbytes.cextension - 
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+08/27/2025 15:42:10 - WARNING - bitsandbytes.cextension - Could not find the bitsandbytes CUDA binary at PosixPath('/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cuda118.so')
+08/27/2025 15:42:10 - WARNING - bitsandbytes.cextension - Could not find the bitsandbytes CUDA binary at PosixPath('/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cuda118.so')
+08/27/2025 15:42:10 - ERROR - bitsandbytes.cextension - Could not load bitsandbytes native library: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+08/27/2025 15:42:10 - WARNING - bitsandbytes.cextension - 
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+08/27/2025 15:42:10 - ERROR - bitsandbytes.cextension - Could not load bitsandbytes native library: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+08/27/2025 15:42:10 - WARNING - bitsandbytes.cextension - 
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+08/27/2025 15:42:10 - ERROR - bitsandbytes.cextension - Could not load bitsandbytes native library: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+08/27/2025 15:42:10 - WARNING - bitsandbytes.cextension - 
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+3598
+3598
+3598
+3598
+08/27/2025 15:42:11 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+08/27/2025 15:42:11 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+08/27/2025 15:42:11 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+08/27/2025 15:42:11 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+08/27/2025 15:42:12 - INFO - __main__ - Complete the loading of weights from :/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/best_model
+08/27/2025 15:42:13 - INFO - __main__ - finetuning model size: 120.1M parameters
+08/27/2025 15:42:52 - INFO - __main__ - accuracy: 0.579560546875 , auc: 0.8527998206256109 , f1:0.7327993315496416 ,mcc:  0.033602180300622536, recall_score:0.952
+08/27/2025 15:43:15 - INFO - __main__ - accuracy: 0.5782216796875 , auc: 0.8550955337243402 , f1:0.7317220755676155 ,mcc:  0.03400823594562698, recall_score:0.96
+08/27/2025 15:43:39 - INFO - __main__ - accuracy: 0.587416015625 , auc: 0.8584201348973607 , f1:0.7390654411809199 ,mcc:  0.03469742744222469, recall_score:0.96
+08/27/2025 15:44:02 - INFO - __main__ - accuracy: 0.57915234375 , auc: 0.8560087693059628 , f1:0.7324702525589906 ,mcc:  0.033887753336599664, recall_score:0.957
+08/27/2025 15:44:24 - INFO - __main__ - accuracy: 0.576271484375 , auc: 0.8554693406647116 , f1:0.7301501706538102 ,mcc:  0.034495238203349966, recall_score:0.97
+08/27/2025 15:44:47 - INFO - __main__ - accuracy: 0.58319140625 , auc: 0.8521534868035191 , f1:0.7357044839104968 ,mcc:  0.03387271224789774, recall_score:0.952
+08/27/2025 15:45:10 - INFO - __main__ - accuracy: 0.5795888671875 , auc: 0.8552544217986315 , f1:0.7328197678056261 ,mcc:  0.0340465043824399, recall_score:0.959
+08/27/2025 15:45:33 - INFO - __main__ - accuracy: 0.5771826171875 , auc: 0.8488086177908113 , f1:0.7308904103939086 ,mcc:  0.03323697524338181, recall_score:0.949
+08/27/2025 15:45:56 - INFO - __main__ - accuracy: 0.5770703125 , auc: 0.855204157380254 , f1:0.7307954737744066 ,mcc:  0.034112455779182406, recall_score:0.963
+08/27/2025 15:46:18 - INFO - __main__ - accuracy: 0.5774677734375 , auc: 0.8540543626588465 , f1:0.7311154861079188 ,mcc:  0.034078714204522687, recall_score:0.962
+08/27/2025 15:46:41 - INFO - __main__ - accuracy: 0.5814775390625 , auc: 0.8530073802541545 , f1:0.7343332210010518 ,mcc:  0.0340607654272269, recall_score:0.957
+08/27/2025 15:47:04 - INFO - __main__ - accuracy: 0.58233203125 , auc: 0.8597924789833822 , f1:0.7350145404745432 ,mcc:  0.03450399067538273, recall_score:0.963
+08/27/2025 15:47:27 - INFO - __main__ - accuracy: 0.575783203125 , auc: 0.8505170967741935 , f1:0.7297610996247115 ,mcc:  0.03363888283303347, recall_score:0.957
+08/27/2025 15:47:50 - INFO - __main__ - accuracy: 0.5800751953125 , auc: 0.851537448680352 , f1:0.7332109558353765 ,mcc:  0.033829927465269194, recall_score:0.955
+08/27/2025 15:48:13 - INFO - __main__ - accuracy: 0.578 , auc: 0.856574536168133 , f1:0.731543638974297 ,mcc:  0.03405496408472968, recall_score:0.961
+08/27/2025 15:48:35 - INFO - __main__ - accuracy: 0.5828359375 , auc: 0.8515015224828935 , f1:0.735423863832837 ,mcc:  0.033213693346683, recall_score:0.942
+08/27/2025 15:48:58 - INFO - __main__ - accuracy: 0.570892578125 , auc: 0.8486857878787879 , f1:0.7258074722167003 ,mcc:  0.033344376519786806, recall_score:0.958
+08/27/2025 15:49:21 - INFO - __main__ - accuracy: 0.5820078125 , auc: 0.8583607595307918 , f1:0.7347560248500137 ,mcc:  0.03435326284826195, recall_score:0.961
+08/27/2025 15:49:44 - INFO - __main__ - accuracy: 0.5764306640625 , auc: 0.8483755762463343 , f1:0.7302816413273547 ,mcc:  0.033875881777129836, recall_score:0.96
+08/27/2025 15:50:08 - INFO - __main__ - accuracy: 0.5792353515625 , auc: 0.8499908475073314 , f1:0.7325381556515393 ,mcc:  0.033641240862151936, recall_score:0.953
+08/27/2025 15:50:32 - INFO - __main__ - accuracy: 0.5856728515625 , auc: 0.8561127258064516 , f1:0.7376826136508279 ,mcc:  0.033995766113256, recall_score:0.951
+08/27/2025 15:50:56 - INFO - __main__ - accuracy: 0.5760361328125 , auc: 0.8546461612903227 , f1:0.7299668612443901 ,mcc:  0.03327886007551361, recall_score:0.951
+08/27/2025 15:51:20 - INFO - __main__ - accuracy: 0.5797353515625 , auc: 0.8515156725317693 , f1:0.732939179142081 ,mcc:  0.033678325197153997, recall_score:0.953
+08/27/2025 15:51:44 - INFO - __main__ - accuracy: 0.5797529296875 , auc: 0.8575005650048876 , f1:0.7329490498761734 ,mcc:  0.03450094110124165, recall_score:0.966
+08/27/2025 15:52:08 - INFO - __main__ - accuracy: 0.578845703125 , auc: 0.8513591011730204 , f1:0.7322241591953269 ,mcc:  0.033865013991577965, recall_score:0.957
+08/27/2025 15:52:31 - INFO - __main__ - accuracy: 0.57596484375 , auc: 0.852177564516129 , f1:0.7299081129772056 ,mcc:  0.03352603824147477, recall_score:0.955
+08/27/2025 15:52:55 - INFO - __main__ - accuracy: 0.5816025390625 , auc: 0.8600073812316715 , f1:0.7344303132683656 ,mcc:  0.034639033465357655, recall_score:0.966
+08/27/2025 15:53:19 - INFO - __main__ - accuracy: 0.576640625 , auc: 0.8497391060606061 , f1:0.7304503444600075 ,mcc:  0.03395448288096826, recall_score:0.961
+08/27/2025 15:53:42 - INFO - __main__ - accuracy: 0.5818994140625 , auc: 0.8612213719452589 , f1:0.7346677432368666 ,mcc:  0.03466126037040327, recall_score:0.966
+08/27/2025 15:54:05 - INFO - __main__ - accuracy: 0.5762412109375 , auc: 0.8486236319648093 , f1:0.7301330304204575 ,mcc:  0.0331046051626952, recall_score:0.948
+08/27/2025 15:54:27 - INFO - __main__ - accuracy: 0.579982421875 , auc: 0.8568318167155425 , f1:0.7331330278282366 ,mcc:  0.03451803895324542, recall_score:0.966
+08/27/2025 15:54:50 - INFO - __main__ - accuracy: 0.5750869140625 , auc: 0.852883789833822 , f1:0.7291994307222049 ,mcc:  0.03365080135320105, recall_score:0.958
+08/27/2025 15:55:13 - INFO - __main__ - accuracy: 0.5835576171875 , auc: 0.8557112448680352 , f1:0.7359957983401503 ,mcc:  0.03408990954982235, recall_score:0.955
+08/27/2025 15:55:36 - INFO - __main__ - accuracy: 0.575072265625 , auc: 0.8464653396871945 , f1:0.7291905909775008 ,mcc:  0.033081941325655305, recall_score:0.949
+08/27/2025 15:55:59 - INFO - __main__ - accuracy: 0.5817626953125 , auc: 0.8558965395894428 , f1:0.7345616358422642 ,mcc:  0.034018835703868225, recall_score:0.956
+08/27/2025 15:56:22 - INFO - __main__ - accuracy: 0.5836357421875 , auc: 0.8578830928641251 , f1:0.7360568524764723 ,mcc:  0.03434880165596129, recall_score:0.959
+08/27/2025 15:56:45 - INFO - __main__ - accuracy: 0.5812861328125 , auc: 0.8576775371456501 , f1:0.7341807176736531 ,mcc:  0.03392006569643765, recall_score:0.955
+08/27/2025 15:57:08 - INFO - __main__ - accuracy: 0.5820810546875 , auc: 0.8545809349951125 , f1:0.7348158672927155 ,mcc:  0.034105841470656886, recall_score:0.957
+08/27/2025 15:57:32 - INFO - __main__ - accuracy: 0.5798701171875 , auc: 0.8515942507331379 , f1:0.7330488475579096 ,mcc:  0.03337242436492703, recall_score:0.948
+08/27/2025 15:57:56 - INFO - __main__ - accuracy: 0.575873046875 , auc: 0.849419903714565 , f1:0.7298331646319933 ,mcc:  0.03370859378886437, recall_score:0.958
+08/27/2025 15:58:20 - INFO - __main__ - accuracy: 0.5809306640625 , auc: 0.8542804349951124 , f1:0.7338949061505929 ,mcc:  0.03414638411653868, recall_score:0.959
+08/27/2025 15:58:44 - INFO - __main__ - accuracy: 0.5889755859375 , auc: 0.8553972829912023 , f1:0.7403054291364541 ,mcc:  0.034245613283501244, recall_score:0.951
+08/27/2025 15:59:08 - INFO - __main__ - accuracy: 0.5775283203125 , auc: 0.8559280855327469 , f1:0.7311671187851226 ,mcc:  0.03351498780655651, recall_score:0.953
+08/27/2025 15:59:32 - INFO - __main__ - accuracy: 0.5826708984375 , auc: 0.8537304071358748 , f1:0.7352891517319879 ,mcc:  0.03377053593562808, recall_score:0.951
+08/27/2025 15:59:55 - INFO - __main__ - accuracy: 0.5763828125 , auc: 0.8525864848484848 , f1:0.7302434404543546 ,mcc:  0.03380924228616247, recall_score:0.959
+08/27/2025 16:00:19 - INFO - __main__ - accuracy: 0.576984375 , auc: 0.854999774682307 , f1:0.7307276444359359 ,mcc:  0.033853612693643675, recall_score:0.959
+08/27/2025 16:00:42 - INFO - __main__ - accuracy: 0.5804267578125 , auc: 0.8531086461388075 , f1:0.7334910326688504 ,mcc:  0.03417202555185389, recall_score:0.96
+08/27/2025 16:01:05 - INFO - __main__ - accuracy: 0.5836552734375 , auc: 0.8526525987292277 , f1:0.7360746763205738 ,mcc:  0.033907457335130536, recall_score:0.952
+08/27/2025 16:01:28 - INFO - __main__ - accuracy: 0.58451953125 , auc: 0.8523944354838711 , f1:0.7367647817766838 ,mcc:  0.03378247189395973, recall_score:0.949
+08/27/2025 16:01:51 - INFO - __main__ - accuracy: 0.581232421875 , auc: 0.8587067580645161 , f1:0.7341341818251441 ,mcc:  0.03461134709707418, recall_score:0.966
+08/27/2025 16:01:55 - INFO - __main__ - accuracy: 0.5790915975765306 , auc: 0.8567669242572845 , f1:0.7324207974021637 ,mcc:  0.03402117820680581, recall_score:0.9591836734693877
+08/27/2025 16:02:16 - INFO - __main__ - vali datasets totale metrics is below:
+08/27/2025 16:25:04 - INFO - __main__ - 整体准确率:0.580532225197987
+08/27/2025 16:26:52 - INFO - __main__ - 整体AUC: 0.8549700233627975
+08/27/2025 16:28:58 - INFO - __main__ - 整体f1: 0.7335762819262847
+08/27/2025 16:31:04 - INFO - __main__ - 整体recall: 0.957638029462254
+08/27/2025 16:32:58 - INFO - __main__ - 整体mcc: 0.034030621419019746
+Confusion Matrix:
+ [[0.5801636  0.4198364 ]
+ [0.04236197 0.95763803]]

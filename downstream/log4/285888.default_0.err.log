@@ -1,0 +1,497 @@
+samtools-1.20 remove successful
+cuda-11.8.0 remove successful
+gcc-12.2.0 remove successful
+htslib-1.21 remove successful
+gcc-12.2.0 loaded successful
+cuda-11.8.0 loaded successful
+Process #0 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00000_of_00040.arrow
+Process #1 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00001_of_00040.arrow
+Process #2 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00002_of_00040.arrow
+Process #3 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00003_of_00040.arrow
+Process #4 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00004_of_00040.arrow
+Process #5 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00005_of_00040.arrow
+Process #6 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00006_of_00040.arrow
+Process #7 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00007_of_00040.arrow
+Process #8 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00008_of_00040.arrow
+Process #9 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00009_of_00040.arrow
+Process #10 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00010_of_00040.arrow
+Process #11 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00011_of_00040.arrow
+Process #12 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00012_of_00040.arrow
+Process #13 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00013_of_00040.arrow
+Process #14 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00014_of_00040.arrow
+Process #15 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00015_of_00040.arrow
+Process #16 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00016_of_00040.arrow
+Process #17 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00017_of_00040.arrow
+Process #18 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00018_of_00040.arrow
+Process #19 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00019_of_00040.arrow
+Process #20 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00020_of_00040.arrow
+Process #21 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00021_of_00040.arrow
+Process #22 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00022_of_00040.arrow
+Process #23 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00023_of_00040.arrow
+Process #24 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00024_of_00040.arrow
+Process #25 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00025_of_00040.arrow
+Process #26 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00026_of_00040.arrow
+Process #27 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00027_of_00040.arrow
+Process #28 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00028_of_00040.arrow
+Process #29 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00029_of_00040.arrow
+Process #30 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00030_of_00040.arrow
+Process #31 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00031_of_00040.arrow
+Process #32 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00032_of_00040.arrow
+Process #33 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00033_of_00040.arrow
+Process #34 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00034_of_00040.arrow
+Process #35 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00035_of_00040.arrow
+Process #36 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00036_of_00040.arrow
+Process #37 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00037_of_00040.arrow
+Process #38 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00038_of_00040.arrow
+Process #39 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00039_of_00040.arrow
+Process #0 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00000_of_00040.arrow
+Process #1 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00001_of_00040.arrow
+Process #2 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00002_of_00040.arrow
+Process #3 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00003_of_00040.arrow
+Process #4 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00004_of_00040.arrow
+Process #5 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00005_of_00040.arrow
+Process #6 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00006_of_00040.arrow
+Process #7 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00007_of_00040.arrow
+Process #8 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00008_of_00040.arrow
+Process #9 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00009_of_00040.arrow
+Process #10 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00010_of_00040.arrow
+Process #11 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00011_of_00040.arrow
+Process #12 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00012_of_00040.arrow
+Process #13 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00013_of_00040.arrow
+Process #14 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00014_of_00040.arrow
+Process #15 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00015_of_00040.arrow
+Process #16 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00016_of_00040.arrow
+Process #17 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00017_of_00040.arrow
+Process #18 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00018_of_00040.arrow
+Process #19 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00019_of_00040.arrow
+Process #20 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00020_of_00040.arrow
+Process #21 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00021_of_00040.arrow
+Process #22 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00022_of_00040.arrow
+Process #23 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00023_of_00040.arrow
+Process #24 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00024_of_00040.arrow
+Process #25 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00025_of_00040.arrow
+Process #26 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00026_of_00040.arrow
+Process #27 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00027_of_00040.arrow
+Process #28 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00028_of_00040.arrow
+Process #29 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00029_of_00040.arrow
+Process #30 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00030_of_00040.arrow
+Process #31 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00031_of_00040.arrow
+Process #32 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00032_of_00040.arrow
+Process #33 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00033_of_00040.arrow
+Process #34 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00034_of_00040.arrow
+Process #35 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00035_of_00040.arrow
+Process #36 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00036_of_00040.arrow
+Process #37 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00037_of_00040.arrow
+Process #38 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00038_of_00040.arrow
+Process #39 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00039_of_00040.arrow
+Loading cached processed dataset at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_*_of_00040.arrow
+Concatenating 40 shards
+Process #0 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00000_of_00040.arrow
+Process #1 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00001_of_00040.arrow
+Process #2 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00002_of_00040.arrow
+Process #3 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00003_of_00040.arrow
+Process #4 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00004_of_00040.arrow
+Process #5 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00005_of_00040.arrow
+Process #6 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00006_of_00040.arrow
+Process #7 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00007_of_00040.arrow
+Process #8 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00008_of_00040.arrow
+Process #9 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00009_of_00040.arrow
+Process #10 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00010_of_00040.arrow
+Process #11 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00011_of_00040.arrow
+Process #12 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00012_of_00040.arrow
+Process #13 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00013_of_00040.arrow
+Process #14 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00014_of_00040.arrow
+Process #15 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00015_of_00040.arrow
+Process #16 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00016_of_00040.arrow
+Process #17 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00017_of_00040.arrow
+Process #18 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00018_of_00040.arrow
+Process #19 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00019_of_00040.arrow
+Process #20 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00020_of_00040.arrow
+Process #21 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00021_of_00040.arrow
+Process #22 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00022_of_00040.arrow
+Process #23 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00023_of_00040.arrow
+Process #24 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00024_of_00040.arrow
+Process #25 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00025_of_00040.arrow
+Process #26 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00026_of_00040.arrow
+Process #27 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00027_of_00040.arrow
+Process #28 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00028_of_00040.arrow
+Process #29 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00029_of_00040.arrow
+Process #30 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00030_of_00040.arrow
+Process #31 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00031_of_00040.arrow
+Process #32 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00032_of_00040.arrow
+Process #33 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00033_of_00040.arrow
+Process #34 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00034_of_00040.arrow
+Process #35 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00035_of_00040.arrow
+Process #36 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00036_of_00040.arrow
+Process #37 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00037_of_00040.arrow
+Process #38 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00038_of_00040.arrow
+Process #39 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00039_of_00040.arrow
+Process #0 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00000_of_00040.arrow
+Process #1 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00001_of_00040.arrow
+Process #2 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00002_of_00040.arrow
+Process #3 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00003_of_00040.arrow
+Process #4 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00004_of_00040.arrow
+Process #5 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00005_of_00040.arrow
+Process #6 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00006_of_00040.arrow
+Process #7 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00007_of_00040.arrow
+Process #8 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00008_of_00040.arrow
+Process #9 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00009_of_00040.arrow
+Process #10 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00010_of_00040.arrow
+Process #11 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00011_of_00040.arrow
+Process #12 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00012_of_00040.arrow
+Process #13 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00013_of_00040.arrow
+Process #14 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00014_of_00040.arrow
+Process #15 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00015_of_00040.arrow
+Process #16 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00016_of_00040.arrow
+Process #17 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00017_of_00040.arrow
+Process #18 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00018_of_00040.arrow
+Process #19 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00019_of_00040.arrow
+Process #20 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00020_of_00040.arrow
+Process #21 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00021_of_00040.arrow
+Process #22 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00022_of_00040.arrow
+Process #23 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00023_of_00040.arrow
+Process #24 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00024_of_00040.arrow
+Process #25 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00025_of_00040.arrow
+Process #26 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00026_of_00040.arrow
+Process #27 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00027_of_00040.arrow
+Process #28 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00028_of_00040.arrow
+Process #29 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00029_of_00040.arrow
+Process #30 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00030_of_00040.arrow
+Process #31 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00031_of_00040.arrow
+Process #32 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00032_of_00040.arrow
+Process #33 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00033_of_00040.arrow
+Process #34 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00034_of_00040.arrow
+Process #35 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00035_of_00040.arrow
+Process #36 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00036_of_00040.arrow
+Process #37 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00037_of_00040.arrow
+Process #38 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00038_of_00040.arrow
+Process #39 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_00039_of_00040.arrow
+Loading cached processed dataset at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_*_of_00040.arrow
+Concatenating 40 shards
+Loading cached processed dataset at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_*_of_00040.arrow
+Concatenating 40 shards
+Loading cached processed dataset at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/train/cache-2fda89ac064fe042_*_of_00040.arrow
+Concatenating 40 shards
+Process #0 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00000_of_00040.arrow
+Process #1 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00001_of_00040.arrow
+Process #2 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00002_of_00040.arrow
+Process #3 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00003_of_00040.arrow
+Process #4 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00004_of_00040.arrow
+Process #5 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00005_of_00040.arrow
+Process #6 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00006_of_00040.arrow
+Process #7 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00007_of_00040.arrow
+Process #8 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00008_of_00040.arrow
+Process #9 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00009_of_00040.arrow
+Process #10 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00010_of_00040.arrow
+Process #11 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00011_of_00040.arrow
+Process #12 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00012_of_00040.arrow
+Process #13 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00013_of_00040.arrow
+Process #14 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00014_of_00040.arrow
+Process #15 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00015_of_00040.arrow
+Process #16 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00016_of_00040.arrow
+Process #17 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00017_of_00040.arrow
+Process #18 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00018_of_00040.arrow
+Process #19 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00019_of_00040.arrow
+Process #20 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00020_of_00040.arrow
+Process #21 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00021_of_00040.arrow
+Process #22 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00022_of_00040.arrow
+Process #23 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00023_of_00040.arrow
+Process #24 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00024_of_00040.arrow
+Process #25 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00025_of_00040.arrow
+Process #26 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00026_of_00040.arrow
+Process #27 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00027_of_00040.arrow
+Process #28 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00028_of_00040.arrow
+Process #29 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00029_of_00040.arrow
+Process #30 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00030_of_00040.arrow
+Process #31 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00031_of_00040.arrow
+Process #32 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00032_of_00040.arrow
+Process #33 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00033_of_00040.arrow
+Process #34 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00034_of_00040.arrow
+Process #35 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00035_of_00040.arrow
+Process #36 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00036_of_00040.arrow
+Process #37 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00037_of_00040.arrow
+Process #38 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00038_of_00040.arrow
+Process #39 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00039_of_00040.arrow
+Loading cached processed dataset at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_*_of_00040.arrow
+Concatenating 40 shards
+Process #0 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00000_of_00040.arrow
+Process #1 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00001_of_00040.arrow
+Process #2 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00002_of_00040.arrow
+Process #3 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00003_of_00040.arrow
+Process #4 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00004_of_00040.arrow
+Process #5 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00005_of_00040.arrow
+Process #6 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00006_of_00040.arrow
+Process #7 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00007_of_00040.arrow
+Process #8 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00008_of_00040.arrow
+Process #9 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00009_of_00040.arrow
+Process #10 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00010_of_00040.arrow
+Process #11 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00011_of_00040.arrow
+Process #12 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00012_of_00040.arrow
+Process #13 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00013_of_00040.arrow
+Process #14 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00014_of_00040.arrow
+Process #15 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00015_of_00040.arrow
+Process #16 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00016_of_00040.arrow
+Process #17 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00017_of_00040.arrow
+Process #18 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00018_of_00040.arrow
+Process #19 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00019_of_00040.arrow
+Process #20 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00020_of_00040.arrow
+Process #21 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00021_of_00040.arrow
+Process #22 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00022_of_00040.arrow
+Process #23 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00023_of_00040.arrow
+Process #24 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00024_of_00040.arrow
+Process #25 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00025_of_00040.arrow
+Process #26 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00026_of_00040.arrow
+Process #27 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00027_of_00040.arrow
+Process #28 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00028_of_00040.arrow
+Process #29 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00029_of_00040.arrow
+Process #30 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00030_of_00040.arrow
+Process #31 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00031_of_00040.arrow
+Process #32 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00032_of_00040.arrow
+Process #33 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00033_of_00040.arrow
+[INFO|modeling_utils.py:3950] 2025-08-31 10:58:22,246 >> loading weights file /home/share/huadjyin/home/baiyong01/repo/genomix/model/mlm/integrated/checkpoint-16000/pytorch_model.bin
+Process #34 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00034_of_00040.arrow
+Process #35 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00035_of_00040.arrow
+Process #36 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00036_of_00040.arrow
+Process #37 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00037_of_00040.arrow
+Process #38 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00038_of_00040.arrow
+Process #39 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00039_of_00040.arrow
+Loading cached processed dataset at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_*_of_00040.arrow
+Concatenating 40 shards
+[INFO|modeling_utils.py:3950] 2025-08-31 10:58:22,452 >> loading weights file /home/share/huadjyin/home/baiyong01/repo/genomix/model/mlm/integrated/checkpoint-16000/pytorch_model.bin
+Process #0 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00000_of_00040.arrow
+Process #1 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00001_of_00040.arrow
+Process #2 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00002_of_00040.arrow
+Process #3 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00003_of_00040.arrow
+Process #4 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00004_of_00040.arrow
+Process #5 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00005_of_00040.arrow
+Process #6 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00006_of_00040.arrow
+Process #7 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00007_of_00040.arrow
+Process #8 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00008_of_00040.arrow
+Process #9 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00009_of_00040.arrow
+Process #10 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00010_of_00040.arrow
+Process #11 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00011_of_00040.arrow
+Process #12 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00012_of_00040.arrow
+Process #13 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00013_of_00040.arrow
+Process #14 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00014_of_00040.arrow
+Process #15 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00015_of_00040.arrow
+Process #16 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00016_of_00040.arrow
+Process #17 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00017_of_00040.arrow
+Process #18 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00018_of_00040.arrow
+Process #19 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00019_of_00040.arrow
+Process #20 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00020_of_00040.arrow
+Process #21 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00021_of_00040.arrow
+Process #22 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00022_of_00040.arrow
+Process #23 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00023_of_00040.arrow
+Process #24 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00024_of_00040.arrow
+Process #25 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00025_of_00040.arrow
+Process #26 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00026_of_00040.arrow
+Process #27 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00027_of_00040.arrow
+Process #28 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00028_of_00040.arrow
+Process #29 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00029_of_00040.arrow
+Process #30 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00030_of_00040.arrow
+Process #31 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00031_of_00040.arrow
+Process #32 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00032_of_00040.arrow
+Process #33 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00033_of_00040.arrow
+Process #34 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00034_of_00040.arrow
+Process #35 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00035_of_00040.arrow
+Process #36 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00036_of_00040.arrow
+Process #37 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00037_of_00040.arrow
+Process #38 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00038_of_00040.arrow
+Process #39 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00039_of_00040.arrow
+Process #0 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00000_of_00040.arrow
+Process #1 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00001_of_00040.arrow
+Process #2 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00002_of_00040.arrow
+Process #3 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00003_of_00040.arrow
+Process #4 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00004_of_00040.arrow
+Process #5 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00005_of_00040.arrow
+Process #6 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00006_of_00040.arrow
+Process #7 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00007_of_00040.arrow
+Process #8 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00008_of_00040.arrow
+Process #9 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00009_of_00040.arrow
+Process #10 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00010_of_00040.arrow
+Process #11 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00011_of_00040.arrow
+Process #12 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00012_of_00040.arrow
+Process #13 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00013_of_00040.arrow
+Process #14 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00014_of_00040.arrow
+Process #15 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00015_of_00040.arrow
+Process #16 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00016_of_00040.arrow
+Process #17 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00017_of_00040.arrow
+Process #18 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00018_of_00040.arrow
+Process #19 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00019_of_00040.arrow
+Process #20 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00020_of_00040.arrow
+Process #21 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00021_of_00040.arrow
+Process #22 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00022_of_00040.arrow
+Process #23 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00023_of_00040.arrow
+Process #24 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00024_of_00040.arrow
+Process #25 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00025_of_00040.arrow
+Process #26 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00026_of_00040.arrow
+Process #27 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00027_of_00040.arrow
+Process #28 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00028_of_00040.arrow
+Process #29 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00029_of_00040.arrow
+Process #30 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00030_of_00040.arrow
+Process #31 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00031_of_00040.arrow
+Process #32 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00032_of_00040.arrow
+Process #33 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00033_of_00040.arrow
+Process #34 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00034_of_00040.arrow
+Process #35 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00035_of_00040.arrow
+Process #36 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00036_of_00040.arrow
+Process #37 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00037_of_00040.arrow
+Process #38 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00038_of_00040.arrow
+Process #39 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_00039_of_00040.arrow
+Loading cached processed dataset at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_*_of_00040.arrow
+Concatenating 40 shards
+Loading cached processed dataset at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/vali/cache-c57015d64dc30efc_*_of_00040.arrow
+Concatenating 40 shards
+[INFO|modeling_utils.py:3950] 2025-08-31 10:58:22,777 >> loading weights file /home/share/huadjyin/home/baiyong01/repo/genomix/model/mlm/integrated/checkpoint-16000/pytorch_model.bin
+[INFO|modeling_utils.py:3950] 2025-08-31 10:58:22,830 >> loading weights file /home/share/huadjyin/home/baiyong01/repo/genomix/model/mlm/integrated/checkpoint-16000/pytorch_model.bin
+[INFO|modeling_utils.py:4849] 2025-08-31 10:58:24,483 >> All model checkpoint weights were used when initializing GenoMixForMaskedLM.
+
+[INFO|modeling_utils.py:4857] 2025-08-31 10:58:24,483 >> All the weights of GenoMixForMaskedLM were initialized from the model checkpoint at /home/share/huadjyin/home/baiyong01/repo/genomix/model/mlm/integrated/checkpoint-16000.
+If your task is similar to the task the model of the checkpoint was trained on, you can already use GenoMixForMaskedLM for predictions without further training.
+[INFO|modeling_utils.py:4849] 2025-08-31 10:58:24,717 >> All model checkpoint weights were used when initializing GenoMixForMaskedLM.
+
+[INFO|modeling_utils.py:4857] 2025-08-31 10:58:24,717 >> All the weights of GenoMixForMaskedLM were initialized from the model checkpoint at /home/share/huadjyin/home/baiyong01/repo/genomix/model/mlm/integrated/checkpoint-16000.
+If your task is similar to the task the model of the checkpoint was trained on, you can already use GenoMixForMaskedLM for predictions without further training.
+[INFO|modeling_utils.py:4849] 2025-08-31 10:58:25,017 >> All model checkpoint weights were used when initializing GenoMixForMaskedLM.
+
+[INFO|modeling_utils.py:4857] 2025-08-31 10:58:25,017 >> All the weights of GenoMixForMaskedLM were initialized from the model checkpoint at /home/share/huadjyin/home/baiyong01/repo/genomix/model/mlm/integrated/checkpoint-16000.
+If your task is similar to the task the model of the checkpoint was trained on, you can already use GenoMixForMaskedLM for predictions without further training.
+[INFO|modeling_utils.py:4849] 2025-08-31 10:58:25,105 >> All model checkpoint weights were used when initializing GenoMixForMaskedLM.
+
+[INFO|modeling_utils.py:4857] 2025-08-31 10:58:25,105 >> All the weights of GenoMixForMaskedLM were initialized from the model checkpoint at /home/share/huadjyin/home/baiyong01/repo/genomix/model/mlm/integrated/checkpoint-16000.
+If your task is similar to the task the model of the checkpoint was trained on, you can already use GenoMixForMaskedLM for predictions without further training.
+[INFO|trainer.py:684] 2025-08-31 10:58:30,729 >> max_steps is given, it will override any value given in num_train_epochs
+[INFO|trainer.py:734] 2025-08-31 10:58:30,729 >> Using auto half precision backend
+[INFO|trainer.py:2362] 2025-08-31 10:58:32,591 >> ***** Running training *****
+[INFO|trainer.py:2363] 2025-08-31 10:58:32,591 >>   Num examples = 5,839,023
+[INFO|trainer.py:2364] 2025-08-31 10:58:32,591 >>   Num Epochs = 17
+[INFO|trainer.py:2365] 2025-08-31 10:58:32,591 >>   Instantaneous batch size per device = 48
+[INFO|trainer.py:2368] 2025-08-31 10:58:32,591 >>   Total train batch size (w. parallel, distributed & accumulation) = 1,920
+[INFO|trainer.py:2369] 2025-08-31 10:58:32,591 >>   Gradient Accumulation steps = 10
+[INFO|trainer.py:2370] 2025-08-31 10:58:32,591 >>   Total optimization steps = 50,000
+[INFO|trainer.py:2371] 2025-08-31 10:58:32,604 >>   Number of trainable parameters = 2,043,404
+[INFO|trainer.py:4203] 2025-08-31 10:58:56,013 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-31 10:58:56,013 >>   Num examples = 20000
+[INFO|trainer.py:4208] 2025-08-31 10:58:56,013 >>   Batch size = 48
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_finetune_CRF.py", line 546, in <module>
+[rank2]:     main()
+[rank2]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_finetune_CRF.py", line 516, in main
+[rank2]:     train_result = trainer.train(resume_from_checkpoint=checkpoint, ignore_keys_for_eval=["aux_loss"])
+[rank2]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 2164, in train
+[rank2]:     return inner_training_loop(
+[rank2]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 2591, in _inner_training_loop
+[rank2]:     self._maybe_log_save_evaluate(
+[rank2]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 3049, in _maybe_log_save_evaluate
+[rank2]:     metrics = self._evaluate(trial, ignore_keys_for_eval)
+[rank2]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 3003, in _evaluate
+[rank2]:     metrics = self.evaluate(ignore_keys=ignore_keys_for_eval)
+[rank2]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/../downstream/finetune_tools/trainer_for_Genomix.py", line 1227, in evaluate
+[rank2]:     output = super().evaluate(eval_dataset=eval_dataset, ignore_keys=ignore_keys, metric_key_prefix=metric_key_prefix)  
+[rank2]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 4050, in evaluate
+[rank2]:     output = eval_loop(
+[rank2]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 4339, in evaluation_loop
+[rank2]:     metrics = self.compute_metrics(
+[rank2]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_finetune_CRF.py", line 215, in compute_metrics
+[rank2]:     label_ids, labels2  = eval_preds.label_ids
+[rank2]: ValueError: too many values to unpack (expected 2)
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_finetune_CRF.py", line 546, in <module>
+[rank1]:     main()
+[rank1]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_finetune_CRF.py", line 516, in main
+[rank1]:     train_result = trainer.train(resume_from_checkpoint=checkpoint, ignore_keys_for_eval=["aux_loss"])
+[rank1]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 2164, in train
+[rank1]:     return inner_training_loop(
+[rank1]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 2591, in _inner_training_loop
+[rank1]:     self._maybe_log_save_evaluate(
+[rank1]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 3049, in _maybe_log_save_evaluate
+[rank1]:     metrics = self._evaluate(trial, ignore_keys_for_eval)
+[rank1]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 3003, in _evaluate
+[rank1]:     metrics = self.evaluate(ignore_keys=ignore_keys_for_eval)
+[rank1]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/../downstream/finetune_tools/trainer_for_Genomix.py", line 1227, in evaluate
+[rank1]:     output = super().evaluate(eval_dataset=eval_dataset, ignore_keys=ignore_keys, metric_key_prefix=metric_key_prefix)  
+[rank1]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 4050, in evaluate
+[rank1]:     output = eval_loop(
+[rank1]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 4339, in evaluation_loop
+[rank1]:     metrics = self.compute_metrics(
+[rank1]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_finetune_CRF.py", line 215, in compute_metrics
+[rank1]:     label_ids, labels2  = eval_preds.label_ids
+[rank1]: ValueError: too many values to unpack (expected 2)
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_finetune_CRF.py", line 546, in <module>
+[rank3]:     main()
+[rank3]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_finetune_CRF.py", line 516, in main
+[rank3]:     train_result = trainer.train(resume_from_checkpoint=checkpoint, ignore_keys_for_eval=["aux_loss"])
+[rank3]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 2164, in train
+[rank3]:     return inner_training_loop(
+[rank3]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 2591, in _inner_training_loop
+[rank3]:     self._maybe_log_save_evaluate(
+[rank3]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 3049, in _maybe_log_save_evaluate
+[rank3]:     metrics = self._evaluate(trial, ignore_keys_for_eval)
+[rank3]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 3003, in _evaluate
+[rank3]:     metrics = self.evaluate(ignore_keys=ignore_keys_for_eval)
+[rank3]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/../downstream/finetune_tools/trainer_for_Genomix.py", line 1227, in evaluate
+[rank3]:     output = super().evaluate(eval_dataset=eval_dataset, ignore_keys=ignore_keys, metric_key_prefix=metric_key_prefix)  
+[rank3]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 4050, in evaluate
+[rank3]:     output = eval_loop(
+[rank3]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 4339, in evaluation_loop
+[rank3]:     metrics = self.compute_metrics(
+[rank3]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_finetune_CRF.py", line 215, in compute_metrics
+[rank3]:     label_ids, labels2  = eval_preds.label_ids
+[rank3]: ValueError: too many values to unpack (expected 2)
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_finetune_CRF.py", line 546, in <module>
+[rank0]:     main()
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_finetune_CRF.py", line 516, in main
+[rank0]:     train_result = trainer.train(resume_from_checkpoint=checkpoint, ignore_keys_for_eval=["aux_loss"])
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 2164, in train
+[rank0]:     return inner_training_loop(
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 2591, in _inner_training_loop
+[rank0]:     self._maybe_log_save_evaluate(
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 3049, in _maybe_log_save_evaluate
+[rank0]:     metrics = self._evaluate(trial, ignore_keys_for_eval)
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 3003, in _evaluate
+[rank0]:     metrics = self.evaluate(ignore_keys=ignore_keys_for_eval)
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/../downstream/finetune_tools/trainer_for_Genomix.py", line 1227, in evaluate
+[rank0]:     output = super().evaluate(eval_dataset=eval_dataset, ignore_keys=ignore_keys, metric_key_prefix=metric_key_prefix)  
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 4050, in evaluate
+[rank0]:     output = eval_loop(
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 4339, in evaluation_loop
+[rank0]:     metrics = self.compute_metrics(
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_finetune_CRF.py", line 215, in compute_metrics
+[rank0]:     label_ids, labels2  = eval_preds.label_ids
+[rank0]: ValueError: too many values to unpack (expected 2)
+W0831 11:00:27.271000 70376395982688 torch/distributed/elastic/multiprocessing/api.py:858] Sending process 3133104 closing signal SIGTERM
+W0831 11:00:27.271000 70376395982688 torch/distributed/elastic/multiprocessing/api.py:858] Sending process 3133105 closing signal SIGTERM
+W0831 11:00:27.272000 70376395982688 torch/distributed/elastic/multiprocessing/api.py:858] Sending process 3133106 closing signal SIGTERM
+E0831 11:00:27.800000 70376395982688 torch/distributed/elastic/multiprocessing/api.py:833] failed (exitcode: 1) local_rank: 3 (pid: 3133107) of binary: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/bin/python
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/bin/torchrun", line 33, in <module>
+    sys.exit(load_entry_point('torch==2.4.1+cuda118', 'console_scripts', 'torchrun')())
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 348, in wrapper
+    return f(*args, **kwargs)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/torch/distributed/run.py", line 901, in main
+    run(args)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/torch/distributed/run.py", line 892, in run
+    elastic_launch(
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 133, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 264, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+run_finetune_CRF.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2025-08-31_11:00:27
+  host      : cyclone001-agent-51
+  rank      : 3 (local_rank: 3)
+  exitcode  : 1 (pid: 3133107)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

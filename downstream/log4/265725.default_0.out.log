@@ -1,0 +1,1283 @@
+cyclone001-agent-27
+--nproc_per_node 4 --nnodes 1 --node_rank 0 --master_addr cyclone001-agent-27 --master_port 30342
+
+torchrun.sh ---------------
+NNODES=1, 
+HOST=cyclone001-agent-27,
+HOSTFILE=/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/log4/265725.nodefile, 
+MASTER_IP=cyclone001-agent-27, 
+HOST_RANK=1, 
+NODE_RANK=0
+---------------------------
+08/08/2025 12:49:25 - WARNING - __main__ - Process rank: 2, device: cuda:2, n_gpu: 1, distributed training: True, 16-bits training: False
+08/08/2025 12:49:25 - WARNING - __main__ - Process rank: 0, device: cuda:0, n_gpu: 1, distributed training: True, 16-bits training: False
+08/08/2025 12:49:25 - WARNING - __main__ - Process rank: 3, device: cuda:3, n_gpu: 1, distributed training: True, 16-bits training: False
+08/08/2025 12:49:25 - INFO - __main__ - loading last pretrain model from:/home/share/huadjyin/home/baiyong01/repo/genomix/model/mlm/integrated
+08/08/2025 12:49:25 - INFO - __main__ - Start generate dataset for /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427
+08/08/2025 12:49:25 - WARNING - __main__ - Process rank: 1, device: cuda:1, n_gpu: 1, distributed training: True, 16-bits training: False
+08/08/2025 12:49:44 - INFO - __main__ - generate finetune  dataset is DatasetDict({
+    train: Dataset({
+        features: ['input_ids', 'input_ner', 'variant_type', 'gene_name', 'CLNSIG', 'CLNSIG_id', 'AF', 'chr', 'pos', 'ref', 'alt', 'location'],
+        num_rows: 11975248
+    })
+    val: Dataset({
+        features: ['input_ids', 'input_ner', 'variant_type', 'gene_name', 'CLNSIG', 'CLNSIG_id', 'AF', 'chr', 'pos', 'ref', 'alt', 'location'],
+        num_rows: 1496906
+    })
+    test: Dataset({
+        features: ['input_ids', 'input_ner', 'variant_type', 'gene_name', 'CLNSIG', 'CLNSIG_id', 'AF', 'chr', 'pos', 'ref', 'alt', 'location'],
+        num_rows: 1496906
+    })
+})
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #0 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00000_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #1 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00001_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #2 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00002_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #3 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00003_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #4 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00004_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #5 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00005_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #6 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00006_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #7 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00007_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #8 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00008_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #9 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00009_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #10 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00010_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #11 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00011_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #12 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00012_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #13 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00013_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #14 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00014_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #15 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00015_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #16 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00016_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #17 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00017_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #18 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00018_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #19 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00019_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #20 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00020_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #21 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00021_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #22 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00022_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #23 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00023_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #24 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00024_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #25 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00025_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #26 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00026_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #27 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00027_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #28 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00028_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #29 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00029_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #30 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00030_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #31 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00031_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #32 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00032_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #33 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00033_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #34 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00034_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #35 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00035_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #36 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00036_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #37 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00037_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #38 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00038_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Process #39 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00039_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Loading cached processed dataset at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_*_of_00040.arrow
+08/08/2025 12:49:45 - INFO - datasets.arrow_dataset - Concatenating 40 shards
+08/08/2025 12:49:45 - INFO - __main__ - train_dataset  dataset is Dataset({
+    features: ['input_ids', 'input_ner', 'variant_type', 'gene_name', 'CLNSIG', 'CLNSIG_id', 'AF', 'chr', 'pos', 'ref', 'alt', 'location'],
+    num_rows: 6114554
+})
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #0 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00000_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #1 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00001_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #2 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00002_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #3 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00003_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #4 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00004_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #5 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00005_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #6 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00006_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #7 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00007_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #8 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00008_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #9 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00009_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #10 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00010_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #11 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00011_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #12 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00012_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #13 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00013_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #14 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00014_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #15 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00015_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #16 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00016_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #17 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00017_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #18 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00018_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #19 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00019_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #20 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00020_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #21 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00021_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #22 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00022_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #23 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00023_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #24 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00024_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #25 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00025_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #26 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00026_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #27 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00027_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #28 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00028_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #29 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00029_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #30 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00030_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #31 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00031_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #32 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00032_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #33 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00033_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #34 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00034_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #35 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00035_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #36 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00036_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #37 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00037_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #38 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00038_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Process #39 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00039_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Loading cached processed dataset at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_*_of_00040.arrow
+08/08/2025 12:49:46 - INFO - datasets.arrow_dataset - Concatenating 40 shards
+08/08/2025 12:50:10 - INFO - datasets.arrow_dataset - Loading cached processed dataset at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-4b80d39fdb044c64.arrow
+08/08/2025 12:50:13 - INFO - datasets.arrow_dataset - Loading cached processed dataset at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-e5dfcc5cef66b8d0.arrow
+08/08/2025 12:50:13 - INFO - __main__ - eval_dataset  dataset is Dataset({
+    features: ['input_ids', 'input_ner', 'variant_type', 'gene_name', 'CLNSIG', 'CLNSIG_id', 'AF', 'chr', 'pos', 'ref', 'alt', 'location', 'AF_class'],
+    num_rows: 763984
+})
+08/08/2025 12:50:13 - INFO - __main__ -  train dataset after downsample is: Dataset({
+    features: ['input_ids', 'AF_class', 'location'],
+    num_rows: 6114554
+})
+08/08/2025 12:50:13 - INFO - __main__ - train dataset is: Dataset({
+    features: ['input_ids', 'AF_class', 'location'],
+    num_rows: 20000
+})
+08/08/2025 12:50:13 - INFO - __main__ - vocab size load by tokenizer: 10
+08/08/2025 12:50:13 - INFO - __main__ - number of layers: 35
+08/08/2025 12:50:13 - INFO - __main__ - backbone_blocks_idx (end inclusive): ((0, 3), (5, 8), (10, 13), (15, 18), (20, 23), (25, 28), (30, 33))
+08/08/2025 12:50:13 - INFO - __main__ - attn_layer_idx: [4, 9, 14, 19, 24, 29, 34]
+08/08/2025 12:50:13 - INFO - __main__ - ffn_layer_idx: [0, 1, 2, 4, 5, 6, 7, 9, 10, 11, 12, 14, 15, 16, 17, 19, 20, 21, 22, 24, 25, 26, 27, 29, 30, 31, 32, 34]
+08/08/2025 12:50:13 - INFO - __main__ - moe_layer_idx: [3, 8, 13, 18, 23, 28, 33]
+08/08/2025 12:50:13 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+08/08/2025 12:50:13 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+08/08/2025 12:50:13 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+08/08/2025 12:50:13 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+08/08/2025 12:50:15 - INFO - __main__ - device: cpu
+08/08/2025 12:50:15 - INFO - __main__ - num params: 118093952
+08/08/2025 12:50:15 - WARNING - bitsandbytes.cextension - Could not find the bitsandbytes CUDA binary at PosixPath('/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cuda118.so')
+08/08/2025 12:50:15 - ERROR - bitsandbytes.cextension - Could not load bitsandbytes native library: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+08/08/2025 12:50:15 - WARNING - bitsandbytes.cextension - 
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+08/08/2025 12:50:15 - INFO - __main__ - num trainable params: 118093952
+08/08/2025 12:50:15 - INFO - __main__ - ^^^^^^^^tf32 is set: False
+08/08/2025 12:50:15 - INFO - __main__ - ^^^^^^^^fp16 = False
+08/08/2025 12:50:15 - INFO - __main__ - ^^^^^^^^Learning rate: 0.0006
+08/08/2025 12:50:15 - INFO - __main__ - ^^^^^^^^LR scheduler type : cosine
+08/08/2025 12:50:15 - WARNING - bitsandbytes.cextension - Could not find the bitsandbytes CUDA binary at PosixPath('/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cuda118.so')
+08/08/2025 12:50:15 - ERROR - bitsandbytes.cextension - Could not load bitsandbytes native library: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+08/08/2025 12:50:15 - WARNING - bitsandbytes.cextension - 
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+08/08/2025 12:50:15 - WARNING - bitsandbytes.cextension - Could not find the bitsandbytes CUDA binary at PosixPath('/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cuda118.so')
+08/08/2025 12:50:15 - ERROR - bitsandbytes.cextension - Could not load bitsandbytes native library: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+08/08/2025 12:50:15 - WARNING - bitsandbytes.cextension - 
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+08/08/2025 12:50:15 - WARNING - bitsandbytes.cextension - Could not find the bitsandbytes CUDA binary at PosixPath('/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cuda118.so')
+08/08/2025 12:50:15 - ERROR - bitsandbytes.cextension - Could not load bitsandbytes native library: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+08/08/2025 12:50:15 - WARNING - bitsandbytes.cextension - 
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+08/08/2025 12:50:16 - INFO - __main__ - finetuning model size: 120.1M parameters
+08/08/2025 12:50:16 - INFO - __main__ -  weights is : [0.5393362  6.85546952]
+08/08/2025 12:50:17 - WARNING - accelerate.utils.other - Detected kernel version 4.19.90, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+[2025-08-08 12:50:17,890] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-08-08 12:50:17,891] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-08-08 12:50:17,891] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-08-08 12:50:17,891] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+08/08/2025 12:50:24 - INFO - __main__ - >>>>>>>>>>>>>>>>Start finetuning and evaluatoin......
+cyclone001-agent-27:4192326:4192326 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-27:4192326:4192326 [0] NCCL INFO Bootstrap : Using eth0:172.16.6.251<0>
+cyclone001-agent-27:4192326:4192326 [0] NCCL INFO NET/Plugin : dlerror=libnccl-net.so: cannot open shared object file: No such file or directory No plugin found (libnccl-net.so), using internal implementation
+cyclone001-agent-27:4192326:4192326 [0] NCCL INFO cudaDriverVersion 12020
+NCCL version 2.20.5+cuda11.8
+cyclone001-agent-27:4192329:4192329 [3] NCCL INFO cudaDriverVersion 12020
+cyclone001-agent-27:4192328:4192328 [2] NCCL INFO cudaDriverVersion 12020
+cyclone001-agent-27:4192328:4192328 [2] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-27:4192329:4192329 [3] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-27:4192328:4192328 [2] NCCL INFO Bootstrap : Using eth0:172.16.6.251<0>
+cyclone001-agent-27:4192329:4192329 [3] NCCL INFO Bootstrap : Using eth0:172.16.6.251<0>
+cyclone001-agent-27:4192328:4192328 [2] NCCL INFO NET/Plugin : dlerror=libnccl-net.so: cannot open shared object file: No such file or directory No plugin found (libnccl-net.so), using internal implementation
+cyclone001-agent-27:4192329:4192329 [3] NCCL INFO NET/Plugin : dlerror=libnccl-net.so: cannot open shared object file: No such file or directory No plugin found (libnccl-net.so), using internal implementation
+cyclone001-agent-27:4192327:4192327 [1] NCCL INFO cudaDriverVersion 12020
+cyclone001-agent-27:4192327:4192327 [1] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-27:4192327:4192327 [1] NCCL INFO Bootstrap : Using eth0:172.16.6.251<0>
+cyclone001-agent-27:4192327:4192327 [1] NCCL INFO NET/Plugin : dlerror=libnccl-net.so: cannot open shared object file: No such file or directory No plugin found (libnccl-net.so), using internal implementation
+cyclone001-agent-27:4192329:2120 [3] NCCL INFO NCCL_IB_DISABLE set by environment to 0.
+cyclone001-agent-27:4192328:2119 [2] NCCL INFO NCCL_IB_DISABLE set by environment to 0.
+cyclone001-agent-27:4192326:2118 [0] NCCL INFO NCCL_IB_DISABLE set by environment to 0.
+cyclone001-agent-27:4192329:2120 [3] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-27:4192329:2120 [3] NCCL INFO NCCL_IB_HCA set to mlx5_0:1,mlx5_1:1,mlx5_2:1,mlx5_3:1
+cyclone001-agent-27:4192328:2119 [2] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-27:4192326:2118 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-27:4192328:2119 [2] NCCL INFO NCCL_IB_HCA set to mlx5_0:1,mlx5_1:1,mlx5_2:1,mlx5_3:1
+cyclone001-agent-27:4192326:2118 [0] NCCL INFO NCCL_IB_HCA set to mlx5_0:1,mlx5_1:1,mlx5_2:1,mlx5_3:1
+cyclone001-agent-27:4192329:2120 [3] NCCL INFO NET/IB : Using [0]={[0] mlx5_0:1/RoCE, [1] mlx5_1:1/RoCE} [1]={[2] mlx5_2:1/RoCE, [3] mlx5_3:1/RoCE} [RO]; OOB eth0:172.16.6.251<0>
+cyclone001-agent-27:4192328:2119 [2] NCCL INFO NET/IB : Using [0]={[0] mlx5_0:1/RoCE, [1] mlx5_1:1/RoCE} [1]={[2] mlx5_2:1/RoCE, [3] mlx5_3:1/RoCE} [RO]; OOB eth0:172.16.6.251<0>
+cyclone001-agent-27:4192326:2118 [0] NCCL INFO NET/IB : Using [0]={[0] mlx5_0:1/RoCE, [1] mlx5_1:1/RoCE} [1]={[2] mlx5_2:1/RoCE, [3] mlx5_3:1/RoCE} [RO]; OOB eth0:172.16.6.251<0>
+cyclone001-agent-27:4192329:2120 [3] NCCL INFO Using non-device net plugin version 0
+cyclone001-agent-27:4192329:2120 [3] NCCL INFO Using network IB
+cyclone001-agent-27:4192328:2119 [2] NCCL INFO Using non-device net plugin version 0
+cyclone001-agent-27:4192328:2119 [2] NCCL INFO Using network IB
+cyclone001-agent-27:4192326:2118 [0] NCCL INFO Using non-device net plugin version 0
+cyclone001-agent-27:4192326:2118 [0] NCCL INFO Using network IB
+cyclone001-agent-27:4192327:2125 [1] NCCL INFO NCCL_IB_DISABLE set by environment to 0.
+cyclone001-agent-27:4192327:2125 [1] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-27:4192327:2125 [1] NCCL INFO NCCL_IB_HCA set to mlx5_0:1,mlx5_1:1,mlx5_2:1,mlx5_3:1
+cyclone001-agent-27:4192327:2125 [1] NCCL INFO NET/IB : Using [0]={[0] mlx5_0:1/RoCE, [1] mlx5_1:1/RoCE} [1]={[2] mlx5_2:1/RoCE, [3] mlx5_3:1/RoCE} [RO]; OOB eth0:172.16.6.251<0>
+cyclone001-agent-27:4192327:2125 [1] NCCL INFO Using non-device net plugin version 0
+cyclone001-agent-27:4192327:2125 [1] NCCL INFO Using network IB
+cyclone001-agent-27:4192327:2125 [1] NCCL INFO comm 0x29194000 rank 1 nranks 4 cudaDev 1 nvmlDev 1 busId 2000 commId 0xd377a333674680ac - Init START
+cyclone001-agent-27:4192326:2118 [0] NCCL INFO comm 0x1cb35b40 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 1000 commId 0xd377a333674680ac - Init START
+cyclone001-agent-27:4192329:2120 [3] NCCL INFO comm 0x2a1b34c0 rank 3 nranks 4 cudaDev 3 nvmlDev 3 busId 82000 commId 0xd377a333674680ac - Init START
+cyclone001-agent-27:4192328:2119 [2] NCCL INFO comm 0x46d0fb00 rank 2 nranks 4 cudaDev 2 nvmlDev 2 busId 81000 commId 0xd377a333674680ac - Init START
+cyclone001-agent-27:4192327:2125 [1] NCCL INFO Setting affinity for GPU 1 to ffffffff
+cyclone001-agent-27:4192326:2118 [0] NCCL INFO Setting affinity for GPU 0 to ffffffff
+cyclone001-agent-27:4192329:2120 [3] NCCL INFO Setting affinity for GPU 3 to ffffffff,00000000,00000000
+cyclone001-agent-27:4192328:2119 [2] NCCL INFO Setting affinity for GPU 2 to ffffffff,00000000,00000000
+cyclone001-agent-27:4192328:2119 [2] NCCL INFO comm 0x46d0fb00 rank 2 nRanks 4 nNodes 1 localRanks 4 localRank 2 MNNVL 0
+cyclone001-agent-27:4192328:2119 [2] NCCL INFO Trees [0] 3/-1/-1->2->1 [1] 3/-1/-1->2->1
+cyclone001-agent-27:4192328:2119 [2] NCCL INFO P2P Chunksize set to 131072
+cyclone001-agent-27:4192327:2125 [1] NCCL INFO comm 0x29194000 rank 1 nRanks 4 nNodes 1 localRanks 4 localRank 1 MNNVL 0
+cyclone001-agent-27:4192329:2120 [3] NCCL INFO comm 0x2a1b34c0 rank 3 nRanks 4 nNodes 1 localRanks 4 localRank 3 MNNVL 0
+cyclone001-agent-27:4192326:2118 [0] NCCL INFO comm 0x1cb35b40 rank 0 nRanks 4 nNodes 1 localRanks 4 localRank 0 MNNVL 0
+cyclone001-agent-27:4192327:2125 [1] NCCL INFO Trees [0] 2/-1/-1->1->0 [1] 2/-1/-1->1->0
+cyclone001-agent-27:4192329:2120 [3] NCCL INFO Trees [0] -1/-1/-1->3->2 [1] -1/-1/-1->3->2
+cyclone001-agent-27:4192326:2118 [0] NCCL INFO Channel 00/02 :    0   1   2   3
+cyclone001-agent-27:4192327:2125 [1] NCCL INFO P2P Chunksize set to 131072
+cyclone001-agent-27:4192329:2120 [3] NCCL INFO P2P Chunksize set to 131072
+cyclone001-agent-27:4192326:2118 [0] NCCL INFO Channel 01/02 :    0   1   2   3
+cyclone001-agent-27:4192326:2118 [0] NCCL INFO Trees [0] 1/-1/-1->0->-1 [1] 1/-1/-1->0->-1
+cyclone001-agent-27:4192326:2118 [0] NCCL INFO P2P Chunksize set to 131072
+cyclone001-agent-27:4192328:2119 [2] NCCL INFO Channel 00 : 2[2] -> 3[3] via SHM/direct/direct
+cyclone001-agent-27:4192328:2119 [2] NCCL INFO Channel 01 : 2[2] -> 3[3] via SHM/direct/direct
+cyclone001-agent-27:4192327:2125 [1] NCCL INFO Channel 00 : 1[1] -> 2[2] via SHM/direct/direct
+cyclone001-agent-27:4192326:2118 [0] NCCL INFO Channel 00 : 0[0] -> 1[1] via SHM/direct/direct
+cyclone001-agent-27:4192329:2120 [3] NCCL INFO Channel 00 : 3[3] -> 0[0] via SHM/direct/direct
+cyclone001-agent-27:4192327:2125 [1] NCCL INFO Channel 01 : 1[1] -> 2[2] via SHM/direct/direct
+cyclone001-agent-27:4192326:2118 [0] NCCL INFO Channel 01 : 0[0] -> 1[1] via SHM/direct/direct
+cyclone001-agent-27:4192329:2120 [3] NCCL INFO Channel 01 : 3[3] -> 0[0] via SHM/direct/direct
+cyclone001-agent-27:4192326:2118 [0] NCCL INFO Connected all rings
+cyclone001-agent-27:4192327:2125 [1] NCCL INFO Connected all rings
+cyclone001-agent-27:4192329:2120 [3] NCCL INFO Connected all rings
+cyclone001-agent-27:4192328:2119 [2] NCCL INFO Connected all rings
+cyclone001-agent-27:4192329:2120 [3] NCCL INFO Channel 00 : 3[3] -> 2[2] via SHM/direct/direct
+cyclone001-agent-27:4192329:2120 [3] NCCL INFO Channel 01 : 3[3] -> 2[2] via SHM/direct/direct
+cyclone001-agent-27:4192328:2119 [2] NCCL INFO Channel 00 : 2[2] -> 1[1] via SHM/direct/direct
+cyclone001-agent-27:4192327:2125 [1] NCCL INFO Channel 00 : 1[1] -> 0[0] via SHM/direct/direct
+cyclone001-agent-27:4192328:2119 [2] NCCL INFO Channel 01 : 2[2] -> 1[1] via SHM/direct/direct
+cyclone001-agent-27:4192327:2125 [1] NCCL INFO Channel 01 : 1[1] -> 0[0] via SHM/direct/direct
+cyclone001-agent-27:4192326:2118 [0] NCCL INFO Connected all trees
+cyclone001-agent-27:4192329:2120 [3] NCCL INFO Connected all trees
+cyclone001-agent-27:4192329:2120 [3] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+cyclone001-agent-27:4192329:2120 [3] NCCL INFO 2 coll channels, 0 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+cyclone001-agent-27:4192328:2119 [2] NCCL INFO Connected all trees
+cyclone001-agent-27:4192327:2125 [1] NCCL INFO Connected all trees
+cyclone001-agent-27:4192326:2118 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+cyclone001-agent-27:4192328:2119 [2] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+cyclone001-agent-27:4192327:2125 [1] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+cyclone001-agent-27:4192326:2118 [0] NCCL INFO 2 coll channels, 0 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+cyclone001-agent-27:4192328:2119 [2] NCCL INFO 2 coll channels, 0 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+cyclone001-agent-27:4192327:2125 [1] NCCL INFO 2 coll channels, 0 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+cyclone001-agent-27:4192327:2125 [1] NCCL INFO comm 0x29194000 rank 1 nranks 4 cudaDev 1 nvmlDev 1 busId 2000 commId 0xd377a333674680ac - Init COMPLETE
+cyclone001-agent-27:4192329:2120 [3] NCCL INFO comm 0x2a1b34c0 rank 3 nranks 4 cudaDev 3 nvmlDev 3 busId 82000 commId 0xd377a333674680ac - Init COMPLETE
+cyclone001-agent-27:4192326:2118 [0] NCCL INFO comm 0x1cb35b40 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 1000 commId 0xd377a333674680ac - Init COMPLETE
+cyclone001-agent-27:4192328:2119 [2] NCCL INFO comm 0x46d0fb00 rank 2 nranks 4 cudaDev 2 nvmlDev 2 busId 81000 commId 0xd377a333674680ac - Init COMPLETE
+{'loss': 0.0019, 'grad_norm': 0.008556732907891273, 'learning_rate': 1.1999999999999999e-05, 'epoch': 0.00628002637611078}
+{'loss': 0.0018, 'grad_norm': 0.007863054051995277, 'learning_rate': 2.3999999999999997e-05, 'epoch': 0.01256005275222156}
+{'loss': 0.0017, 'grad_norm': 0.0061137257143855095, 'learning_rate': 3.5999999999999994e-05, 'epoch': 0.01884007912833234}
+{'loss': 0.0016, 'grad_norm': 0.004704926162958145, 'learning_rate': 4.7999999999999994e-05, 'epoch': 0.02512010550444312}
+{'loss': 0.0015, 'grad_norm': 0.0030867322348058224, 'learning_rate': 5.9999999999999995e-05, 'epoch': 0.0314001318805539}
+{'eval_loss': 0.00014102303248364478, 'eval_accuracy': 0.50785, 'eval_auc': 0.5167300804741427, 'eval_f1': 0.34210322655524605, 'eval_mcc': 0.0015875428826679075, 'eval_recall': 0.50785, 'eval_runtime': 54.6897, 'eval_samples_per_second': 365.699, 'eval_steps_per_second': 1.92, 'epoch': 0.0314001318805539}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'loss': 0.0014, 'grad_norm': 0.001565955695696175, 'learning_rate': 7.199999999999999e-05, 'epoch': 0.03768015825666468}
+{'loss': 0.0014, 'grad_norm': 0.0015459085116162896, 'learning_rate': 8.4e-05, 'epoch': 0.043960184632775456}
+{'loss': 0.0013, 'grad_norm': 0.0007265539607033134, 'learning_rate': 9.599999999999999e-05, 'epoch': 0.05024021100888624}
+{'loss': 0.0013, 'grad_norm': 0.0006483993493020535, 'learning_rate': 0.00010799999999999998, 'epoch': 0.056520237384997014}
+{'loss': 0.0013, 'grad_norm': 0.0021290185395628214, 'learning_rate': 0.00011999999999999999, 'epoch': 0.0628002637611078}
+{'eval_loss': 0.00012509913358371705, 'eval_accuracy': 0.4945, 'eval_auc': 0.6297739189227375, 'eval_f1': 0.34878449057303235, 'eval_mcc': 0.05774226713388216, 'eval_recall': 0.4945, 'eval_runtime': 54.2204, 'eval_samples_per_second': 368.865, 'eval_steps_per_second': 1.937, 'epoch': 0.0628002637611078}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'loss': 0.0012, 'grad_norm': 0.0007474113372154534, 'learning_rate': 0.00013199999999999998, 'epoch': 0.06908029013721857}
+{'loss': 0.0012, 'grad_norm': 0.0010323891183361411, 'learning_rate': 0.00014399999999999998, 'epoch': 0.07536031651332936}
+{'loss': 0.0012, 'grad_norm': 0.0007624849677085876, 'learning_rate': 0.000156, 'epoch': 0.08164034288944014}
+{'loss': 0.0012, 'grad_norm': 0.0010459191398695111, 'learning_rate': 0.000168, 'epoch': 0.08792036926555091}
+{'loss': 0.0011, 'grad_norm': 0.0013393211411312222, 'learning_rate': 0.00017999999999999998, 'epoch': 0.09420039564166169}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'eval_loss': 0.00011174847168149427, 'eval_accuracy': 0.50875, 'eval_auc': 0.6799892368466285, 'eval_f1': 0.3665191988782506, 'eval_mcc': 0.14808285412517957, 'eval_recall': 0.50875, 'eval_runtime': 54.8537, 'eval_samples_per_second': 364.606, 'eval_steps_per_second': 1.914, 'epoch': 0.09420039564166169}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'loss': 0.0011, 'grad_norm': 0.0005650389939546585, 'learning_rate': 0.00019199999999999998, 'epoch': 0.10048042201777248}
+{'loss': 0.0011, 'grad_norm': 0.0009393725777044892, 'learning_rate': 0.000204, 'epoch': 0.10676044839388325}
+{'loss': 0.0011, 'grad_norm': 0.0008405683329328895, 'learning_rate': 0.00021599999999999996, 'epoch': 0.11304047476999403}
+{'loss': 0.0011, 'grad_norm': 0.00081340764882043, 'learning_rate': 0.00022799999999999999, 'epoch': 0.11932050114610482}
+{'loss': 0.0011, 'grad_norm': 0.0005910586332902312, 'learning_rate': 0.00023999999999999998, 'epoch': 0.1256005275222156}
+{'eval_loss': 0.00010800016025314108, 'eval_accuracy': 0.5075, 'eval_auc': 0.6843112978775915, 'eval_f1': 0.3673127218183391, 'eval_mcc': 0.15395549124578758, 'eval_recall': 0.5075, 'eval_runtime': 55.7646, 'eval_samples_per_second': 358.651, 'eval_steps_per_second': 1.883, 'epoch': 0.1256005275222156}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'loss': 0.0011, 'grad_norm': 0.0005339048220776021, 'learning_rate': 0.00025199999999999995, 'epoch': 0.13188055389832637}
+{'loss': 0.0011, 'grad_norm': 0.0005698858294636011, 'learning_rate': 0.00026399999999999997, 'epoch': 0.13816058027443714}
+{'loss': 0.0011, 'grad_norm': 0.0008127929177135229, 'learning_rate': 0.000276, 'epoch': 0.14444060665054792}
+{'loss': 0.0011, 'grad_norm': 0.0005122459260746837, 'learning_rate': 0.00028799999999999995, 'epoch': 0.15072063302665872}
+{'loss': 0.0011, 'grad_norm': 0.0006404413725249469, 'learning_rate': 0.0003, 'epoch': 0.1570006594027695}
+{'eval_loss': 0.0001072159138857387, 'eval_accuracy': 0.5056, 'eval_auc': 0.6886011645074371, 'eval_f1': 0.366201066165731, 'eval_mcc': 0.14977192803046846, 'eval_recall': 0.5056, 'eval_runtime': 54.2644, 'eval_samples_per_second': 368.566, 'eval_steps_per_second': 1.935, 'epoch': 0.1570006594027695}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-500
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-500
+
+
+{'loss': 0.0011, 'grad_norm': 0.0006956224096938968, 'learning_rate': 0.000312, 'epoch': 0.16328068577888027}
+{'loss': 0.0011, 'grad_norm': 0.00041987610165961087, 'learning_rate': 0.000324, 'epoch': 0.16956071215499105}
+{'loss': 0.0011, 'grad_norm': 0.0006860420689918101, 'learning_rate': 0.000336, 'epoch': 0.17584073853110183}
+{'loss': 0.0011, 'grad_norm': 0.00046964644570834935, 'learning_rate': 0.00034799999999999995, 'epoch': 0.1821207649072126}
+{'loss': 0.0011, 'grad_norm': 0.0010669102193787694, 'learning_rate': 0.00035999999999999997, 'epoch': 0.18840079128332338}
+{'eval_loss': 0.00010750565706985071, 'eval_accuracy': 0.5018, 'eval_auc': 0.689386824116515, 'eval_f1': 0.3655477396188138, 'eval_mcc': 0.14916214408234876, 'eval_recall': 0.5018, 'eval_runtime': 54.711, 'eval_samples_per_second': 365.557, 'eval_steps_per_second': 1.919, 'epoch': 0.18840079128332338}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'loss': 0.0011, 'grad_norm': 0.0005734983133152127, 'learning_rate': 0.000372, 'epoch': 0.19468081765943418}
+{'loss': 0.0011, 'grad_norm': 0.0005248883389867842, 'learning_rate': 0.00038399999999999996, 'epoch': 0.20096084403554496}
+{'loss': 0.0011, 'grad_norm': 0.0005752186407335103, 'learning_rate': 0.000396, 'epoch': 0.20724087041165573}
+{'loss': 0.0011, 'grad_norm': 0.0005735075101256371, 'learning_rate': 0.000408, 'epoch': 0.2135208967877665}
+{'loss': 0.0011, 'grad_norm': 0.0006613475270569324, 'learning_rate': 0.00041999999999999996, 'epoch': 0.21980092316387728}
+{'eval_loss': 0.00010620690591167659, 'eval_accuracy': 0.5076, 'eval_auc': 0.6931421578307605, 'eval_f1': 0.36736580094371946, 'eval_mcc': 0.15404155489230698, 'eval_recall': 0.5076, 'eval_runtime': 54.8264, 'eval_samples_per_second': 364.788, 'eval_steps_per_second': 1.915, 'epoch': 0.21980092316387728}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'loss': 0.0011, 'grad_norm': 0.0006148056709207594, 'learning_rate': 0.00043199999999999993, 'epoch': 0.22608094953998806}
+{'loss': 0.0011, 'grad_norm': 0.0006697706412523985, 'learning_rate': 0.00044399999999999995, 'epoch': 0.23236097591609886}
+{'loss': 0.0011, 'grad_norm': 0.0006126853404566646, 'learning_rate': 0.00045599999999999997, 'epoch': 0.23864100229220964}
+{'loss': 0.0011, 'grad_norm': 0.00044330841046757996, 'learning_rate': 0.000468, 'epoch': 0.2449210286683204}
+{'loss': 0.0011, 'grad_norm': 0.0005041075055487454, 'learning_rate': 0.00047999999999999996, 'epoch': 0.2512010550444312}
+{'eval_loss': 0.00010683725122362375, 'eval_accuracy': 0.5016, 'eval_auc': 0.6911498989906119, 'eval_f1': 0.36507521834828255, 'eval_mcc': 0.14772992762361734, 'eval_recall': 0.5016, 'eval_runtime': 55.3623, 'eval_samples_per_second': 361.257, 'eval_steps_per_second': 1.897, 'epoch': 0.2512010550444312}
+{'loss': 0.0011, 'grad_norm': 0.0006891878438182175, 'learning_rate': 0.0004919999999999999, 'epoch': 0.257481081420542}
+{'loss': 0.0011, 'grad_norm': 0.0008087177411653101, 'learning_rate': 0.0005039999999999999, 'epoch': 0.26376110779665274}
+{'loss': 0.0011, 'grad_norm': 0.0004047570109833032, 'learning_rate': 0.000516, 'epoch': 0.27004113417276354}
+{'loss': 0.0011, 'grad_norm': 0.0005272103007882833, 'learning_rate': 0.0005279999999999999, 'epoch': 0.2763211605488743}
+{'loss': 0.0011, 'grad_norm': 0.0007149507291615009, 'learning_rate': 0.00054, 'epoch': 0.2826011869249851}
+{'eval_loss': 0.00010631167970132083, 'eval_accuracy': 0.50895, 'eval_auc': 0.6924207300738806, 'eval_f1': 0.36729379233178255, 'eval_mcc': 0.15207971900837078, 'eval_recall': 0.50895, 'eval_runtime': 54.9735, 'eval_samples_per_second': 363.812, 'eval_steps_per_second': 1.91, 'epoch': 0.2826011869249851}
+{'loss': 0.0011, 'grad_norm': 0.00041066910489462316, 'learning_rate': 0.000552, 'epoch': 0.28888121330109584}
+{'loss': 0.0011, 'grad_norm': 0.00036204003845341504, 'learning_rate': 0.0005639999999999999, 'epoch': 0.29516123967720664}
+{'loss': 0.0011, 'grad_norm': 0.0003162597422488034, 'learning_rate': 0.0005759999999999999, 'epoch': 0.30144126605331745}
+{'loss': 0.0011, 'grad_norm': 0.0005747299874201417, 'learning_rate': 0.000588, 'epoch': 0.3077212924294282}
+{'loss': 0.0011, 'grad_norm': 0.000659208744764328, 'learning_rate': 0.0006, 'epoch': 0.314001318805539}
+{'eval_loss': 0.0001058419220498763, 'eval_accuracy': 0.50625, 'eval_auc': 0.6936111791271892, 'eval_f1': 0.3667476095004419, 'eval_mcc': 0.15204909412379544, 'eval_recall': 0.50625, 'eval_runtime': 59.4593, 'eval_samples_per_second': 336.365, 'eval_steps_per_second': 1.766, 'epoch': 0.314001318805539}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-1000
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-1000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-1000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-1000
+
+
+08/08/2025 16:59:40 - WARNING - huggingface_hub.repocard - Repo card metadata block was not found. Setting CardData to empty.
+{'loss': 0.0011, 'grad_norm': 0.0010742908343672752, 'learning_rate': 0.0005999997533626892, 'epoch': 0.32028134518164975}
+{'loss': 0.0011, 'grad_norm': 0.0007074180757626891, 'learning_rate': 0.0005999990134511627, 'epoch': 0.32656137155776055}
+{'loss': 0.0011, 'grad_norm': 0.0007606014842167497, 'learning_rate': 0.0005999977802666371, 'epoch': 0.3328413979338713}
+{'loss': 0.0011, 'grad_norm': 0.000676930183544755, 'learning_rate': 0.0005999960538111399, 'epoch': 0.3391214243099821}
+{'loss': 0.0011, 'grad_norm': 0.00041816532029770315, 'learning_rate': 0.0005999938340875097, 'epoch': 0.3454014506860929}
+{'eval_loss': 0.00010513844608794898, 'eval_accuracy': 0.5119, 'eval_auc': 0.6968506838600476, 'eval_f1': 0.3684206548812686, 'eval_mcc': 0.15593621442489033, 'eval_recall': 0.5119, 'eval_runtime': 59.4673, 'eval_samples_per_second': 336.319, 'eval_steps_per_second': 1.766, 'epoch': 0.3454014506860929}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'loss': 0.0011, 'grad_norm': 0.00038298635627143085, 'learning_rate': 0.0005999911210993967, 'epoch': 0.35168147706220365}
+{'loss': 0.0011, 'grad_norm': 0.00047961482778191566, 'learning_rate': 0.0005999879148512613, 'epoch': 0.35796150343831445}
+{'loss': 0.0011, 'grad_norm': 0.0005877399817109108, 'learning_rate': 0.0005999842153483755, 'epoch': 0.3642415298144252}
+{'loss': 0.0011, 'grad_norm': 0.0005724102957174182, 'learning_rate': 0.0005999800225968224, 'epoch': 0.370521556190536}
+{'loss': 0.001, 'grad_norm': 0.0003854251990560442, 'learning_rate': 0.0005999753366034957, 'epoch': 0.37680158256664675}
+{'eval_loss': 0.00010495072638150305, 'eval_accuracy': 0.5094, 'eval_auc': 0.6965380980231194, 'eval_f1': 0.3681822570901938, 'eval_mcc': 0.1560258163677622, 'eval_recall': 0.5094, 'eval_runtime': 60.5423, 'eval_samples_per_second': 330.348, 'eval_steps_per_second': 1.734, 'epoch': 0.37680158256664675}
+{'loss': 0.0011, 'grad_norm': 0.000530686229467392, 'learning_rate': 0.0005999701573761004, 'epoch': 0.38308160894275756}
+{'loss': 0.0011, 'grad_norm': 0.0004847023810725659, 'learning_rate': 0.0005999644849231526, 'epoch': 0.38936163531886836}
+{'loss': 0.0011, 'grad_norm': 0.0005501110572367907, 'learning_rate': 0.0005999583192539789, 'epoch': 0.3956416616949791}
+{'loss': 0.0011, 'grad_norm': 0.0004134617920499295, 'learning_rate': 0.0005999516603787174, 'epoch': 0.4019216880710899}
+{'loss': 0.0011, 'grad_norm': 0.00047324871411547065, 'learning_rate': 0.0005999445083083169, 'epoch': 0.40820171444720066}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'eval_loss': 0.00010498170740902424, 'eval_accuracy': 0.5117, 'eval_auc': 0.697057590901259, 'eval_f1': 0.3687530173149805, 'eval_mcc': 0.15771170659909034, 'eval_recall': 0.5117, 'eval_runtime': 60.6462, 'eval_samples_per_second': 329.782, 'eval_steps_per_second': 1.731, 'epoch': 0.40820171444720066}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'loss': 0.0011, 'grad_norm': 0.0007676390232518315, 'learning_rate': 0.0005999368630545373, 'epoch': 0.41448174082331146}
+{'loss': 0.0011, 'grad_norm': 0.00046952255070209503, 'learning_rate': 0.0005999287246299492, 'epoch': 0.42076176719942227}
+{'loss': 0.001, 'grad_norm': 0.00036238323082216084, 'learning_rate': 0.000599920093047934, 'epoch': 0.427041793575533}
+{'loss': 0.0011, 'grad_norm': 0.0003392046201042831, 'learning_rate': 0.0005999109683226846, 'epoch': 0.4333218199516438}
+{'loss': 0.001, 'grad_norm': 0.0004505141987465322, 'learning_rate': 0.0005999013504692039, 'epoch': 0.43960184632775456}
+{'eval_loss': 0.00010552315507084131, 'eval_accuracy': 0.5089, 'eval_auc': 0.6951914547943466, 'eval_f1': 0.36786447982446896, 'eval_mcc': 0.15512282512301015, 'eval_recall': 0.5089, 'eval_runtime': 60.6781, 'eval_samples_per_second': 329.608, 'eval_steps_per_second': 1.73, 'epoch': 0.43960184632775456}
+{'loss': 0.0011, 'grad_norm': 0.00029080049716867507, 'learning_rate': 0.0005998912395033063, 'epoch': 0.44588187270386537}
+{'loss': 0.0011, 'grad_norm': 0.00037121414788998663, 'learning_rate': 0.0005998806354416167, 'epoch': 0.4521618990799761}
+{'loss': 0.0011, 'grad_norm': 0.0005163584719412029, 'learning_rate': 0.0005998695383015707, 'epoch': 0.4584419254560869}
+{'loss': 0.0011, 'grad_norm': 0.0005528407637029886, 'learning_rate': 0.0005998579481014148, 'epoch': 0.4647219518321977}
+{'loss': 0.0011, 'grad_norm': 0.00044217571849003434, 'learning_rate': 0.0005998458648602063, 'epoch': 0.47100197820830847}
+{'eval_loss': 0.00010427438246551901, 'eval_accuracy': 0.5116, 'eval_auc': 0.7005086621758064, 'eval_f1': 0.36897680310251046, 'eval_mcc': 0.15888321132342736, 'eval_recall': 0.5116, 'eval_runtime': 60.4445, 'eval_samples_per_second': 330.882, 'eval_steps_per_second': 1.737, 'epoch': 0.47100197820830847}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-1500
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-1500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-1500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-1500
+
+
+{'loss': 0.0011, 'grad_norm': 0.0005267683300189674, 'learning_rate': 0.0005998332885978129, 'epoch': 0.4772820045844193}
+{'loss': 0.001, 'grad_norm': 0.0003794108924921602, 'learning_rate': 0.0005998202193349132, 'epoch': 0.48356203096053}
+{'loss': 0.001, 'grad_norm': 0.00041428738040849566, 'learning_rate': 0.0005998066570929964, 'epoch': 0.4898420573366408}
+{'loss': 0.001, 'grad_norm': 0.00032787732197903097, 'learning_rate': 0.000599792601894362, 'epoch': 0.49612208371275157}
+{'loss': 0.0011, 'grad_norm': 0.0003180310595780611, 'learning_rate': 0.0005997780537621202, 'epoch': 0.5024021100888624}
+{'eval_loss': 0.00010446460510138422, 'eval_accuracy': 0.50735, 'eval_auc': 0.6989812348723051, 'eval_f1': 0.367578445935435, 'eval_mcc': 0.15533437084431154, 'eval_recall': 0.50735, 'eval_runtime': 59.9085, 'eval_samples_per_second': 333.843, 'eval_steps_per_second': 1.753, 'epoch': 0.5024021100888624}
+{'loss': 0.001, 'grad_norm': 0.0003446706396061927, 'learning_rate': 0.000599763012720192, 'epoch': 0.5086821364649732}
+{'loss': 0.0011, 'grad_norm': 0.0004996033967472613, 'learning_rate': 0.0005997474787933085, 'epoch': 0.514962162841084}
+{'loss': 0.001, 'grad_norm': 0.00035017883055843413, 'learning_rate': 0.0005997314520070113, 'epoch': 0.5212421892171947}
+{'loss': 0.001, 'grad_norm': 0.000342451297910884, 'learning_rate': 0.0005997149323876525, 'epoch': 0.5275222155933055}
+{'loss': 0.0011, 'grad_norm': 0.0005338873015716672, 'learning_rate': 0.0005996979199623944, 'epoch': 0.5338022419694163}
+{'eval_loss': 0.00010482089419383556, 'eval_accuracy': 0.50925, 'eval_auc': 0.6974434939695016, 'eval_f1': 0.36787941386227524, 'eval_mcc': 0.1551171659658934, 'eval_recall': 0.50925, 'eval_runtime': 59.3996, 'eval_samples_per_second': 336.703, 'eval_steps_per_second': 1.768, 'epoch': 0.5338022419694163}
+{'loss': 0.0011, 'grad_norm': 0.00033476317184977233, 'learning_rate': 0.0005996804147592096, 'epoch': 0.5400822683455271}
+{'loss': 0.001, 'grad_norm': 0.0004320774751249701, 'learning_rate': 0.0005996624168068812, 'epoch': 0.5463622947216378}
+{'loss': 0.0011, 'grad_norm': 0.00040400377474725246, 'learning_rate': 0.000599643926135002, 'epoch': 0.5526423210977486}
+{'loss': 0.001, 'grad_norm': 0.0004204479919280857, 'learning_rate': 0.0005996249427739756, 'epoch': 0.5589223474738594}
+{'loss': 0.0011, 'grad_norm': 0.0004007863171864301, 'learning_rate': 0.0005996054667550153, 'epoch': 0.5652023738499702}
+{'eval_loss': 0.00010418910824228078, 'eval_accuracy': 0.50845, 'eval_auc': 0.700770034709686, 'eval_f1': 0.3679159024496938, 'eval_mcc': 0.15590494632443058, 'eval_recall': 0.50845, 'eval_runtime': 60.0143, 'eval_samples_per_second': 333.254, 'eval_steps_per_second': 1.75, 'epoch': 0.5652023738499702}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'loss': 0.001, 'grad_norm': 0.000398007599869743, 'learning_rate': 0.0005995854981101443, 'epoch': 0.571482400226081}
+{'loss': 0.001, 'grad_norm': 0.00029807965620420873, 'learning_rate': 0.0005995650368721963, 'epoch': 0.5777624266021917}
+{'loss': 0.0011, 'grad_norm': 0.0004190683248452842, 'learning_rate': 0.0005995440830748144, 'epoch': 0.5840424529783025}
+{'loss': 0.0011, 'grad_norm': 0.0003861216246150434, 'learning_rate': 0.000599522636752452, 'epoch': 0.5903224793544133}
+{'loss': 0.001, 'grad_norm': 0.0004076968180015683, 'learning_rate': 0.0005995006979403723, 'epoch': 0.5966025057305241}
+{'eval_loss': 0.00010430775728309527, 'eval_accuracy': 0.5094, 'eval_auc': 0.6995025738972522, 'eval_f1': 0.3680917757754988, 'eval_mcc': 0.15609415205213353, 'eval_recall': 0.5094, 'eval_runtime': 60.661, 'eval_samples_per_second': 329.701, 'eval_steps_per_second': 1.731, 'epoch': 0.5966025057305241}
+{'loss': 0.001, 'grad_norm': 0.0003925719065591693, 'learning_rate': 0.0005994782666746478, 'epoch': 0.6028825321066349}
+{'loss': 0.001, 'grad_norm': 0.0002687358355615288, 'learning_rate': 0.0005994553429921615, 'epoch': 0.6091625584827456}
+{'loss': 0.001, 'grad_norm': 0.0005890038446523249, 'learning_rate': 0.0005994319269306054, 'epoch': 0.6154425848588564}
+{'loss': 0.001, 'grad_norm': 0.000339536985848099, 'learning_rate': 0.0005994080185284814, 'epoch': 0.6217226112349672}
+{'loss': 0.001, 'grad_norm': 0.00032347271917387843, 'learning_rate': 0.0005993836178251009, 'epoch': 0.628002637611078}
+{'eval_loss': 0.00010409633250674233, 'eval_accuracy': 0.5111, 'eval_auc': 0.7004927399346458, 'eval_f1': 0.36855687567450784, 'eval_mcc': 0.15700786321965535, 'eval_recall': 0.5111, 'eval_runtime': 59.6821, 'eval_samples_per_second': 335.109, 'eval_steps_per_second': 1.759, 'epoch': 0.628002637611078}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-2000
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-2000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-2000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-2000
+
+
+{'loss': 0.001, 'grad_norm': 0.00039607519283890724, 'learning_rate': 0.0005993587248605846, 'epoch': 0.6342826639871888}
+{'loss': 0.0011, 'grad_norm': 0.0003232258604839444, 'learning_rate': 0.0005993333396758627, 'epoch': 0.6405626903632995}
+{'loss': 0.0011, 'grad_norm': 0.0003215210454072803, 'learning_rate': 0.000599307462312675, 'epoch': 0.6468427167394103}
+{'loss': 0.0011, 'grad_norm': 0.0006780216353945434, 'learning_rate': 0.0005992810928135701, 'epoch': 0.6531227431155211}
+{'loss': 0.001, 'grad_norm': 0.00039443629793822765, 'learning_rate': 0.0005992542312219061, 'epoch': 0.6594027694916319}
+{'eval_loss': 0.00010360017040511593, 'eval_accuracy': 0.5122, 'eval_auc': 0.7026186323859059, 'eval_f1': 0.36934265957165624, 'eval_mcc': 0.16015481797223868, 'eval_recall': 0.5122, 'eval_runtime': 59.9175, 'eval_samples_per_second': 333.792, 'eval_steps_per_second': 1.752, 'epoch': 0.6594027694916319}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'loss': 0.001, 'grad_norm': 0.00038274575490504503, 'learning_rate': 0.0005992268775818502, 'epoch': 0.6656827958677426}
+{'loss': 0.001, 'grad_norm': 0.0002790528815239668, 'learning_rate': 0.0005991990319383784, 'epoch': 0.6719628222438534}
+{'loss': 0.001, 'grad_norm': 0.00043768060277216136, 'learning_rate': 0.000599170694337276, 'epoch': 0.6782428486199642}
+{'loss': 0.0011, 'grad_norm': 0.0005876061622984707, 'learning_rate': 0.0005991418648251372, 'epoch': 0.684522874996075}
+{'loss': 0.001, 'grad_norm': 0.0004155703936703503, 'learning_rate': 0.0005991125434493645, 'epoch': 0.6908029013721858}
+{'eval_loss': 0.00010387091606389731, 'eval_accuracy': 0.51095, 'eval_auc': 0.7017610606442263, 'eval_f1': 0.3686678984395306, 'eval_mcc': 0.15819105825855137, 'eval_recall': 0.51095, 'eval_runtime': 60.4224, 'eval_samples_per_second': 331.003, 'eval_steps_per_second': 1.738, 'epoch': 0.6908029013721858}
+{'loss': 0.0011, 'grad_norm': 0.0003821670252364129, 'learning_rate': 0.0005990827302581698, 'epoch': 0.6970829277482965}
+{'loss': 0.001, 'grad_norm': 0.00032496164203621447, 'learning_rate': 0.0005990524253005736, 'epoch': 0.7033629541244073}
+{'loss': 0.001, 'grad_norm': 0.0004380791506264359, 'learning_rate': 0.0005990216286264043, 'epoch': 0.7096429805005181}
+{'loss': 0.0011, 'grad_norm': 0.00032017097692005336, 'learning_rate': 0.0005989903402862997, 'epoch': 0.7159230068766289}
+{'loss': 0.001, 'grad_norm': 0.0003490035596769303, 'learning_rate': 0.0005989585603317054, 'epoch': 0.7222030332527397}
+{'eval_loss': 0.00010382772597949952, 'eval_accuracy': 0.50955, 'eval_auc': 0.7000296463668024, 'eval_f1': 0.3682336258656164, 'eval_mcc': 0.1571358664090112, 'eval_recall': 0.50955, 'eval_runtime': 61.3261, 'eval_samples_per_second': 326.125, 'eval_steps_per_second': 1.712, 'epoch': 0.7222030332527397}
+{'loss': 0.001, 'grad_norm': 0.00035313787520863116, 'learning_rate': 0.0005989262888148756, 'epoch': 0.7284830596288504}
+{'loss': 0.001, 'grad_norm': 0.0003183848166372627, 'learning_rate': 0.0005988935257888728, 'epoch': 0.7347630860049612}
+{'loss': 0.0011, 'grad_norm': 0.0003409937198739499, 'learning_rate': 0.0005988602713075674, 'epoch': 0.741043112381072}
+{'loss': 0.001, 'grad_norm': 0.0004600711981765926, 'learning_rate': 0.0005988265254256382, 'epoch': 0.7473231387571828}
+{'loss': 0.001, 'grad_norm': 0.000298759201541543, 'learning_rate': 0.0005987922881985717, 'epoch': 0.7536031651332935}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'eval_loss': 0.00010335246042814106, 'eval_accuracy': 0.51345, 'eval_auc': 0.7026728964035125, 'eval_f1': 0.3698604908708664, 'eval_mcc': 0.1621959075358453, 'eval_recall': 0.51345, 'eval_runtime': 59.9907, 'eval_samples_per_second': 333.385, 'eval_steps_per_second': 1.75, 'epoch': 0.7536031651332935}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'loss': 0.001, 'grad_norm': 0.0003882460296154022, 'learning_rate': 0.0005987575596826624, 'epoch': 0.7598831915094043}
+{'loss': 0.001, 'grad_norm': 0.0006390424096025527, 'learning_rate': 0.0005987223399350127, 'epoch': 0.7661632178855151}
+{'loss': 0.0011, 'grad_norm': 0.000280512438621372, 'learning_rate': 0.0005986866290135326, 'epoch': 0.7724432442616259}
+{'loss': 0.001, 'grad_norm': 0.0006437758565880358, 'learning_rate': 0.0005986504269769399, 'epoch': 0.7787232706377367}
+{'loss': 0.001, 'grad_norm': 0.00036593968980014324, 'learning_rate': 0.0005986137338847594, 'epoch': 0.7850032970138474}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'eval_loss': 0.00010346219642087817, 'eval_accuracy': 0.5096, 'eval_auc': 0.7031186567471289, 'eval_f1': 0.368299446218545, 'eval_mcc': 0.15716490502531666, 'eval_recall': 0.5096, 'eval_runtime': 62.2163, 'eval_samples_per_second': 321.459, 'eval_steps_per_second': 1.688, 'epoch': 0.7850032970138474}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-2500
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-2500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-2500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-2500
+
+
+{'loss': 0.001, 'grad_norm': 0.0003773815406020731, 'learning_rate': 0.000598576549797324, 'epoch': 0.7912833233899582}
+{'loss': 0.0011, 'grad_norm': 0.00047086854465305805, 'learning_rate': 0.0005985388747757733, 'epoch': 0.797563349766069}
+{'loss': 0.0011, 'grad_norm': 0.0003166849201079458, 'learning_rate': 0.0005985007088820546, 'epoch': 0.8038433761421798}
+{'loss': 0.001, 'grad_norm': 0.00046884562470950186, 'learning_rate': 0.0005984620521789222, 'epoch': 0.8101234025182906}
+{'loss': 0.001, 'grad_norm': 0.000312660209601745, 'learning_rate': 0.0005984229047299372, 'epoch': 0.8164034288944013}
+{'eval_loss': 0.00010304131865268573, 'eval_accuracy': 0.51085, 'eval_auc': 0.7010117651609997, 'eval_f1': 0.3685460931155299, 'eval_mcc': 0.15731824835518746, 'eval_recall': 0.51085, 'eval_runtime': 60.8127, 'eval_samples_per_second': 328.879, 'eval_steps_per_second': 1.727, 'epoch': 0.8164034288944013}
+{'loss': 0.001, 'grad_norm': 0.0004120936500839889, 'learning_rate': 0.0005983832665994677, 'epoch': 0.8226834552705121}
+{'loss': 0.0011, 'grad_norm': 0.0003165327070746571, 'learning_rate': 0.0005983431378526887, 'epoch': 0.8289634816466229}
+{'loss': 0.0011, 'grad_norm': 0.0004899931373074651, 'learning_rate': 0.0005983025185555818, 'epoch': 0.8352435080227337}
+{'loss': 0.001, 'grad_norm': 0.0005526974564418197, 'learning_rate': 0.0005982614087749353, 'epoch': 0.8415235343988445}
+{'loss': 0.001, 'grad_norm': 0.00028028307133354247, 'learning_rate': 0.000598219808578344, 'epoch': 0.8478035607749552}
+{'eval_loss': 0.00010329746874049306, 'eval_accuracy': 0.5073, 'eval_auc': 0.7032816072632427, 'eval_f1': 0.367119433515286, 'eval_mcc': 0.15343670817329688, 'eval_recall': 0.5073, 'eval_runtime': 59.9885, 'eval_samples_per_second': 333.397, 'eval_steps_per_second': 1.75, 'epoch': 0.8478035607749552}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'loss': 0.001, 'grad_norm': 0.00045294806477613747, 'learning_rate': 0.0005981777180342088, 'epoch': 0.854083587151066}
+{'loss': 0.001, 'grad_norm': 0.0003192214062437415, 'learning_rate': 0.000598135137211737, 'epoch': 0.8603636135271768}
+{'loss': 0.001, 'grad_norm': 0.0003511211834847927, 'learning_rate': 0.0005980920661809423, 'epoch': 0.8666436399032876}
+{'loss': 0.001, 'grad_norm': 0.00032768637174740434, 'learning_rate': 0.0005980485050126439, 'epoch': 0.8729236662793983}
+{'loss': 0.001, 'grad_norm': 0.0005343826487660408, 'learning_rate': 0.0005980044537784673, 'epoch': 0.8792036926555091}
+{'eval_loss': 0.00010420118633192033, 'eval_accuracy': 0.5088, 'eval_auc': 0.7004569566633849, 'eval_f1': 0.3679516740572658, 'eval_mcc': 0.15602770949887565, 'eval_recall': 0.5088, 'eval_runtime': 61.0562, 'eval_samples_per_second': 327.567, 'eval_steps_per_second': 1.72, 'epoch': 0.8792036926555091}
+{'loss': 0.001, 'grad_norm': 0.0003289469750598073, 'learning_rate': 0.0005979599125508438, 'epoch': 0.8854837190316199}
+{'loss': 0.001, 'grad_norm': 0.00035797993768937886, 'learning_rate': 0.0005979148814030102, 'epoch': 0.8917637454077307}
+{'loss': 0.001, 'grad_norm': 0.0002804964315146208, 'learning_rate': 0.0005978693604090087, 'epoch': 0.8980437717838415}
+{'loss': 0.001, 'grad_norm': 0.00041293117101304233, 'learning_rate': 0.0005978233496436875, 'epoch': 0.9043237981599522}
+{'loss': 0.001, 'grad_norm': 0.0004207742749713361, 'learning_rate': 0.0005977768491826995, 'epoch': 0.910603824536063}
+{'eval_loss': 0.0001037365072988905, 'eval_accuracy': 0.51125, 'eval_auc': 0.7021035005877785, 'eval_f1': 0.36892126260953306, 'eval_mcc': 0.15855238809512306, 'eval_recall': 0.51125, 'eval_runtime': 60.1915, 'eval_samples_per_second': 332.273, 'eval_steps_per_second': 1.744, 'epoch': 0.910603824536063}
+{'loss': 0.0011, 'grad_norm': 0.0003401737194508314, 'learning_rate': 0.000597729859102503, 'epoch': 0.9168838509121738}
+{'loss': 0.001, 'grad_norm': 0.0004237386165186763, 'learning_rate': 0.0005976823794803615, 'epoch': 0.9231638772882846}
+{'loss': 0.001, 'grad_norm': 0.0005409066216088831, 'learning_rate': 0.0005976344103943434, 'epoch': 0.9294439036643954}
+{'loss': 0.001, 'grad_norm': 0.0004292295197956264, 'learning_rate': 0.0005975859519233215, 'epoch': 0.9357239300405061}
+{'loss': 0.001, 'grad_norm': 0.00040956310112960637, 'learning_rate': 0.0005975370041469738, 'epoch': 0.9420039564166169}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'eval_loss': 0.00010248807666357607, 'eval_accuracy': 0.51085, 'eval_auc': 0.7061824604240456, 'eval_f1': 0.369492226495486, 'eval_mcc': 0.15992716964296638, 'eval_recall': 0.51085, 'eval_runtime': 60.2186, 'eval_samples_per_second': 332.123, 'eval_steps_per_second': 1.744, 'epoch': 0.9420039564166169}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-3000
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-3000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-3000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-3000
+
+
+{'loss': 0.0011, 'grad_norm': 0.00033914356026798487, 'learning_rate': 0.0005974875671457827, 'epoch': 0.9482839827927277}
+{'loss': 0.0011, 'grad_norm': 0.0005086296005174518, 'learning_rate': 0.0005974376410010346, 'epoch': 0.9545640091688385}
+{'loss': 0.001, 'grad_norm': 0.0004240250855218619, 'learning_rate': 0.0005973872257948208, 'epoch': 0.9608440355449492}
+{'loss': 0.001, 'grad_norm': 0.0003377951798029244, 'learning_rate': 0.0005973363216100363, 'epoch': 0.96712406192106}
+{'loss': 0.001, 'grad_norm': 0.000504214724060148, 'learning_rate': 0.0005972849285303804, 'epoch': 0.9734040882971708}
+{'eval_loss': 0.00010256807581754401, 'eval_accuracy': 0.50955, 'eval_auc': 0.7040525683675947, 'eval_f1': 0.3687315097791169, 'eval_mcc': 0.15728298236791483, 'eval_recall': 0.50955, 'eval_runtime': 62.5078, 'eval_samples_per_second': 319.96, 'eval_steps_per_second': 1.68, 'epoch': 0.9734040882971708}
+{'loss': 0.001, 'grad_norm': 0.0005257593002170324, 'learning_rate': 0.0005972330466403559, 'epoch': 0.9796841146732816}
+{'loss': 0.001, 'grad_norm': 0.0002947176108136773, 'learning_rate': 0.0005971806760252696, 'epoch': 0.9859641410493925}
+{'loss': 0.001, 'grad_norm': 0.0005159287247806787, 'learning_rate': 0.000597127816771232, 'epoch': 0.9922441674255031}
+{'loss': 0.001, 'grad_norm': 0.0003215504693798721, 'learning_rate': 0.0005970744689651565, 'epoch': 0.998524193801614}
+{'loss': 0.0011, 'grad_norm': 0.00034830786171369255, 'learning_rate': 0.0005970206326947605, 'epoch': 1.0050240211008887}
+{'eval_loss': 0.00010254618246108294, 'eval_accuracy': 0.51115, 'eval_auc': 0.7053478592475182, 'eval_f1': 0.3692481250396797, 'eval_mcc': 0.15940347052736947, 'eval_recall': 0.51115, 'eval_runtime': 58.9497, 'eval_samples_per_second': 339.272, 'eval_steps_per_second': 1.781, 'epoch': 1.0050240211008887}
+{'loss': 0.001, 'grad_norm': 0.0002837725623976439, 'learning_rate': 0.0005969663080485641, 'epoch': 1.0113040474769994}
+{'loss': 0.001, 'grad_norm': 0.00032269873190671206, 'learning_rate': 0.0005969114951158903, 'epoch': 1.0175840738531101}
+{'loss': 0.001, 'grad_norm': 0.0005369786522351205, 'learning_rate': 0.0005968561939868657, 'epoch': 1.023864100229221}
+{'loss': 0.001, 'grad_norm': 0.0003082917828578502, 'learning_rate': 0.0005968004047524187, 'epoch': 1.0301441266053317}
+{'loss': 0.001, 'grad_norm': 0.0003613559529185295, 'learning_rate': 0.0005967441275042808, 'epoch': 1.0364241529814424}
+{'eval_loss': 0.00010310559446224943, 'eval_accuracy': 0.51445, 'eval_auc': 0.7036740255538391, 'eval_f1': 0.36967245867709375, 'eval_mcc': 0.1601032299125873, 'eval_recall': 0.51445, 'eval_runtime': 58.6887, 'eval_samples_per_second': 340.781, 'eval_steps_per_second': 1.789, 'epoch': 1.0364241529814424}
+{'loss': 0.001, 'grad_norm': 0.00028817597194574773, 'learning_rate': 0.0005966873623349858, 'epoch': 1.0427041793575533}
+{'loss': 0.001, 'grad_norm': 0.0004915205645374954, 'learning_rate': 0.0005966301093378698, 'epoch': 1.048984205733664}
+{'loss': 0.001, 'grad_norm': 0.0004501049988903105, 'learning_rate': 0.0005965723686070708, 'epoch': 1.055264232109775}
+{'loss': 0.001, 'grad_norm': 0.0005168790812604129, 'learning_rate': 0.0005965141402375292, 'epoch': 1.0615442584858856}
+{'loss': 0.001, 'grad_norm': 0.0003774329961743206, 'learning_rate': 0.0005964554243249867, 'epoch': 1.0678242848619963}
+{'eval_loss': 0.00010318034765077755, 'eval_accuracy': 0.5127, 'eval_auc': 0.7051021409888268, 'eval_f1': 0.36960434651500834, 'eval_mcc': 0.16040802094330067, 'eval_recall': 0.5127, 'eval_runtime': 59.4819, 'eval_samples_per_second': 336.237, 'eval_steps_per_second': 1.765, 'epoch': 1.0678242848619963}
+{'loss': 0.001, 'grad_norm': 0.0003031748638022691, 'learning_rate': 0.0005963962209659868, 'epoch': 1.0741043112381072}
+{'loss': 0.001, 'grad_norm': 0.00032253158860839903, 'learning_rate': 0.0005963365302578749, 'epoch': 1.080384337614218}
+{'loss': 0.001, 'grad_norm': 0.0005481616826727986, 'learning_rate': 0.0005962763522987971, 'epoch': 1.0866643639903288}
+{'loss': 0.001, 'grad_norm': 0.00037973927101120353, 'learning_rate': 0.0005962156871877009, 'epoch': 1.0929443903664395}
+{'loss': 0.001, 'grad_norm': 0.00031986029352992773, 'learning_rate': 0.0005961545350243351, 'epoch': 1.0992244167425502}
+{'eval_loss': 0.00010270610800944269, 'eval_accuracy': 0.50925, 'eval_auc': 0.7044010369225985, 'eval_f1': 0.36863911006900285, 'eval_mcc': 0.15827085133190974, 'eval_recall': 0.50925, 'eval_runtime': 57.9643, 'eval_samples_per_second': 345.04, 'eval_steps_per_second': 1.811, 'epoch': 1.0992244167425502}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-3500
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-3500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-3500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-3500
+
+
+{'loss': 0.001, 'grad_norm': 0.00031950275297276676, 'learning_rate': 0.0005960928959092487, 'epoch': 1.1055044431186611}
+{'loss': 0.001, 'grad_norm': 0.0003472107055131346, 'learning_rate': 0.000596030769943792, 'epoch': 1.1117844694947718}
+{'loss': 0.001, 'grad_norm': 0.00030029259505681694, 'learning_rate': 0.0005959681572301154, 'epoch': 1.1180644958708827}
+{'loss': 0.001, 'grad_norm': 0.0003797262907028198, 'learning_rate': 0.0005959050578711699, 'epoch': 1.1243445222469934}
+{'loss': 0.001, 'grad_norm': 0.00036282953806221485, 'learning_rate': 0.0005958414719707064, 'epoch': 1.1306245486231041}
+{'eval_loss': 0.00010213496716460213, 'eval_accuracy': 0.5134, 'eval_auc': 0.7066262544374755, 'eval_f1': 0.3698784831926625, 'eval_mcc': 0.16212686854103028, 'eval_recall': 0.5134, 'eval_runtime': 58.955, 'eval_samples_per_second': 339.242, 'eval_steps_per_second': 1.781, 'epoch': 1.1306245486231041}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'loss': 0.001, 'grad_norm': 0.00034470742684789, 'learning_rate': 0.0005957773996332761, 'epoch': 1.136904574999215}
+{'loss': 0.001, 'grad_norm': 0.00038831299752928317, 'learning_rate': 0.0005957128409642299, 'epoch': 1.1431846013753257}
+{'loss': 0.001, 'grad_norm': 0.00034451630199328065, 'learning_rate': 0.000595647796069718, 'epoch': 1.1494646277514367}
+{'loss': 0.001, 'grad_norm': 0.00042315246537327766, 'learning_rate': 0.0005955822650566906, 'epoch': 1.1557446541275473}
+{'loss': 0.001, 'grad_norm': 0.0003741194086614996, 'learning_rate': 0.000595516248032897, 'epoch': 1.162024680503658}
+{'eval_loss': 0.00010261626448482275, 'eval_accuracy': 0.51455, 'eval_auc': 0.706040136037613, 'eval_f1': 0.3708269553261226, 'eval_mcc': 0.16196304681150922, 'eval_recall': 0.51455, 'eval_runtime': 59.4747, 'eval_samples_per_second': 336.278, 'eval_steps_per_second': 1.765, 'epoch': 1.162024680503658}
+{'loss': 0.001, 'grad_norm': 0.000601828214712441, 'learning_rate': 0.0005954497451068855, 'epoch': 1.168304706879769}
+{'loss': 0.001, 'grad_norm': 0.0003957357839681208, 'learning_rate': 0.0005953827563880036, 'epoch': 1.1745847332558796}
+{'loss': 0.001, 'grad_norm': 0.0006223829695954919, 'learning_rate': 0.0005953152819863974, 'epoch': 1.1808647596319903}
+{'loss': 0.001, 'grad_norm': 0.0005386956036090851, 'learning_rate': 0.0005952473220130113, 'epoch': 1.1871447860081012}
+{'loss': 0.001, 'grad_norm': 0.0003161539207212627, 'learning_rate': 0.0005951788765795889, 'epoch': 1.193424812384212}
+{'eval_loss': 0.00010310224024578929, 'eval_accuracy': 0.51165, 'eval_auc': 0.7021974314906198, 'eval_f1': 0.3694516526628217, 'eval_mcc': 0.16128344427094585, 'eval_recall': 0.51165, 'eval_runtime': 58.9444, 'eval_samples_per_second': 339.303, 'eval_steps_per_second': 1.781, 'epoch': 1.193424812384212}
+{'loss': 0.001, 'grad_norm': 0.0005791143630631268, 'learning_rate': 0.0005951099457986712, 'epoch': 1.1997048387603229}
+{'loss': 0.001, 'grad_norm': 0.00034618235076777637, 'learning_rate': 0.0005950405297835974, 'epoch': 1.2059848651364335}
+{'loss': 0.001, 'grad_norm': 0.0004441624041646719, 'learning_rate': 0.000594970628648505, 'epoch': 1.2122648915125445}
+{'loss': 0.001, 'grad_norm': 0.0004972993046976626, 'learning_rate': 0.0005949002425083288, 'epoch': 1.2185449178886552}
+{'loss': 0.001, 'grad_norm': 0.0003453140379860997, 'learning_rate': 0.0005948293714788011, 'epoch': 1.2248249442647658}
+{'eval_loss': 0.00010248021862935275, 'eval_accuracy': 0.5123, 'eval_auc': 0.7040934473764388, 'eval_f1': 0.3694309430292634, 'eval_mcc': 0.15880276553715428, 'eval_recall': 0.5123, 'eval_runtime': 59.222, 'eval_samples_per_second': 337.712, 'eval_steps_per_second': 1.773, 'epoch': 1.2248249442647658}
+{'loss': 0.001, 'grad_norm': 0.0003988606622442603, 'learning_rate': 0.0005947580156764515, 'epoch': 1.2311049706408768}
+{'loss': 0.001, 'grad_norm': 0.0005804172833450139, 'learning_rate': 0.0005946861752186066, 'epoch': 1.2373849970169875}
+{'loss': 0.001, 'grad_norm': 0.00037843547761440277, 'learning_rate': 0.00059461385022339, 'epoch': 1.2436650233930981}
+{'loss': 0.001, 'grad_norm': 0.0003510254609864205, 'learning_rate': 0.000594541040809722, 'epoch': 1.249945049769209}
+{'loss': 0.001, 'grad_norm': 0.00039869314059615135, 'learning_rate': 0.0005944677470973196, 'epoch': 1.2562250761453198}
+{'eval_loss': 0.00010175510396948084, 'eval_accuracy': 0.5097, 'eval_auc': 0.7048763482607382, 'eval_f1': 0.3684277534577912, 'eval_mcc': 0.15760202930709535, 'eval_recall': 0.5097, 'eval_runtime': 59.917, 'eval_samples_per_second': 333.795, 'eval_steps_per_second': 1.752, 'epoch': 1.2562250761453198}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-4000
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-4000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-4000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-4000
+
+
+{'loss': 0.001, 'grad_norm': 0.000511177524458617, 'learning_rate': 0.0005943939692066955, 'epoch': 1.2625051025214307}
+{'loss': 0.001, 'grad_norm': 0.00035297052818350494, 'learning_rate': 0.0005943197072591593, 'epoch': 1.2687851288975414}
+{'loss': 0.001, 'grad_norm': 0.0004255828389432281, 'learning_rate': 0.0005942449613768158, 'epoch': 1.2750651552736523}
+{'loss': 0.001, 'grad_norm': 0.0005741353379562497, 'learning_rate': 0.000594169731682566, 'epoch': 1.281345181649763}
+{'loss': 0.001, 'grad_norm': 0.0002715591690503061, 'learning_rate': 0.0005940940183001061, 'epoch': 1.2876252080258737}
+{'eval_loss': 0.00010237208334729075, 'eval_accuracy': 0.511, 'eval_auc': 0.7053474536781662, 'eval_f1': 0.3705604745106686, 'eval_mcc': 0.15754053884632624, 'eval_recall': 0.511, 'eval_runtime': 58.9667, 'eval_samples_per_second': 339.174, 'eval_steps_per_second': 1.781, 'epoch': 1.2876252080258737}
+{'loss': 0.001, 'grad_norm': 0.0003736817161552608, 'learning_rate': 0.0005940178213539279, 'epoch': 1.2939052344019846}
+{'loss': 0.001, 'grad_norm': 0.0003949451493099332, 'learning_rate': 0.000593941140969318, 'epoch': 1.3001852607780953}
+{'loss': 0.001, 'grad_norm': 0.000392634334275499, 'learning_rate': 0.0005938639772723581, 'epoch': 1.306465287154206}
+{'loss': 0.001, 'grad_norm': 0.0004125648410990834, 'learning_rate': 0.0005937863303899243, 'epoch': 1.3127453135303169}
+{'loss': 0.001, 'grad_norm': 0.0003883028111886233, 'learning_rate': 0.0005937082004496879, 'epoch': 1.3190253399064276}
+{'eval_loss': 0.00010254598601022735, 'eval_accuracy': 0.51085, 'eval_auc': 0.7035929201283858, 'eval_f1': 0.3691053461743555, 'eval_mcc': 0.15957636038558679, 'eval_recall': 0.51085, 'eval_runtime': 59.8639, 'eval_samples_per_second': 334.091, 'eval_steps_per_second': 1.754, 'epoch': 1.3190253399064276}
+{'loss': 0.001, 'grad_norm': 0.00034534005681052804, 'learning_rate': 0.0005936295875801134, 'epoch': 1.3253053662825383}
+{'loss': 0.001, 'grad_norm': 0.0003893258690368384, 'learning_rate': 0.0005935504919104602, 'epoch': 1.3315853926586492}
+{'loss': 0.001, 'grad_norm': 0.00037569543928839266, 'learning_rate': 0.0005934709135707811, 'epoch': 1.33786541903476}
+{'loss': 0.001, 'grad_norm': 0.0003916913701687008, 'learning_rate': 0.0005933908526919229, 'epoch': 1.3441454454108708}
+{'loss': 0.001, 'grad_norm': 0.00037332007195800543, 'learning_rate': 0.0005933103094055254, 'epoch': 1.3504254717869815}
+{'eval_loss': 0.00010216423106612638, 'eval_accuracy': 0.5065, 'eval_auc': 0.7048553200658185, 'eval_f1': 0.36807900935091953, 'eval_mcc': 0.1560411845543407, 'eval_recall': 0.5065, 'eval_runtime': 59.0636, 'eval_samples_per_second': 338.618, 'eval_steps_per_second': 1.778, 'epoch': 1.3504254717869815}
+{'loss': 0.001, 'grad_norm': 0.0005800083163194358, 'learning_rate': 0.0005932292838440219, 'epoch': 1.3567054981630924}
+{'loss': 0.001, 'grad_norm': 0.0003641937510110438, 'learning_rate': 0.0005931477761406386, 'epoch': 1.362985524539203}
+{'loss': 0.001, 'grad_norm': 0.00048727731336839497, 'learning_rate': 0.0005930657864293942, 'epoch': 1.3692655509153138}
+{'loss': 0.001, 'grad_norm': 0.000465260207420215, 'learning_rate': 0.0005929833148451006, 'epoch': 1.3755455772914247}
+{'loss': 0.001, 'grad_norm': 0.00036763225216418505, 'learning_rate': 0.0005929003615233612, 'epoch': 1.3818256036675354}
+{'eval_loss': 0.00010177650256082416, 'eval_accuracy': 0.50865, 'eval_auc': 0.7063719409810797, 'eval_f1': 0.3681427913533706, 'eval_mcc': 0.1572803651660393, 'eval_recall': 0.50865, 'eval_runtime': 59.016, 'eval_samples_per_second': 338.891, 'eval_steps_per_second': 1.779, 'epoch': 1.3818256036675354}
+{'loss': 0.001, 'grad_norm': 0.00043426689808256924, 'learning_rate': 0.0005928169266005721, 'epoch': 1.388105630043646}
+{'loss': 0.001, 'grad_norm': 0.000375828385585919, 'learning_rate': 0.0005927330102139211, 'epoch': 1.394385656419757}
+{'loss': 0.001, 'grad_norm': 0.00038400894845835865, 'learning_rate': 0.0005926486125013874, 'epoch': 1.4006656827958677}
+{'loss': 0.001, 'grad_norm': 0.000445644574938342, 'learning_rate': 0.0005925637336017421, 'epoch': 1.4069457091719786}
+{'loss': 0.001, 'grad_norm': 0.0007392845000140369, 'learning_rate': 0.000592478373654547, 'epoch': 1.4132257355480893}
+{'eval_loss': 0.00010201869008596987, 'eval_accuracy': 0.5108, 'eval_auc': 0.7059271872264699, 'eval_f1': 0.37006130242372376, 'eval_mcc': 0.15822887151493598, 'eval_recall': 0.5108, 'eval_runtime': 60.5519, 'eval_samples_per_second': 330.295, 'eval_steps_per_second': 1.734, 'epoch': 1.4132257355480893}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-4500
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-4500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-4500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-4500
+
+
+{'loss': 0.001, 'grad_norm': 0.00038550011231563985, 'learning_rate': 0.0005923925328001553, 'epoch': 1.4195057619242002}
+{'loss': 0.001, 'grad_norm': 0.00031890228274278343, 'learning_rate': 0.0005923062111797105, 'epoch': 1.4257857883003109}
+{'loss': 0.001, 'grad_norm': 0.00046650011790916324, 'learning_rate': 0.000592219408935147, 'epoch': 1.4320658146764216}
+{'loss': 0.001, 'grad_norm': 0.0003879606956616044, 'learning_rate': 0.000592132126209189, 'epoch': 1.4383458410525325}
+{'loss': 0.001, 'grad_norm': 0.00043732248013839126, 'learning_rate': 0.0005920443631453514, 'epoch': 1.4446258674286432}
+{'eval_loss': 0.00010196521179750562, 'eval_accuracy': 0.50835, 'eval_auc': 0.706351556269912, 'eval_f1': 0.3678230315609044, 'eval_mcc': 0.15537607134642392, 'eval_recall': 0.50835, 'eval_runtime': 60.4403, 'eval_samples_per_second': 330.905, 'eval_steps_per_second': 1.737, 'epoch': 1.4446258674286432}
+{'loss': 0.001, 'grad_norm': 0.0004413618298713118, 'learning_rate': 0.0005919561198879383, 'epoch': 1.4509058938047539}
+{'loss': 0.001, 'grad_norm': 0.00036239565815776587, 'learning_rate': 0.0005918673965820434, 'epoch': 1.4571859201808648}
+{'loss': 0.001, 'grad_norm': 0.00039136697887443006, 'learning_rate': 0.0005917781933735502, 'epoch': 1.4634659465569755}
+{'loss': 0.001, 'grad_norm': 0.0005299908225424588, 'learning_rate': 0.0005916885104091308, 'epoch': 1.4697459729330864}
+{'loss': 0.001, 'grad_norm': 0.0003646851109806448, 'learning_rate': 0.0005915983478362463, 'epoch': 1.476025999309197}
+{'eval_loss': 0.0001022612486849539, 'eval_accuracy': 0.50805, 'eval_auc': 0.7030532548558179, 'eval_f1': 0.36837861053877696, 'eval_mcc': 0.15803496421316954, 'eval_recall': 0.50805, 'eval_runtime': 61.8548, 'eval_samples_per_second': 323.338, 'eval_steps_per_second': 1.698, 'epoch': 1.476025999309197}
+{'loss': 0.001, 'grad_norm': 0.0006202541990205646, 'learning_rate': 0.0005915077058031464, 'epoch': 1.482306025685308}
+{'loss': 0.001, 'grad_norm': 0.00044031854486092925, 'learning_rate': 0.0005914165844588692, 'epoch': 1.4885860520614187}
+{'loss': 0.001, 'grad_norm': 0.0003646423283498734, 'learning_rate': 0.0005913249839532409, 'epoch': 1.4948660784375294}
+{'loss': 0.001, 'grad_norm': 0.0004831980331800878, 'learning_rate': 0.0005912329044368753, 'epoch': 1.5011461048136403}
+{'loss': 0.001, 'grad_norm': 0.00038607706665061414, 'learning_rate': 0.0005911403460611744, 'epoch': 1.507426131189751}
+{'eval_loss': 0.0001015730740618892, 'eval_accuracy': 0.51115, 'eval_auc': 0.7086607509498352, 'eval_f1': 0.36996296070618256, 'eval_mcc': 0.16002981266713528, 'eval_recall': 0.51115, 'eval_runtime': 63.5221, 'eval_samples_per_second': 314.851, 'eval_steps_per_second': 1.653, 'epoch': 1.507426131189751}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'loss': 0.001, 'grad_norm': 0.0003678936918731779, 'learning_rate': 0.0005910473089783268, 'epoch': 1.5137061575658617}
+{'loss': 0.001, 'grad_norm': 0.0004945379914715886, 'learning_rate': 0.0005909537933413087, 'epoch': 1.5199861839419726}
+{'loss': 0.001, 'grad_norm': 0.0003779501130338758, 'learning_rate': 0.0005908597993038833, 'epoch': 1.5262662103180833}
+{'loss': 0.001, 'grad_norm': 0.0004106087435502559, 'learning_rate': 0.0005907653270205999, 'epoch': 1.532546236694194}
+{'loss': 0.001, 'grad_norm': 0.0003803442814387381, 'learning_rate': 0.0005906703766467945, 'epoch': 1.538826263070305}
+{'eval_loss': 0.00010200214455835521, 'eval_accuracy': 0.50865, 'eval_auc': 0.7036683486672715, 'eval_f1': 0.3680687570528217, 'eval_mcc': 0.15673623213262153, 'eval_recall': 0.50865, 'eval_runtime': 60.7324, 'eval_samples_per_second': 329.314, 'eval_steps_per_second': 1.729, 'epoch': 1.538826263070305}
+{'loss': 0.001, 'grad_norm': 0.0003995709412265569, 'learning_rate': 0.0005905749483385893, 'epoch': 1.5451062894464158}
+{'loss': 0.001, 'grad_norm': 0.0004122674581594765, 'learning_rate': 0.0005904790422528919, 'epoch': 1.5513863158225265}
+{'loss': 0.001, 'grad_norm': 0.000492968363687396, 'learning_rate': 0.0005903826585473961, 'epoch': 1.5576663421986372}
+{'loss': 0.001, 'grad_norm': 0.00044804433127865195, 'learning_rate': 0.0005902857973805804, 'epoch': 1.5639463685747481}
+{'loss': 0.001, 'grad_norm': 0.00040347842150367796, 'learning_rate': 0.0005901884589117088, 'epoch': 1.5702263949508588}
+{'eval_loss': 0.00010237437527393922, 'eval_accuracy': 0.5112, 'eval_auc': 0.7063819006226416, 'eval_f1': 0.369951527443329, 'eval_mcc': 0.15942529169909736, 'eval_recall': 0.5112, 'eval_runtime': 60.8109, 'eval_samples_per_second': 328.888, 'eval_steps_per_second': 1.727, 'epoch': 1.5702263949508588}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-5000
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-5000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-5000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-5000
+
+
+{'loss': 0.001, 'grad_norm': 0.0003756310907192528, 'learning_rate': 0.0005900906433008299, 'epoch': 1.5765064213269695}
+{'loss': 0.001, 'grad_norm': 0.00041194766527041793, 'learning_rate': 0.0005899923507087768, 'epoch': 1.5827864477030804}
+{'loss': 0.001, 'grad_norm': 0.00038168244645930827, 'learning_rate': 0.0005898935812971672, 'epoch': 1.589066474079191}
+{'loss': 0.001, 'grad_norm': 0.00040400269790552557, 'learning_rate': 0.0005897943352284024, 'epoch': 1.5953465004553018}
+{'loss': 0.001, 'grad_norm': 0.00034731003688648343, 'learning_rate': 0.0005896946126656676, 'epoch': 1.6016265268314127}
+{'eval_loss': 0.00010146019485546276, 'eval_accuracy': 0.51375, 'eval_auc': 0.706141836702368, 'eval_f1': 0.37019600921923745, 'eval_mcc': 0.16238768669502707, 'eval_recall': 0.51375, 'eval_runtime': 61.5783, 'eval_samples_per_second': 324.79, 'eval_steps_per_second': 1.705, 'epoch': 1.6016265268314127}
+{'loss': 0.001, 'grad_norm': 0.0005282009369693696, 'learning_rate': 0.0005895944137729316, 'epoch': 1.6079065532075236}
+{'loss': 0.001, 'grad_norm': 0.0004863696813117713, 'learning_rate': 0.0005894937387149464, 'epoch': 1.614186579583634}
+{'loss': 0.001, 'grad_norm': 0.00032902773818932474, 'learning_rate': 0.0005893925876572466, 'epoch': 1.620466605959745}
+{'loss': 0.001, 'grad_norm': 0.0004178464296273887, 'learning_rate': 0.0005892909607661498, 'epoch': 1.626746632335856}
+{'loss': 0.001, 'grad_norm': 0.00038556341314688325, 'learning_rate': 0.0005891888582087559, 'epoch': 1.6330266587119666}
+{'eval_loss': 0.000101679572253488, 'eval_accuracy': 0.50905, 'eval_auc': 0.7074365792896439, 'eval_f1': 0.36928503560018805, 'eval_mcc': 0.15594534305550106, 'eval_recall': 0.50905, 'eval_runtime': 60.9962, 'eval_samples_per_second': 327.889, 'eval_steps_per_second': 1.721, 'epoch': 1.6330266587119666}
+{'loss': 0.001, 'grad_norm': 0.0004270186764188111, 'learning_rate': 0.000589086280152947, 'epoch': 1.6393066850880773}
+{'loss': 0.001, 'grad_norm': 0.0005071823834441602, 'learning_rate': 0.0005889832267673867, 'epoch': 1.6455867114641882}
+{'loss': 0.001, 'grad_norm': 0.0003787045134231448, 'learning_rate': 0.0005888796982215206, 'epoch': 1.651866737840299}
+{'loss': 0.001, 'grad_norm': 0.0005138992564752698, 'learning_rate': 0.0005887756946855754, 'epoch': 1.6581467642164096}
+{'loss': 0.001, 'grad_norm': 0.0005160541622899473, 'learning_rate': 0.0005886712163305586, 'epoch': 1.6644267905925205}
+{'eval_loss': 0.00010120966180693358, 'eval_accuracy': 0.50955, 'eval_auc': 0.7064265347636516, 'eval_f1': 0.3697361661144935, 'eval_mcc': 0.159438572206587, 'eval_recall': 0.50955, 'eval_runtime': 62.394, 'eval_samples_per_second': 320.544, 'eval_steps_per_second': 1.683, 'epoch': 1.6644267905925205}
+{'loss': 0.001, 'grad_norm': 0.0005370596190914512, 'learning_rate': 0.0005885662633282587, 'epoch': 1.6707068169686312}
+{'loss': 0.001, 'grad_norm': 0.00042470634798519313, 'learning_rate': 0.0005884608358512446, 'epoch': 1.676986843344742}
+{'loss': 0.001, 'grad_norm': 0.00043389463098719716, 'learning_rate': 0.0005883549340728652, 'epoch': 1.6832668697208528}
+{'loss': 0.001, 'grad_norm': 0.0005524578737094998, 'learning_rate': 0.0005882485581672495, 'epoch': 1.6895468960969637}
+{'loss': 0.001, 'grad_norm': 0.0005669567035511136, 'learning_rate': 0.0005881417083093058, 'epoch': 1.6958269224730744}
+{'eval_loss': 0.00010144856059923768, 'eval_accuracy': 0.5066, 'eval_auc': 0.7062668402581864, 'eval_f1': 0.36797579726873475, 'eval_mcc': 0.15592811316842628, 'eval_recall': 0.5066, 'eval_runtime': 62.9175, 'eval_samples_per_second': 317.877, 'eval_steps_per_second': 1.669, 'epoch': 1.6958269224730744}
+{'loss': 0.001, 'grad_norm': 0.0004379348538350314, 'learning_rate': 0.0005880343846747218, 'epoch': 1.7021069488491851}
+{'loss': 0.001, 'grad_norm': 0.00033100342261604965, 'learning_rate': 0.0005879265874399644, 'epoch': 1.708386975225296}
+{'loss': 0.001, 'grad_norm': 0.00040332050411961973, 'learning_rate': 0.000587818316782279, 'epoch': 1.7146670016014067}
+{'loss': 0.001, 'grad_norm': 0.00035683889291249216, 'learning_rate': 0.0005877095728796896, 'epoch': 1.7209470279775174}
+{'loss': 0.001, 'grad_norm': 0.00043673859909176826, 'learning_rate': 0.0005876003559109981, 'epoch': 1.7272270543536283}
+{'eval_loss': 0.00010105854016728699, 'eval_accuracy': 0.5107, 'eval_auc': 0.7074991400054168, 'eval_f1': 0.3696390061757564, 'eval_mcc': 0.159957253823977, 'eval_recall': 0.5107, 'eval_runtime': 61.7993, 'eval_samples_per_second': 323.629, 'eval_steps_per_second': 1.699, 'epoch': 1.7272270543536283}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-5500
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-5500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-5500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-5500
+
+
+{'loss': 0.001, 'grad_norm': 0.0003528855449985713, 'learning_rate': 0.0005874906660557845, 'epoch': 1.733507080729739}
+{'loss': 0.001, 'grad_norm': 0.0004208459868095815, 'learning_rate': 0.0005873805034944059, 'epoch': 1.7397871071058497}
+{'loss': 0.001, 'grad_norm': 0.00037414010148495436, 'learning_rate': 0.0005872698684079973, 'epoch': 1.7460671334819606}
+{'loss': 0.001, 'grad_norm': 0.00038054282777011395, 'learning_rate': 0.0005871587609784701, 'epoch': 1.7523471598580715}
+{'loss': 0.001, 'grad_norm': 0.00044228960177861154, 'learning_rate': 0.0005870471813885125, 'epoch': 1.7586271862341822}
+{'eval_loss': 0.0001015354719129391, 'eval_accuracy': 0.51385, 'eval_auc': 0.705811163324436, 'eval_f1': 0.3752479261170172, 'eval_mcc': 0.16274073749602042, 'eval_recall': 0.51385, 'eval_runtime': 59.9297, 'eval_samples_per_second': 333.724, 'eval_steps_per_second': 1.752, 'epoch': 1.7586271862341822}
+{'loss': 0.001, 'grad_norm': 0.00037432677345350385, 'learning_rate': 0.0005869351298215895, 'epoch': 1.764907212610293}
+{'loss': 0.001, 'grad_norm': 0.0003971456317231059, 'learning_rate': 0.0005868226064619412, 'epoch': 1.7711872389864038}
+{'loss': 0.001, 'grad_norm': 0.00033726159017533064, 'learning_rate': 0.0005867096114945843, 'epoch': 1.7774672653625145}
+{'loss': 0.001, 'grad_norm': 0.00038646714529022574, 'learning_rate': 0.0005865961451053107, 'epoch': 1.7837472917386252}
+{'loss': 0.001, 'grad_norm': 0.00041020556818693876, 'learning_rate': 0.0005864822074806871, 'epoch': 1.7900273181147361}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'eval_loss': 0.00010060967179015279, 'eval_accuracy': 0.51265, 'eval_auc': 0.7099213926923932, 'eval_f1': 0.3693965827741361, 'eval_mcc': 0.15944523508816819, 'eval_recall': 0.51265, 'eval_runtime': 59.9688, 'eval_samples_per_second': 333.507, 'eval_steps_per_second': 1.751, 'epoch': 1.7900273181147361}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'loss': 0.001, 'grad_norm': 0.00035463558742776513, 'learning_rate': 0.0005863677988080555, 'epoch': 1.7963073444908468}
+{'loss': 0.001, 'grad_norm': 0.000495738466270268, 'learning_rate': 0.0005862529192755322, 'epoch': 1.8025873708669575}
+{'loss': 0.001, 'grad_norm': 0.0005563165177591145, 'learning_rate': 0.0005861375690720075, 'epoch': 1.8088673972430684}
+{'loss': 0.001, 'grad_norm': 0.0005155206308700144, 'learning_rate': 0.0005860217483871462, 'epoch': 1.8151474236191794}
+{'loss': 0.001, 'grad_norm': 0.000412214343668893, 'learning_rate': 0.0005859054574113861, 'epoch': 1.8214274499952898}
+{'eval_loss': 0.00010092351294588298, 'eval_accuracy': 0.50995, 'eval_auc': 0.7058266994266909, 'eval_f1': 0.3702736812670327, 'eval_mcc': 0.15771845440057375, 'eval_recall': 0.50995, 'eval_runtime': 61.6321, 'eval_samples_per_second': 324.506, 'eval_steps_per_second': 1.704, 'epoch': 1.8214274499952898}
+{'loss': 0.001, 'grad_norm': 0.00042920533451251686, 'learning_rate': 0.0005857886963359385, 'epoch': 1.8277074763714007}
+{'loss': 0.001, 'grad_norm': 0.0003383193106856197, 'learning_rate': 0.0005856714653527876, 'epoch': 1.8339875027475117}
+{'loss': 0.001, 'grad_norm': 0.00047968458966352046, 'learning_rate': 0.0005855537646546905, 'epoch': 1.8402675291236223}
+{'loss': 0.001, 'grad_norm': 0.0003849678614642471, 'learning_rate': 0.0005854355944351762, 'epoch': 1.846547555499733}
+{'loss': 0.001, 'grad_norm': 0.0005003436235710979, 'learning_rate': 0.0005853169548885461, 'epoch': 1.852827581875844}
+{'eval_loss': 0.00010123329411726445, 'eval_accuracy': 0.51185, 'eval_auc': 0.7049937833901994, 'eval_f1': 0.36994049219310005, 'eval_mcc': 0.1610052542812916, 'eval_recall': 0.51185, 'eval_runtime': 59.7745, 'eval_samples_per_second': 334.591, 'eval_steps_per_second': 1.757, 'epoch': 1.852827581875844}
+{'loss': 0.001, 'grad_norm': 0.0004759712319355458, 'learning_rate': 0.000585197846209873, 'epoch': 1.8591076082519546}
+{'loss': 0.001, 'grad_norm': 0.00034795142710208893, 'learning_rate': 0.0005850782685950011, 'epoch': 1.8653876346280653}
+{'loss': 0.001, 'grad_norm': 0.00042990417568944395, 'learning_rate': 0.0005849582222405461, 'epoch': 1.8716676610041763}
+{'loss': 0.001, 'grad_norm': 0.0003956356376875192, 'learning_rate': 0.0005848377073438937, 'epoch': 1.877947687380287}
+{'loss': 0.001, 'grad_norm': 0.00032549197203479707, 'learning_rate': 0.0005847167241032006, 'epoch': 1.8842277137563976}
+{'eval_loss': 0.00010074479359900579, 'eval_accuracy': 0.5129, 'eval_auc': 0.7063273063401024, 'eval_f1': 0.3727114979730298, 'eval_mcc': 0.1631096570254783, 'eval_recall': 0.5129, 'eval_runtime': 59.2355, 'eval_samples_per_second': 337.636, 'eval_steps_per_second': 1.773, 'epoch': 1.8842277137563976}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-6000
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-6000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-6000
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-6000
+
+{'loss': 0.001, 'grad_norm': 0.0004082706291228533, 'learning_rate': 0.0005845952727173932, 'epoch': 1.8905077401325086}
+{'loss': 0.001, 'grad_norm': 0.00037318849354051054, 'learning_rate': 0.0005844733533861678, 'epoch': 1.8967877665086195}
+{'loss': 0.001, 'grad_norm': 0.00038251219666562974, 'learning_rate': 0.0005843509663099903, 'epoch': 1.9030677928847302}
+{'loss': 0.001, 'grad_norm': 0.0005070262704975903, 'learning_rate': 0.0005842281116900952, 'epoch': 1.9093478192608409}
+{'loss': 0.001, 'grad_norm': 0.00048494330258108675, 'learning_rate': 0.0005841047897284864, 'epoch': 1.9156278456369518}
+{'eval_loss': 0.00010080168431159109, 'eval_accuracy': 0.50835, 'eval_auc': 0.7095601071840738, 'eval_f1': 0.37029179518590366, 'eval_mcc': 0.15828148057188743, 'eval_recall': 0.50835, 'eval_runtime': 61.3504, 'eval_samples_per_second': 325.996, 'eval_steps_per_second': 1.711, 'epoch': 1.9156278456369518}
+{'loss': 0.001, 'grad_norm': 0.0005684897187165916, 'learning_rate': 0.0005839810006279354, 'epoch': 1.9219078720130625}
+{'loss': 0.001, 'grad_norm': 0.00040178574272431433, 'learning_rate': 0.0005838567445919828, 'epoch': 1.9281878983891731}
+{'loss': 0.001, 'grad_norm': 0.0003710449382197112, 'learning_rate': 0.0005837320218249361, 'epoch': 1.934467924765284}
+{'loss': 0.001, 'grad_norm': 0.00041171011980623007, 'learning_rate': 0.0005836068325318706, 'epoch': 1.9407479511413948}
+{'loss': 0.001, 'grad_norm': 0.0005369416321627796, 'learning_rate': 0.0005834811769186287, 'epoch': 1.9470279775175054}
+{'eval_loss': 0.00010041752102551982, 'eval_accuracy': 0.5094, 'eval_auc': 0.7059974577750797, 'eval_f1': 0.36905448308811134, 'eval_mcc': 0.16005271986868003, 'eval_recall': 0.5094, 'eval_runtime': 59.8396, 'eval_samples_per_second': 334.227, 'eval_steps_per_second': 1.755, 'epoch': 1.9470279775175054}
+{'loss': 0.001, 'grad_norm': 0.0004604757414199412, 'learning_rate': 0.0005833550551918196, 'epoch': 1.9533080038936164}
+{'loss': 0.001, 'grad_norm': 0.00047891310532577336, 'learning_rate': 0.0005832284675588184, 'epoch': 1.9595880302697273}
+{'loss': 0.001, 'grad_norm': 0.0004551256133709103, 'learning_rate': 0.0005831014142277669, 'epoch': 1.9658680566458377}
+{'loss': 0.001, 'grad_norm': 0.00042287955875508487, 'learning_rate': 0.0005829738954075726, 'epoch': 1.9721480830219487}
+{'loss': 0.001, 'grad_norm': 0.0004852990387007594, 'learning_rate': 0.0005828459113079078, 'epoch': 1.9784281093980596}
+{'eval_loss': 0.00010068126721307635, 'eval_accuracy': 0.5125, 'eval_auc': 0.7092676119202865, 'eval_f1': 0.3696385778883042, 'eval_mcc': 0.16046677333254253, 'eval_recall': 0.5125, 'eval_runtime': 60.6935, 'eval_samples_per_second': 329.525, 'eval_steps_per_second': 1.73, 'epoch': 1.9784281093980596}
+{'loss': 0.001, 'grad_norm': 0.000399086537072435, 'learning_rate': 0.0005827174621392104, 'epoch': 1.9847081357741703}
+{'loss': 0.001, 'grad_norm': 0.00035659957211464643, 'learning_rate': 0.0005825885481126826, 'epoch': 1.990988162150281}
+{'loss': 0.001, 'grad_norm': 0.0004661215643864125, 'learning_rate': 0.0005824591694402915, 'epoch': 1.9972681885263919}
+{'loss': 0.001, 'grad_norm': 0.0005048975581303239, 'learning_rate': 0.0005823293263347673, 'epoch': 2.0037680158256665}
+{'loss': 0.001, 'grad_norm': 0.000585610163398087, 'learning_rate': 0.0005821990190096047, 'epoch': 2.0100480422017775}
+{'eval_loss': 0.0001011035346891731, 'eval_accuracy': 0.504, 'eval_auc': 0.7053803091290299, 'eval_f1': 0.36798633737563285, 'eval_mcc': 0.15563471532019305, 'eval_recall': 0.504, 'eval_runtime': 60.4092, 'eval_samples_per_second': 331.075, 'eval_steps_per_second': 1.738, 'epoch': 2.0100480422017775}
+{'loss': 0.001, 'grad_norm': 0.0004007431853096932, 'learning_rate': 0.0005820682476790613, 'epoch': 2.016328068577888}
+{'loss': 0.001, 'grad_norm': 0.0003800869744736701, 'learning_rate': 0.0005819370125581577, 'epoch': 2.022608094953999}
+{'loss': 0.001, 'grad_norm': 0.00039516002289019525, 'learning_rate': 0.0005818053138626771, 'epoch': 2.0288881213301098}
+{'loss': 0.001, 'grad_norm': 0.00042837439104914665, 'learning_rate': 0.0005816731518091647, 'epoch': 2.0351681477062202}
+{'loss': 0.001, 'grad_norm': 0.00038505232078023255, 'learning_rate': 0.0005815405266149281, 'epoch': 2.041448174082331}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'eval_loss': 0.00010034725710283965, 'eval_accuracy': 0.51175, 'eval_auc': 0.7101505222066663, 'eval_f1': 0.3705394148475017, 'eval_mcc': 0.1624093037345353, 'eval_recall': 0.51175, 'eval_runtime': 61.6141, 'eval_samples_per_second': 324.601, 'eval_steps_per_second': 1.704, 'epoch': 2.041448174082331}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-6500
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-6500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-6500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-6500
+
+
+{'loss': 0.001, 'grad_norm': 0.0004977778880856931, 'learning_rate': 0.0005814074384980359, 'epoch': 2.047728200458442}
+{'loss': 0.001, 'grad_norm': 0.000424061028752476, 'learning_rate': 0.0005812738876773181, 'epoch': 2.0540082268345525}
+{'loss': 0.001, 'grad_norm': 0.00045695790322497487, 'learning_rate': 0.0005811398743723656, 'epoch': 2.0602882532106634}
+{'loss': 0.001, 'grad_norm': 0.00044443519436754286, 'learning_rate': 0.0005810053988035296, 'epoch': 2.0665682795867744}
+{'loss': 0.001, 'grad_norm': 0.00049152213614434, 'learning_rate': 0.0005808704611919211, 'epoch': 2.072848305962885}
+{'eval_loss': 0.00010002648923546076, 'eval_accuracy': 0.5112, 'eval_auc': 0.7082760459813574, 'eval_f1': 0.3719211521339077, 'eval_mcc': 0.1613635473553742, 'eval_recall': 0.5112, 'eval_runtime': 60.8551, 'eval_samples_per_second': 328.649, 'eval_steps_per_second': 1.725, 'epoch': 2.072848305962885}
+{'loss': 0.001, 'grad_norm': 0.0005605735350400209, 'learning_rate': 0.0005807350617594114, 'epoch': 2.0791283323389957}
+{'loss': 0.001, 'grad_norm': 0.0004207477322779596, 'learning_rate': 0.0005805992007286308, 'epoch': 2.0854083587151067}
+{'loss': 0.001, 'grad_norm': 0.0004755810368806124, 'learning_rate': 0.0005804628783229684, 'epoch': 2.0916883850912176}
+{'loss': 0.001, 'grad_norm': 0.00041602071723900735, 'learning_rate': 0.0005803260947665725, 'epoch': 2.097968411467328}
+{'loss': 0.001, 'grad_norm': 0.0003804052248597145, 'learning_rate': 0.0005801888502843489, 'epoch': 2.104248437843439}
+{'eval_loss': 0.00010119578655576333, 'eval_accuracy': 0.51405, 'eval_auc': 0.70726829690314, 'eval_f1': 0.37028750358193513, 'eval_mcc': 0.16260996011210613, 'eval_recall': 0.51405, 'eval_runtime': 60.4702, 'eval_samples_per_second': 330.742, 'eval_steps_per_second': 1.736, 'epoch': 2.104248437843439}
+{'loss': 0.001, 'grad_norm': 0.0004424619837664068, 'learning_rate': 0.000580051145101962, 'epoch': 2.11052846421955}
+{'loss': 0.001, 'grad_norm': 0.0006753650959581137, 'learning_rate': 0.0005799129794458332, 'epoch': 2.1168084905956603}
+{'loss': 0.001, 'grad_norm': 0.0005339750205166638, 'learning_rate': 0.0005797743535431413, 'epoch': 2.1230885169717713}
+{'loss': 0.001, 'grad_norm': 0.0004590947355609387, 'learning_rate': 0.0005796352676218216, 'epoch': 2.129368543347882}
+{'loss': 0.001, 'grad_norm': 0.0004694635863415897, 'learning_rate': 0.0005794957219105661, 'epoch': 2.1356485697239926}
+{'eval_loss': 0.00010127960558747873, 'eval_accuracy': 0.50995, 'eval_auc': 0.7065776347740987, 'eval_f1': 0.3685247219236838, 'eval_mcc': 0.15783662164144693, 'eval_recall': 0.50995, 'eval_runtime': 60.5245, 'eval_samples_per_second': 330.445, 'eval_steps_per_second': 1.735, 'epoch': 2.1356485697239926}
+{'loss': 0.001, 'grad_norm': 0.00044885464012622833, 'learning_rate': 0.0005793557166388228, 'epoch': 2.1419285961001036}
+{'loss': 0.001, 'grad_norm': 0.0005493212956935167, 'learning_rate': 0.0005792152520367949, 'epoch': 2.1482086224762145}
+{'loss': 0.001, 'grad_norm': 0.0005767142865806818, 'learning_rate': 0.0005790743283354411, 'epoch': 2.1544886488523254}
+{'loss': 0.001, 'grad_norm': 0.00045955737004987895, 'learning_rate': 0.0005789329457664753, 'epoch': 2.160768675228436}
+{'loss': 0.001, 'grad_norm': 0.000654368195682764, 'learning_rate': 0.0005787911045623655, 'epoch': 2.1670487016045468}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'eval_loss': 0.0001001562486635521, 'eval_accuracy': 0.50935, 'eval_auc': 0.710870873457965, 'eval_f1': 0.3696813384855655, 'eval_mcc': 0.15860370109698874, 'eval_recall': 0.50935, 'eval_runtime': 62.6687, 'eval_samples_per_second': 319.139, 'eval_steps_per_second': 1.675, 'epoch': 2.1670487016045468}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'loss': 0.001, 'grad_norm': 0.0004668300680350512, 'learning_rate': 0.000578648804956334, 'epoch': 2.1733287279806577}
+{'loss': 0.001, 'grad_norm': 0.0005130608333274722, 'learning_rate': 0.0005785060471823566, 'epoch': 2.179608754356768}
+{'loss': 0.001, 'grad_norm': 0.0007208107854239643, 'learning_rate': 0.0005783628314751625, 'epoch': 2.185888780732879}
+{'loss': 0.001, 'grad_norm': 0.00046570197446271777, 'learning_rate': 0.0005782191580702344, 'epoch': 2.19216880710899}
+{'loss': 0.001, 'grad_norm': 0.0004737499402835965, 'learning_rate': 0.0005780750272038064, 'epoch': 2.1984488334851005}
+{'eval_loss': 0.00010069995187222958, 'eval_accuracy': 0.5082, 'eval_auc': 0.7053558919507262, 'eval_f1': 0.36985357914108447, 'eval_mcc': 0.15801003095282729, 'eval_recall': 0.5082, 'eval_runtime': 60.393, 'eval_samples_per_second': 331.164, 'eval_steps_per_second': 1.739, 'epoch': 2.1984488334851005}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-7000
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-7000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-7000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-7000
+
+
+{'loss': 0.001, 'grad_norm': 0.00046703239786438644, 'learning_rate': 0.0005779304391128662, 'epoch': 2.2047288598612114}
+{'loss': 0.001, 'grad_norm': 0.0004721112782135606, 'learning_rate': 0.0005777853940351522, 'epoch': 2.2110088862373223}
+{'loss': 0.001, 'grad_norm': 0.0004977479693479836, 'learning_rate': 0.0005776398922091547, 'epoch': 2.2172889126134327}
+{'loss': 0.001, 'grad_norm': 0.0005637443391606212, 'learning_rate': 0.0005774939338741149, 'epoch': 2.2235689389895437}
+{'loss': 0.001, 'grad_norm': 0.0004050710704177618, 'learning_rate': 0.0005773475192700244, 'epoch': 2.2298489653656546}
+{'eval_loss': 0.00010047655086964369, 'eval_accuracy': 0.51405, 'eval_auc': 0.7085318849997896, 'eval_f1': 0.3697314590341974, 'eval_mcc': 0.16066078263689712, 'eval_recall': 0.51405, 'eval_runtime': 60.3084, 'eval_samples_per_second': 331.629, 'eval_steps_per_second': 1.741, 'epoch': 2.2298489653656546}
+{'loss': 0.001, 'grad_norm': 0.0004922710359096527, 'learning_rate': 0.0005772006486376255, 'epoch': 2.2361289917417655}
+{'loss': 0.001, 'grad_norm': 0.0003917138965334743, 'learning_rate': 0.00057705332221841, 'epoch': 2.242409018117876}
+{'loss': 0.001, 'grad_norm': 0.0004672511713579297, 'learning_rate': 0.0005769055402546192, 'epoch': 2.248689044493987}
+{'loss': 0.001, 'grad_norm': 0.00045694250729866326, 'learning_rate': 0.0005767573029892432, 'epoch': 2.254969070870098}
+{'loss': 0.001, 'grad_norm': 0.0004969866713508964, 'learning_rate': 0.0005766086106660212, 'epoch': 2.2612490972462083}
+{'eval_loss': 0.00010094649769598618, 'eval_accuracy': 0.50695, 'eval_auc': 0.7065974958509313, 'eval_f1': 0.3686704241218238, 'eval_mcc': 0.15535790966961702, 'eval_recall': 0.50695, 'eval_runtime': 59.4993, 'eval_samples_per_second': 336.139, 'eval_steps_per_second': 1.765, 'epoch': 2.2612490972462083}
+{'loss': 0.001, 'grad_norm': 0.0005148730706423521, 'learning_rate': 0.0005764594635294401, 'epoch': 2.267529123622319}
+{'loss': 0.001, 'grad_norm': 0.0004240814014337957, 'learning_rate': 0.0005763098618247352, 'epoch': 2.27380914999843}
+{'loss': 0.001, 'grad_norm': 0.00042258616304025054, 'learning_rate': 0.0005761598057978886, 'epoch': 2.280089176374541}
+{'loss': 0.001, 'grad_norm': 0.0004658311081584543, 'learning_rate': 0.0005760092956956298, 'epoch': 2.2863692027506515}
+{'loss': 0.001, 'grad_norm': 0.0003858956915792078, 'learning_rate': 0.0005758583317654352, 'epoch': 2.2926492291267624}
+{'eval_loss': 0.0001005815647658892, 'eval_accuracy': 0.5136, 'eval_auc': 0.7095735142766341, 'eval_f1': 0.3722032381378639, 'eval_mcc': 0.16496645892182427, 'eval_recall': 0.5136, 'eval_runtime': 60.2877, 'eval_samples_per_second': 331.743, 'eval_steps_per_second': 1.742, 'epoch': 2.2926492291267624}
+{'loss': 0.001, 'grad_norm': 0.0005695597501471639, 'learning_rate': 0.0005757069142555266, 'epoch': 2.2989292555028733}
+{'loss': 0.001, 'grad_norm': 0.0004825976211577654, 'learning_rate': 0.0005755550434148722, 'epoch': 2.3052092818789838}
+{'loss': 0.001, 'grad_norm': 0.0003842271398752928, 'learning_rate': 0.0005754027194931855, 'epoch': 2.3114893082550947}
+{'loss': 0.001, 'grad_norm': 0.0004741959855891764, 'learning_rate': 0.000575249942740925, 'epoch': 2.3177693346312056}
+{'loss': 0.001, 'grad_norm': 0.0006655115867033601, 'learning_rate': 0.0005750967134092935, 'epoch': 2.324049361007316}
+{'eval_loss': 0.00010087962436955422, 'eval_accuracy': 0.51155, 'eval_auc': 0.7073573975208536, 'eval_f1': 0.37181366336996374, 'eval_mcc': 0.16124844484031967, 'eval_recall': 0.51155, 'eval_runtime': 60.8057, 'eval_samples_per_second': 328.917, 'eval_steps_per_second': 1.727, 'epoch': 2.324049361007316}
+{'loss': 0.001, 'grad_norm': 0.0004309105861466378, 'learning_rate': 0.0005749430317502381, 'epoch': 2.330329387383427}
+{'loss': 0.001, 'grad_norm': 0.0005815056501887739, 'learning_rate': 0.00057478889801645, 'epoch': 2.336609413759538}
+{'loss': 0.001, 'grad_norm': 0.0004231385246384889, 'learning_rate': 0.000574634312461363, 'epoch': 2.3428894401356484}
+{'loss': 0.001, 'grad_norm': 0.0005232049152255058, 'learning_rate': 0.0005744792753391544, 'epoch': 2.3491694665117593}
+{'loss': 0.001, 'grad_norm': 0.0006302956026047468, 'learning_rate': 0.0005743237869047437, 'epoch': 2.35544949288787}
+{'eval_loss': 0.00010053706500912085, 'eval_accuracy': 0.50925, 'eval_auc': 0.7069352652908821, 'eval_f1': 0.3735394910379651, 'eval_mcc': 0.16017002331854344, 'eval_recall': 0.50925, 'eval_runtime': 59.8783, 'eval_samples_per_second': 334.011, 'eval_steps_per_second': 1.754, 'epoch': 2.35544949288787}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-7500
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-7500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-7500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-7500
+
+
+{'loss': 0.001, 'grad_norm': 0.00048676077858544886, 'learning_rate': 0.0005741678474137927, 'epoch': 2.3617295192639807}
+{'loss': 0.001, 'grad_norm': 0.0004973158938810229, 'learning_rate': 0.0005740114571227046, 'epoch': 2.3680095456400916}
+{'loss': 0.001, 'grad_norm': 0.0004466544196475297, 'learning_rate': 0.000573854616288624, 'epoch': 2.3742895720162025}
+{'loss': 0.001, 'grad_norm': 0.0006376919918693602, 'learning_rate': 0.0005736973251694363, 'epoch': 2.3805695983923134}
+{'loss': 0.001, 'grad_norm': 0.0006742871482856572, 'learning_rate': 0.000573539584023767, 'epoch': 2.386849624768424}
+{'eval_loss': 0.00010011184349423274, 'eval_accuracy': 0.50715, 'eval_auc': 0.7079237083454686, 'eval_f1': 0.3702901395553595, 'eval_mcc': 0.15668013448429602, 'eval_recall': 0.50715, 'eval_runtime': 58.8036, 'eval_samples_per_second': 340.115, 'eval_steps_per_second': 1.786, 'epoch': 2.386849624768424}
+{'loss': 0.001, 'grad_norm': 0.0005765375099144876, 'learning_rate': 0.000573381393110982, 'epoch': 2.393129651144535}
+{'loss': 0.001, 'grad_norm': 0.0005907603772357106, 'learning_rate': 0.0005732227526911865, 'epoch': 2.3994096775206457}
+{'loss': 0.001, 'grad_norm': 0.0004729915235657245, 'learning_rate': 0.0005730636630252246, 'epoch': 2.405689703896756}
+{'loss': 0.001, 'grad_norm': 0.00048261703341268003, 'learning_rate': 0.0005729041243746796, 'epoch': 2.411969730272867}
+{'loss': 0.001, 'grad_norm': 0.0004067958507221192, 'learning_rate': 0.0005727441370018724, 'epoch': 2.418249756648978}
+{'eval_loss': 0.00010028860560851172, 'eval_accuracy': 0.50515, 'eval_auc': 0.7089833317560633, 'eval_f1': 0.3677468285198922, 'eval_mcc': 0.15633667031997298, 'eval_recall': 0.50515, 'eval_runtime': 59.7375, 'eval_samples_per_second': 334.798, 'eval_steps_per_second': 1.758, 'epoch': 2.418249756648978}
+{'loss': 0.001, 'grad_norm': 0.00042068565380759537, 'learning_rate': 0.0005725837011698623, 'epoch': 2.424529783025089}
+{'loss': 0.001, 'grad_norm': 0.0005217823199927807, 'learning_rate': 0.0005724228171424456, 'epoch': 2.4308098094011994}
+{'loss': 0.001, 'grad_norm': 0.0004249592893756926, 'learning_rate': 0.0005722614851841556, 'epoch': 2.4370898357773103}
+{'loss': 0.001, 'grad_norm': 0.0004949914873577654, 'learning_rate': 0.0005720997055602622, 'epoch': 2.4433698621534212}
+{'loss': 0.001, 'grad_norm': 0.0004698901320807636, 'learning_rate': 0.0005719374785367714, 'epoch': 2.4496498885295317}
+{'eval_loss': 9.99472540570423e-05, 'eval_accuracy': 0.5043, 'eval_auc': 0.7101724127399013, 'eval_f1': 0.36686521895816154, 'eval_mcc': 0.15468149670225861, 'eval_recall': 0.5043, 'eval_runtime': 59.7772, 'eval_samples_per_second': 334.576, 'eval_steps_per_second': 1.757, 'epoch': 2.4496498885295317}
+{'loss': 0.001, 'grad_norm': 0.0004714000679086894, 'learning_rate': 0.0005717748043804247, 'epoch': 2.4559299149056426}
+{'loss': 0.001, 'grad_norm': 0.0005979575216770172, 'learning_rate': 0.000571611683358699, 'epoch': 2.4622099412817535}
+{'loss': 0.001, 'grad_norm': 0.0005266027874313295, 'learning_rate': 0.0005714481157398059, 'epoch': 2.468489967657864}
+{'loss': 0.001, 'grad_norm': 0.000548414362128824, 'learning_rate': 0.0005712841017926908, 'epoch': 2.474769994033975}
+{'loss': 0.001, 'grad_norm': 0.00044243386946618557, 'learning_rate': 0.000571119641787034, 'epoch': 2.481050020410086}
+{'eval_loss': 0.00010028983524534851, 'eval_accuracy': 0.5118, 'eval_auc': 0.7078880602699078, 'eval_f1': 0.37062968868213475, 'eval_mcc': 0.16122832397873815, 'eval_recall': 0.5118, 'eval_runtime': 60.3834, 'eval_samples_per_second': 331.217, 'eval_steps_per_second': 1.739, 'epoch': 2.481050020410086}
+{'loss': 0.001, 'grad_norm': 0.0005915983347222209, 'learning_rate': 0.0005709547359932483, 'epoch': 2.4873300467861963}
+{'loss': 0.001, 'grad_norm': 0.000548462150618434, 'learning_rate': 0.0005707893846824799, 'epoch': 2.493610073162307}
+{'loss': 0.001, 'grad_norm': 0.0005030120955780149, 'learning_rate': 0.0005706235881266076, 'epoch': 2.499890099538418}
+{'loss': 0.001, 'grad_norm': 0.0004835954459849745, 'learning_rate': 0.000570457346598242, 'epoch': 2.5061701259145286}
+{'loss': 0.001, 'grad_norm': 0.0005656025605276227, 'learning_rate': 0.0005702906603707256, 'epoch': 2.5124501522906395}
+{'eval_loss': 9.956608118955046e-05, 'eval_accuracy': 0.51095, 'eval_auc': 0.7096836153128868, 'eval_f1': 0.37734748340642416, 'eval_mcc': 0.16303526466184462, 'eval_recall': 0.51095, 'eval_runtime': 59.665, 'eval_samples_per_second': 335.205, 'eval_steps_per_second': 1.76, 'epoch': 2.5124501522906395}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-8000
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-8000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-8000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-8000
+
+
+{'loss': 0.001, 'grad_norm': 0.0004861631605308503, 'learning_rate': 0.0005701235297181322, 'epoch': 2.5187301786667504}
+{'loss': 0.001, 'grad_norm': 0.0006877252599224448, 'learning_rate': 0.0005699559549152659, 'epoch': 2.5250102050428613}
+{'loss': 0.001, 'grad_norm': 0.0005160638247616589, 'learning_rate': 0.0005697879362376615, 'epoch': 2.531290231418972}
+{'loss': 0.001, 'grad_norm': 0.0005325371748767793, 'learning_rate': 0.0005696194739615835, 'epoch': 2.5375702577950827}
+{'loss': 0.001, 'grad_norm': 0.0006004886236041784, 'learning_rate': 0.0005694505683640256, 'epoch': 2.5438502841711936}
+{'eval_loss': 9.99861877062358e-05, 'eval_accuracy': 0.5095, 'eval_auc': 0.7084497341212402, 'eval_f1': 0.3750379234038024, 'eval_mcc': 0.16080499763283393, 'eval_recall': 0.5095, 'eval_runtime': 61.6986, 'eval_samples_per_second': 324.156, 'eval_steps_per_second': 1.702, 'epoch': 2.5438502841711936}
+{'loss': 0.001, 'grad_norm': 0.0004981727106496692, 'learning_rate': 0.000569281219722711, 'epoch': 2.5501303105473045}
+{'loss': 0.001, 'grad_norm': 0.0005271442350931466, 'learning_rate': 0.0005691114283160906, 'epoch': 2.556410336923415}
+{'loss': 0.001, 'grad_norm': 0.000581957574468106, 'learning_rate': 0.0005689411944233439, 'epoch': 2.562690363299526}
+{'loss': 0.001, 'grad_norm': 0.000491184473503381, 'learning_rate': 0.0005687705183243776, 'epoch': 2.568970389675637}
+{'loss': 0.001, 'grad_norm': 0.0004636688972823322, 'learning_rate': 0.0005685994002998259, 'epoch': 2.5752504160517473}
+{'eval_loss': 9.980129834730178e-05, 'eval_accuracy': 0.50855, 'eval_auc': 0.7106032878933561, 'eval_f1': 0.36837504659681686, 'eval_mcc': 0.15775140444614755, 'eval_recall': 0.50855, 'eval_runtime': 59.9598, 'eval_samples_per_second': 333.557, 'eval_steps_per_second': 1.751, 'epoch': 2.5752504160517473}
+{'loss': 0.001, 'grad_norm': 0.0006300319801084697, 'learning_rate': 0.0005684278406310493, 'epoch': 2.5815304424278582}
+{'loss': 0.001, 'grad_norm': 0.0005690967664122581, 'learning_rate': 0.0005682558396001345, 'epoch': 2.587810468803969}
+{'loss': 0.001, 'grad_norm': 0.0005757358740083873, 'learning_rate': 0.0005680833974898939, 'epoch': 2.5940904951800796}
+{'loss': 0.001, 'grad_norm': 0.0005905719590373337, 'learning_rate': 0.0005679105145838656, 'epoch': 2.6003705215561905}
+{'loss': 0.001, 'grad_norm': 0.0006965963984839618, 'learning_rate': 0.0005677371911663117, 'epoch': 2.6066505479323014}
+{'eval_loss': 9.907456842483953e-05, 'eval_accuracy': 0.51055, 'eval_auc': 0.7122436317404596, 'eval_f1': 0.375160372523328, 'eval_mcc': 0.16239950354576213, 'eval_recall': 0.51055, 'eval_runtime': 59.5687, 'eval_samples_per_second': 335.747, 'eval_steps_per_second': 1.763, 'epoch': 2.6066505479323014}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'loss': 0.001, 'grad_norm': 0.00047696701949462295, 'learning_rate': 0.0005675634275222192, 'epoch': 2.612930574308412}
+{'loss': 0.001, 'grad_norm': 0.0007486375980079174, 'learning_rate': 0.0005673892239372987, 'epoch': 2.619210600684523}
+{'loss': 0.001, 'grad_norm': 0.000504660012666136, 'learning_rate': 0.0005672145806979842, 'epoch': 2.6254906270606337}
+{'loss': 0.001, 'grad_norm': 0.0006644573877565563, 'learning_rate': 0.0005670394980914328, 'epoch': 2.631770653436744}
+{'loss': 0.001, 'grad_norm': 0.0005206948262639344, 'learning_rate': 0.0005668639764055235, 'epoch': 2.638050679812855}
+{'eval_loss': 9.925305494107306e-05, 'eval_accuracy': 0.5074, 'eval_auc': 0.7101929342768809, 'eval_f1': 0.3685617799759849, 'eval_mcc': 0.15901675042032867, 'eval_recall': 0.5074, 'eval_runtime': 60.3905, 'eval_samples_per_second': 331.178, 'eval_steps_per_second': 1.739, 'epoch': 2.638050679812855}
+{'loss': 0.001, 'grad_norm': 0.0005214735865592957, 'learning_rate': 0.0005666880159288579, 'epoch': 2.644330706188966}
+{'loss': 0.001, 'grad_norm': 0.0007011094712652266, 'learning_rate': 0.0005665116169507588, 'epoch': 2.6506107325650765}
+{'loss': 0.001, 'grad_norm': 0.00048573806998319924, 'learning_rate': 0.0005663347797612698, 'epoch': 2.6568907589411874}
+{'loss': 0.001, 'grad_norm': 0.0006876756669953465, 'learning_rate': 0.0005661575046511555, 'epoch': 2.6631707853172983}
+{'loss': 0.001, 'grad_norm': 0.000449914310593158, 'learning_rate': 0.0005659797919119, 'epoch': 2.6694508116934093}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'eval_loss': 9.957060683518648e-05, 'eval_accuracy': 0.5141, 'eval_auc': 0.7125902419665019, 'eval_f1': 0.3724376083295321, 'eval_mcc': 0.1640824580559961, 'eval_recall': 0.5141, 'eval_runtime': 61.8086, 'eval_samples_per_second': 323.579, 'eval_steps_per_second': 1.699, 'epoch': 2.6694508116934093}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-8500
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-8500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-8500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-8500
+
+
+{'loss': 0.001, 'grad_norm': 0.0005673160776495934, 'learning_rate': 0.0005658016418357074, 'epoch': 2.67573083806952}
+{'loss': 0.001, 'grad_norm': 0.0005849708686582744, 'learning_rate': 0.0005656230547155007, 'epoch': 2.6820108644456306}
+{'loss': 0.001, 'grad_norm': 0.0004852481943089515, 'learning_rate': 0.0005654440308449215, 'epoch': 2.6882908908217416}
+{'loss': 0.001, 'grad_norm': 0.0004337856953497976, 'learning_rate': 0.0005652645705183296, 'epoch': 2.6945709171978525}
+{'loss': 0.001, 'grad_norm': 0.0005267656524665654, 'learning_rate': 0.0005650846740308025, 'epoch': 2.700850943573963}
+{'eval_loss': 9.881645382847637e-05, 'eval_accuracy': 0.5072, 'eval_auc': 0.7105868940881734, 'eval_f1': 0.3687409740149732, 'eval_mcc': 0.1616862567331859, 'eval_recall': 0.5072, 'eval_runtime': 61.5926, 'eval_samples_per_second': 324.714, 'eval_steps_per_second': 1.705, 'epoch': 2.700850943573963}
+{'loss': 0.001, 'grad_norm': 0.0004096602788195014, 'learning_rate': 0.0005649043416781346, 'epoch': 2.707130969950074}
+{'loss': 0.001, 'grad_norm': 0.0006914727273397148, 'learning_rate': 0.0005647235737568376, 'epoch': 2.7134109963261848}
+{'loss': 0.001, 'grad_norm': 0.0005762210348621011, 'learning_rate': 0.0005645423705641382, 'epoch': 2.7196910227022952}
+{'loss': 0.001, 'grad_norm': 0.0004890367272309959, 'learning_rate': 0.0005643607323979801, 'epoch': 2.725971049078406}
+{'loss': 0.001, 'grad_norm': 0.00048733255243860185, 'learning_rate': 0.0005641786595570213, 'epoch': 2.732251075454517}
+{'eval_loss': 9.908674837788567e-05, 'eval_accuracy': 0.5099, 'eval_auc': 0.7094173586087908, 'eval_f1': 0.3688353667194757, 'eval_mcc': 0.15881478384094044, 'eval_recall': 0.5099, 'eval_runtime': 59.3792, 'eval_samples_per_second': 336.818, 'eval_steps_per_second': 1.768, 'epoch': 2.732251075454517}
+{'loss': 0.001, 'grad_norm': 0.0005021202960051596, 'learning_rate': 0.0005639961523406351, 'epoch': 2.7385311018306275}
+{'loss': 0.001, 'grad_norm': 0.0004739422001875937, 'learning_rate': 0.0005638132110489085, 'epoch': 2.7448111282067384}
+{'loss': 0.001, 'grad_norm': 0.0006065775523893535, 'learning_rate': 0.0005636298359826428, 'epoch': 2.7510911545828494}
+{'loss': 0.001, 'grad_norm': 0.0005753830773755908, 'learning_rate': 0.0005634460274433518, 'epoch': 2.75737118095896}
+{'loss': 0.001, 'grad_norm': 0.0006308136507868767, 'learning_rate': 0.0005632617857332629, 'epoch': 2.7636512073350707}
+{'eval_loss': 9.915772534441203e-05, 'eval_accuracy': 0.5084, 'eval_auc': 0.7110571522941279, 'eval_f1': 0.368882241921685, 'eval_mcc': 0.16149887451548392, 'eval_recall': 0.5084, 'eval_runtime': 58.0329, 'eval_samples_per_second': 344.632, 'eval_steps_per_second': 1.809, 'epoch': 2.7636512073350707}
+{'loss': 0.001, 'grad_norm': 0.000529880344402045, 'learning_rate': 0.0005630771111553149, 'epoch': 2.7699312337111817}
+{'loss': 0.001, 'grad_norm': 0.0006364935543388128, 'learning_rate': 0.000562892004013159, 'epoch': 2.776211260087292}
+{'loss': 0.001, 'grad_norm': 0.0004389071254990995, 'learning_rate': 0.0005627064646111573, 'epoch': 2.782491286463403}
+{'loss': 0.001, 'grad_norm': 0.0004870899429079145, 'learning_rate': 0.0005625204932543829, 'epoch': 2.788771312839514}
+{'loss': 0.001, 'grad_norm': 0.00044083318789489567, 'learning_rate': 0.0005623340902486186, 'epoch': 2.7950513392156244}
+{'eval_loss': 9.891524678096175e-05, 'eval_accuracy': 0.5117, 'eval_auc': 0.7114538788661872, 'eval_f1': 0.36890992132571193, 'eval_mcc': 0.15852549070543295, 'eval_recall': 0.5117, 'eval_runtime': 60.0915, 'eval_samples_per_second': 332.826, 'eval_steps_per_second': 1.747, 'epoch': 2.7950513392156244}
+{'loss': 0.001, 'grad_norm': 0.0005497841048054397, 'learning_rate': 0.0005621472559003577, 'epoch': 2.8013313655917353}
+{'loss': 0.001, 'grad_norm': 0.0004974128678441048, 'learning_rate': 0.000561959990516802, 'epoch': 2.8076113919678463}
+{'loss': 0.001, 'grad_norm': 0.0006405907915905118, 'learning_rate': 0.0005617722944058627, 'epoch': 2.813891418343957}
+{'loss': 0.001, 'grad_norm': 0.00046171731082722545, 'learning_rate': 0.0005615841678761587, 'epoch': 2.820171444720068}
+{'loss': 0.001, 'grad_norm': 0.0006340268300846219, 'learning_rate': 0.0005613956112370167, 'epoch': 2.8264514710961786}
+{'eval_loss': 0.0001002720819087699, 'eval_accuracy': 0.5132, 'eval_auc': 0.7111350831772141, 'eval_f1': 0.37359692556123153, 'eval_mcc': 0.16354869995592217, 'eval_recall': 0.5132, 'eval_runtime': 60.2965, 'eval_samples_per_second': 331.694, 'eval_steps_per_second': 1.741, 'epoch': 2.8264514710961786}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-9000
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-9000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-9000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-9000
+
+
+{'loss': 0.001, 'grad_norm': 0.0006548327510245144, 'learning_rate': 0.000561206624798471, 'epoch': 2.8327314974722895}
+{'loss': 0.001, 'grad_norm': 0.0005859314114786685, 'learning_rate': 0.0005610172088712621, 'epoch': 2.8390115238484004}
+{'loss': 0.001, 'grad_norm': 0.0005194570403546095, 'learning_rate': 0.0005608273637668369, 'epoch': 2.845291550224511}
+{'loss': 0.001, 'grad_norm': 0.0005855448544025421, 'learning_rate': 0.0005606370897973483, 'epoch': 2.8515715766006218}
+{'loss': 0.001, 'grad_norm': 0.0006079701124690473, 'learning_rate': 0.0005604463872756535, 'epoch': 2.8578516029767327}
+{'eval_loss': 9.85754159046337e-05, 'eval_accuracy': 0.5054, 'eval_auc': 0.709325991183718, 'eval_f1': 0.3706362969994691, 'eval_mcc': 0.15763658541174666, 'eval_recall': 0.5054, 'eval_runtime': 61.1319, 'eval_samples_per_second': 327.161, 'eval_steps_per_second': 1.718, 'epoch': 2.8578516029767327}
+{'loss': 0.001, 'grad_norm': 0.0004771923122461885, 'learning_rate': 0.0005602552565153152, 'epoch': 2.864131629352843}
+{'loss': 0.001, 'grad_norm': 0.000649090448860079, 'learning_rate': 0.0005600636978305999, 'epoch': 2.870411655728954}
+{'loss': 0.001, 'grad_norm': 0.000587858899962157, 'learning_rate': 0.0005598717115364777, 'epoch': 2.876691682105065}
+{'loss': 0.001, 'grad_norm': 0.0006484523182734847, 'learning_rate': 0.0005596792979486217, 'epoch': 2.8829717084811755}
+{'loss': 0.001, 'grad_norm': 0.0004098108038306236, 'learning_rate': 0.000559486457383408, 'epoch': 2.8892517348572864}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'eval_loss': 9.794749348657206e-05, 'eval_accuracy': 0.50905, 'eval_auc': 0.7140510217722372, 'eval_f1': 0.3710627643345936, 'eval_mcc': 0.15981212418857252, 'eval_recall': 0.50905, 'eval_runtime': 59.8717, 'eval_samples_per_second': 334.048, 'eval_steps_per_second': 1.754, 'epoch': 2.8892517348572864}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'loss': 0.001, 'grad_norm': 0.0006677339551970363, 'learning_rate': 0.0005592931901579142, 'epoch': 2.8955317612333973}
+{'loss': 0.001, 'grad_norm': 0.0005374025786295533, 'learning_rate': 0.0005590994965899198, 'epoch': 2.9018117876095078}
+{'loss': 0.001, 'grad_norm': 0.0007970946608111262, 'learning_rate': 0.000558905376997905, 'epoch': 2.9080918139856187}
+{'loss': 0.001, 'grad_norm': 0.0005657501169480383, 'learning_rate': 0.000558710831701051, 'epoch': 2.9143718403617296}
+{'loss': 0.001, 'grad_norm': 0.0006300238310359418, 'learning_rate': 0.0005585158610192384, 'epoch': 2.92065186673784}
+{'eval_loss': 9.939499432221055e-05, 'eval_accuracy': 0.5052, 'eval_auc': 0.7101566642202801, 'eval_f1': 0.36746924283207366, 'eval_mcc': 0.15593287708933373, 'eval_recall': 0.5052, 'eval_runtime': 60.7592, 'eval_samples_per_second': 329.169, 'eval_steps_per_second': 1.728, 'epoch': 2.92065186673784}
+{'loss': 0.001, 'grad_norm': 0.0005105045856907964, 'learning_rate': 0.0005583204652730477, 'epoch': 2.926931893113951}
+{'loss': 0.001, 'grad_norm': 0.0005041719996370375, 'learning_rate': 0.0005581246447837581, 'epoch': 2.933211919490062}
+{'loss': 0.001, 'grad_norm': 0.0005355806788429618, 'learning_rate': 0.000557928399873347, 'epoch': 2.939491945866173}
+{'loss': 0.001, 'grad_norm': 0.0005509695038199425, 'learning_rate': 0.00055773173086449, 'epoch': 2.9457719722422833}
+{'loss': 0.001, 'grad_norm': 0.0005364140961319208, 'learning_rate': 0.0005575346380805598, 'epoch': 2.952051998618394}
+{'eval_loss': 9.862287697615102e-05, 'eval_accuracy': 0.5114, 'eval_auc': 0.7118639332206484, 'eval_f1': 0.3702602271960539, 'eval_mcc': 0.15941241978901663, 'eval_recall': 0.5114, 'eval_runtime': 59.8058, 'eval_samples_per_second': 334.416, 'eval_steps_per_second': 1.756, 'epoch': 2.952051998618394}
+{'loss': 0.001, 'grad_norm': 0.0005035793292336166, 'learning_rate': 0.0005573371218456259, 'epoch': 2.958332024994505}
+{'loss': 0.001, 'grad_norm': 0.0005907051381655037, 'learning_rate': 0.0005571391824844544, 'epoch': 2.964612051370616}
+{'loss': 0.001, 'grad_norm': 0.0006600411725230515, 'learning_rate': 0.0005569408203225067, 'epoch': 2.9708920777467265}
+{'loss': 0.001, 'grad_norm': 0.0006950272363610566, 'learning_rate': 0.0005567420356859393, 'epoch': 2.9771721041228374}
+{'loss': 0.001, 'grad_norm': 0.000607324589509517, 'learning_rate': 0.0005565428289016039, 'epoch': 2.9834521304989483}
+{'eval_loss': 9.884200699161738e-05, 'eval_accuracy': 0.50795, 'eval_auc': 0.7120422937216883, 'eval_f1': 0.3678669256352705, 'eval_mcc': 0.15647577997962367, 'eval_recall': 0.50795, 'eval_runtime': 59.1125, 'eval_samples_per_second': 338.338, 'eval_steps_per_second': 1.776, 'epoch': 2.9834521304989483}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-9500
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-9500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-9500
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-9500
+
+{'loss': 0.001, 'grad_norm': 0.0005646618665196002, 'learning_rate': 0.0005563432002970457, 'epoch': 2.9897321568750588}
+{'loss': 0.001, 'grad_norm': 0.0005669301026500762, 'learning_rate': 0.0005561431502005041, 'epoch': 2.9960121832511697}
+{'loss': 0.001, 'grad_norm': 0.0004807507211808115, 'learning_rate': 0.0005559426789409111, 'epoch': 3.0025120105504444}
+{'loss': 0.001, 'grad_norm': 0.00055316073121503, 'learning_rate': 0.0005557417868478913, 'epoch': 3.0087920369265553}
+{'loss': 0.001, 'grad_norm': 0.000701866636518389, 'learning_rate': 0.0005555404742517612, 'epoch': 3.0150720633026658}
+{'eval_loss': 9.916994895320386e-05, 'eval_accuracy': 0.50305, 'eval_auc': 0.7096013630430954, 'eval_f1': 0.3671953969468799, 'eval_mcc': 0.15574935997905895, 'eval_recall': 0.50305, 'eval_runtime': 61.1745, 'eval_samples_per_second': 326.933, 'eval_steps_per_second': 1.716, 'epoch': 3.0150720633026658}
+{'loss': 0.001, 'grad_norm': 0.000566557515412569, 'learning_rate': 0.0005553387414835289, 'epoch': 3.0213520896787767}
+{'loss': 0.001, 'grad_norm': 0.0007202826673164964, 'learning_rate': 0.0005551365888748932, 'epoch': 3.0276321160548876}
+{'loss': 0.001, 'grad_norm': 0.0006350738112814724, 'learning_rate': 0.0005549340167582433, 'epoch': 3.033912142430998}
+{'loss': 0.001, 'grad_norm': 0.0005707642412744462, 'learning_rate': 0.000554731025466658, 'epoch': 3.040192168807109}
+{'loss': 0.001, 'grad_norm': 0.0006600494962185621, 'learning_rate': 0.0005545276153339057, 'epoch': 3.04647219518322}
+{'eval_loss': 9.883396705845371e-05, 'eval_accuracy': 0.5107, 'eval_auc': 0.7118403356450864, 'eval_f1': 0.36978095312409426, 'eval_mcc': 0.15971383820000293, 'eval_recall': 0.5107, 'eval_runtime': 59.7353, 'eval_samples_per_second': 334.81, 'eval_steps_per_second': 1.758, 'epoch': 3.04647219518322}
+{'loss': 0.001, 'grad_norm': 0.0005656842840835452, 'learning_rate': 0.0005543237866944431, 'epoch': 3.0527522215593303}
+{'loss': 0.001, 'grad_norm': 0.0005845915293321013, 'learning_rate': 0.0005541195398834153, 'epoch': 3.0590322479354413}
+{'loss': 0.001, 'grad_norm': 0.000770161859691143, 'learning_rate': 0.0005539148752366547, 'epoch': 3.065312274311552}
+{'loss': 0.001, 'grad_norm': 0.0006318534724414349, 'learning_rate': 0.000553709793090681, 'epoch': 3.071592300687663}
+{'loss': 0.001, 'grad_norm': 0.0006353831267915666, 'learning_rate': 0.0005535042937827003, 'epoch': 3.0778723270637736}
+{'eval_loss': 9.903726459015161e-05, 'eval_accuracy': 0.50585, 'eval_auc': 0.7103213194494318, 'eval_f1': 0.36858518286620306, 'eval_mcc': 0.15593917373994906, 'eval_recall': 0.50585, 'eval_runtime': 62.1562, 'eval_samples_per_second': 321.77, 'eval_steps_per_second': 1.689, 'epoch': 3.0778723270637736}
+{'loss': 0.001, 'grad_norm': 0.0006662140949629247, 'learning_rate': 0.0005532983776506045, 'epoch': 3.0841523534398845}
+{'loss': 0.001, 'grad_norm': 0.0007449208060279489, 'learning_rate': 0.000553092045032971, 'epoch': 3.0904323798159954}
+{'loss': 0.001, 'grad_norm': 0.0005880818353034556, 'learning_rate': 0.0005528852962690618, 'epoch': 3.096712406192106}
+{'loss': 0.001, 'grad_norm': 0.0006372047937475145, 'learning_rate': 0.0005526781316988234, 'epoch': 3.1029924325682168}
+{'loss': 0.001, 'grad_norm': 0.0006774303037673235, 'learning_rate': 0.000552470551662886, 'epoch': 3.1092724589443277}
+{'eval_loss': 9.884480095934123e-05, 'eval_accuracy': 0.50785, 'eval_auc': 0.7116309342884399, 'eval_f1': 0.3705558826056393, 'eval_mcc': 0.1583564657670831, 'eval_recall': 0.50785, 'eval_runtime': 60.4915, 'eval_samples_per_second': 330.625, 'eval_steps_per_second': 1.736, 'epoch': 3.1092724589443277}
+{'loss': 0.001, 'grad_norm': 0.0005450101452879608, 'learning_rate': 0.0005522625565025625, 'epoch': 3.115552485320438}
+{'loss': 0.001, 'grad_norm': 0.0007039349293336272, 'learning_rate': 0.000552054146559849, 'epoch': 3.121832511696549}
+{'loss': 0.001, 'grad_norm': 0.0006008134805597365, 'learning_rate': 0.0005518453221774231, 'epoch': 3.12811253807266}
+{'loss': 0.001, 'grad_norm': 0.000624669948592782, 'learning_rate': 0.0005516360836986441, 'epoch': 3.1343925644487705}
+{'loss': 0.001, 'grad_norm': 0.0006296689971350133, 'learning_rate': 0.000551426431467552, 'epoch': 3.1406725908248814}
+{'eval_loss': 9.901662997435778e-05, 'eval_accuracy': 0.513, 'eval_auc': 0.7113469099172893, 'eval_f1': 0.36991669434958563, 'eval_mcc': 0.16031989853306186, 'eval_recall': 0.513, 'eval_runtime': 60.5803, 'eval_samples_per_second': 330.14, 'eval_steps_per_second': 1.733, 'epoch': 3.1406725908248814}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-10000
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-10000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-10000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-10000
+
+
+{'loss': 0.001, 'grad_norm': 0.0011558147380128503, 'learning_rate': 0.0005512163658288676, 'epoch': 3.1469526172009923}
+{'loss': 0.001, 'grad_norm': 0.000561411667149514, 'learning_rate': 0.0005510058871279906, 'epoch': 3.153232643577103}
+{'loss': 0.001, 'grad_norm': 0.0005147136398591101, 'learning_rate': 0.0005507949957110005, 'epoch': 3.1595126699532137}
+{'loss': 0.001, 'grad_norm': 0.0005490422481670976, 'learning_rate': 0.0005505836919246552, 'epoch': 3.1657926963293246}
+{'loss': 0.001, 'grad_norm': 0.0006967431982047856, 'learning_rate': 0.0005503719761163908, 'epoch': 3.1720727227054355}
+{'eval_loss': 9.921163291437551e-05, 'eval_accuracy': 0.50675, 'eval_auc': 0.7096519287819348, 'eval_f1': 0.3679869721407801, 'eval_mcc': 0.15776317304488943, 'eval_recall': 0.50675, 'eval_runtime': 59.0041, 'eval_samples_per_second': 338.96, 'eval_steps_per_second': 1.78, 'epoch': 3.1720727227054355}
+{'loss': 0.001, 'grad_norm': 0.0006097676232457161, 'learning_rate': 0.0005501598486343206, 'epoch': 3.178352749081546}
+{'loss': 0.001, 'grad_norm': 0.0005226153880357742, 'learning_rate': 0.0005499473098272351, 'epoch': 3.184632775457657}
+{'loss': 0.001, 'grad_norm': 0.0006059797597117722, 'learning_rate': 0.0005497343600446009, 'epoch': 3.190912801833768}
+{'loss': 0.001, 'grad_norm': 0.0005389171419665217, 'learning_rate': 0.0005495209996365603, 'epoch': 3.1971928282098787}
+{'loss': 0.001, 'grad_norm': 0.0006896990234963596, 'learning_rate': 0.0005493072289539311, 'epoch': 3.203472854585989}
+{'eval_loss': 9.837070683715865e-05, 'eval_accuracy': 0.511, 'eval_auc': 0.7111916220957873, 'eval_f1': 0.3706220714897919, 'eval_mcc': 0.163353847506874, 'eval_recall': 0.511, 'eval_runtime': 60.3702, 'eval_samples_per_second': 331.289, 'eval_steps_per_second': 1.739, 'epoch': 3.203472854585989}
+{'loss': 0.001, 'grad_norm': 0.0006164758233353496, 'learning_rate': 0.0005490930483482054, 'epoch': 3.2097528809621}
+{'loss': 0.001, 'grad_norm': 0.0009368910104967654, 'learning_rate': 0.0005488784581715494, 'epoch': 3.216032907338211}
+{'loss': 0.001, 'grad_norm': 0.0005413762992247939, 'learning_rate': 0.0005486634587768025, 'epoch': 3.2223129337143215}
+{'loss': 0.001, 'grad_norm': 0.000782810733653605, 'learning_rate': 0.0005484480505174775, 'epoch': 3.2285929600904324}
+{'loss': 0.001, 'grad_norm': 0.0006845212774351239, 'learning_rate': 0.0005482322337477588, 'epoch': 3.2348729864665433}
+{'eval_loss': 9.886213229037821e-05, 'eval_accuracy': 0.51325, 'eval_auc': 0.7124931363005186, 'eval_f1': 0.3704292719785029, 'eval_mcc': 0.16371918887609746, 'eval_recall': 0.51325, 'eval_runtime': 60.733, 'eval_samples_per_second': 329.31, 'eval_steps_per_second': 1.729, 'epoch': 3.2348729864665433}
+{'loss': 0.001, 'grad_norm': 0.0006892452947795391, 'learning_rate': 0.0005480160088225033, 'epoch': 3.241153012842654}
+{'loss': 0.001, 'grad_norm': 0.0007062332006171346, 'learning_rate': 0.0005477993760972383, 'epoch': 3.2474330392187647}
+{'loss': 0.001, 'grad_norm': 0.000586911803111434, 'learning_rate': 0.0005475823359281619, 'epoch': 3.2537130655948756}
+{'loss': 0.001, 'grad_norm': 0.0005815472104586661, 'learning_rate': 0.0005473648886721422, 'epoch': 3.259993091970986}
+{'loss': 0.001, 'grad_norm': 0.0007563558756373823, 'learning_rate': 0.0005471470346867164, 'epoch': 3.266273118347097}
+{'eval_loss': 9.84950311249122e-05, 'eval_accuracy': 0.50875, 'eval_auc': 0.7123015114393745, 'eval_f1': 0.3692538294769253, 'eval_mcc': 0.15779989947559614, 'eval_recall': 0.50875, 'eval_runtime': 59.4713, 'eval_samples_per_second': 336.297, 'eval_steps_per_second': 1.766, 'epoch': 3.266273118347097}
+{'loss': 0.001, 'grad_norm': 0.0005352003499865532, 'learning_rate': 0.0005469287743300908, 'epoch': 3.272553144723208}
+{'loss': 0.001, 'grad_norm': 0.0006763376877643168, 'learning_rate': 0.0005467101079611398, 'epoch': 3.2788331710993184}
+{'loss': 0.001, 'grad_norm': 0.0007620396208949387, 'learning_rate': 0.0005464910359394051, 'epoch': 3.2851131974754293}
+{'loss': 0.001, 'grad_norm': 0.0005063489661552012, 'learning_rate': 0.0005462715586250956, 'epoch': 3.29139322385154}
+{'loss': 0.001, 'grad_norm': 0.000811465666629374, 'learning_rate': 0.0005460516763790867, 'epoch': 3.297673250227651}
+{'eval_loss': 9.818484249990433e-05, 'eval_accuracy': 0.5127, 'eval_auc': 0.7107471959675453, 'eval_f1': 0.37053349548815306, 'eval_mcc': 0.16289470597711928, 'eval_recall': 0.5127, 'eval_runtime': 60.1225, 'eval_samples_per_second': 332.654, 'eval_steps_per_second': 1.746, 'epoch': 3.297673250227651}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-10500
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-10500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-10500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-10500
+
+
+{'loss': 0.001, 'grad_norm': 0.0006840345449745655, 'learning_rate': 0.0005458313895629196, 'epoch': 3.3039532766037616}
+{'loss': 0.001, 'grad_norm': 0.00054211012320593, 'learning_rate': 0.0005456106985388002, 'epoch': 3.3102333029798725}
+{'loss': 0.001, 'grad_norm': 0.000538873253390193, 'learning_rate': 0.0005453896036696001, 'epoch': 3.3165133293559834}
+{'loss': 0.001, 'grad_norm': 0.0006769150495529175, 'learning_rate': 0.0005451681053188536, 'epoch': 3.322793355732094}
+{'loss': 0.001, 'grad_norm': 0.0006375987431965768, 'learning_rate': 0.0005449462038507596, 'epoch': 3.329073382108205}
+{'eval_loss': 9.850830974755809e-05, 'eval_accuracy': 0.50795, 'eval_auc': 0.7108662108199826, 'eval_f1': 0.368952008949889, 'eval_mcc': 0.15816185246696793, 'eval_recall': 0.50795, 'eval_runtime': 58.93, 'eval_samples_per_second': 339.386, 'eval_steps_per_second': 1.782, 'epoch': 3.329073382108205}
+{'loss': 0.001, 'grad_norm': 0.000748742138966918, 'learning_rate': 0.0005447238996301789, 'epoch': 3.3353534084843157}
+{'loss': 0.001, 'grad_norm': 0.0007044409867376089, 'learning_rate': 0.0005445011930226353, 'epoch': 3.3416334348604266}
+{'loss': 0.001, 'grad_norm': 0.000629515154287219, 'learning_rate': 0.0005442780843943135, 'epoch': 3.347913461236537}
+{'loss': 0.001, 'grad_norm': 0.0005546174943447113, 'learning_rate': 0.0005440545741120598, 'epoch': 3.354193487612648}
+{'loss': 0.001, 'grad_norm': 0.0007652658969163895, 'learning_rate': 0.0005438306625433808, 'epoch': 3.360473513988759}
+{'eval_loss': 9.947203943738714e-05, 'eval_accuracy': 0.5088, 'eval_auc': 0.71092029961475, 'eval_f1': 0.3686520435094182, 'eval_mcc': 0.15511624064503005, 'eval_recall': 0.5088, 'eval_runtime': 59.0846, 'eval_samples_per_second': 338.497, 'eval_steps_per_second': 1.777, 'epoch': 3.360473513988759}
+{'loss': 0.001, 'grad_norm': 0.0006061862222850323, 'learning_rate': 0.0005436063500564426, 'epoch': 3.3667535403648694}
+{'loss': 0.001, 'grad_norm': 0.0006143398932181299, 'learning_rate': 0.0005433816370200707, 'epoch': 3.3730335667409803}
+{'loss': 0.001, 'grad_norm': 0.0004895291640423238, 'learning_rate': 0.0005431565238037493, 'epoch': 3.3793135931170912}
+{'loss': 0.001, 'grad_norm': 0.0006540744798257947, 'learning_rate': 0.0005429310107776207, 'epoch': 3.3855936194932017}
+{'loss': 0.001, 'grad_norm': 0.0007400494068861008, 'learning_rate': 0.0005427050983124842, 'epoch': 3.3918736458693126}
+{'eval_loss': 9.93652138276957e-05, 'eval_accuracy': 0.50875, 'eval_auc': 0.7103860721965543, 'eval_f1': 0.37181747532706316, 'eval_mcc': 0.15995815480757022, 'eval_recall': 0.50875, 'eval_runtime': 60.869, 'eval_samples_per_second': 328.574, 'eval_steps_per_second': 1.725, 'epoch': 3.3918736458693126}
+{'loss': 0.001, 'grad_norm': 0.0006489250808954239, 'learning_rate': 0.0005424787867797961, 'epoch': 3.3981536722454235}
+{'loss': 0.001, 'grad_norm': 0.0006353301578201354, 'learning_rate': 0.0005422520765516689, 'epoch': 3.404433698621534}
+{'loss': 0.001, 'grad_norm': 0.0005656215944327414, 'learning_rate': 0.0005420249680008706, 'epoch': 3.410713724997645}
+{'loss': 0.001, 'grad_norm': 0.0006272197351790965, 'learning_rate': 0.0005417974615008242, 'epoch': 3.416993751373756}
+{'loss': 0.001, 'grad_norm': 0.0005708452663384378, 'learning_rate': 0.0005415695574256067, 'epoch': 3.4232737777498667}
+{'eval_loss': 9.814457735046744e-05, 'eval_accuracy': 0.50705, 'eval_auc': 0.712707847004967, 'eval_f1': 0.3687760654017065, 'eval_mcc': 0.15995670080244068, 'eval_recall': 0.50705, 'eval_runtime': 59.5609, 'eval_samples_per_second': 335.791, 'eval_steps_per_second': 1.763, 'epoch': 3.4232737777498667}
+{'loss': 0.001, 'grad_norm': 0.0005608120118267834, 'learning_rate': 0.0005413412561499496, 'epoch': 3.429553804125977}
+{'loss': 0.001, 'grad_norm': 0.0009266649722121656, 'learning_rate': 0.0005411125580492365, 'epoch': 3.435833830502088}
+{'loss': 0.001, 'grad_norm': 0.0007281253347173333, 'learning_rate': 0.0005408834634995043, 'epoch': 3.442113856878199}
+{'loss': 0.001, 'grad_norm': 0.0006447689956985414, 'learning_rate': 0.0005406539728774411, 'epoch': 3.4483938832543095}
+{'loss': 0.001, 'grad_norm': 0.0006947687361389399, 'learning_rate': 0.000540424086560387, 'epoch': 3.4546739096304204}
+{'eval_loss': 9.814123768592253e-05, 'eval_accuracy': 0.50905, 'eval_auc': 0.7107505293287014, 'eval_f1': 0.37063473644148454, 'eval_mcc': 0.16034305895311346, 'eval_recall': 0.50905, 'eval_runtime': 58.6941, 'eval_samples_per_second': 340.75, 'eval_steps_per_second': 1.789, 'epoch': 3.4546739096304204}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-11000
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-11000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-11000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-11000
+
+
+{'loss': 0.001, 'grad_norm': 0.0005416752537712455, 'learning_rate': 0.0005401938049263319, 'epoch': 3.4609539360065313}
+{'loss': 0.001, 'grad_norm': 0.0006586265517398715, 'learning_rate': 0.0005399631283539161, 'epoch': 3.4672339623826423}
+{'loss': 0.001, 'grad_norm': 0.0006437906413339078, 'learning_rate': 0.0005397320572224295, 'epoch': 3.4735139887587527}
+{'loss': 0.001, 'grad_norm': 0.0005977502441965044, 'learning_rate': 0.0005395005919118104, 'epoch': 3.4797940151348636}
+{'loss': 0.001, 'grad_norm': 0.0007283444283530116, 'learning_rate': 0.0005392687328026454, 'epoch': 3.4860740415109746}
+{'eval_loss': 9.761558612808585e-05, 'eval_accuracy': 0.5071, 'eval_auc': 0.7122217240106049, 'eval_f1': 0.36938024334972236, 'eval_mcc': 0.16069900842290416, 'eval_recall': 0.5071, 'eval_runtime': 59.0997, 'eval_samples_per_second': 338.411, 'eval_steps_per_second': 1.777, 'epoch': 3.4860740415109746}
+{'loss': 0.001, 'grad_norm': 0.0006739396485500038, 'learning_rate': 0.0005390364802761682, 'epoch': 3.492354067887085}
+{'loss': 0.001, 'grad_norm': 0.0007773798424750566, 'learning_rate': 0.0005388038347142603, 'epoch': 3.498634094263196}
+{'loss': 0.001, 'grad_norm': 0.0007242659921757877, 'learning_rate': 0.0005385707964994486, 'epoch': 3.504914120639307}
+{'loss': 0.001, 'grad_norm': 0.0006461146404035389, 'learning_rate': 0.0005383373660149057, 'epoch': 3.5111941470154173}
+{'loss': 0.001, 'grad_norm': 0.0005709143588319421, 'learning_rate': 0.0005381035436444497, 'epoch': 3.5174741733915282}
+{'eval_loss': 9.702570241643116e-05, 'eval_accuracy': 0.5045, 'eval_auc': 0.7138317688902771, 'eval_f1': 0.36809665613492015, 'eval_mcc': 0.15665054591534552, 'eval_recall': 0.5045, 'eval_runtime': 60.2962, 'eval_samples_per_second': 331.696, 'eval_steps_per_second': 1.741, 'epoch': 3.5174741733915282}
+{'loss': 0.001, 'grad_norm': 0.0007153022452257574, 'learning_rate': 0.0005378693297725426, 'epoch': 3.523754199767639}
+{'loss': 0.001, 'grad_norm': 0.0006533754640258849, 'learning_rate': 0.0005376347247842901, 'epoch': 3.5300342261437496}
+{'loss': 0.001, 'grad_norm': 0.0004886484239250422, 'learning_rate': 0.0005373997290654414, 'epoch': 3.5363142525198605}
+{'loss': 0.001, 'grad_norm': 0.0005804218235425651, 'learning_rate': 0.0005371643430023879, 'epoch': 3.5425942788959714}
+{'loss': 0.001, 'grad_norm': 0.0006934797274880111, 'learning_rate': 0.0005369285669821626, 'epoch': 3.548874305272082}
+{'eval_loss': 9.752003097673878e-05, 'eval_accuracy': 0.50825, 'eval_auc': 0.7119004129310462, 'eval_f1': 0.37014181283651243, 'eval_mcc': 0.15996324029051207, 'eval_recall': 0.50825, 'eval_runtime': 61.1297, 'eval_samples_per_second': 327.173, 'eval_steps_per_second': 1.718, 'epoch': 3.548874305272082}
+{'loss': 0.001, 'grad_norm': 0.0005820102524012327, 'learning_rate': 0.0005366924013924402, 'epoch': 3.555154331648193}
+{'loss': 0.001, 'grad_norm': 0.000705528655089438, 'learning_rate': 0.0005364558466215355, 'epoch': 3.5614343580243037}
+{'loss': 0.001, 'grad_norm': 0.0007609910098835826, 'learning_rate': 0.0005362189030584035, 'epoch': 3.567714384400414}
+{'loss': 0.001, 'grad_norm': 0.0006541816983371973, 'learning_rate': 0.0005359815710926383, 'epoch': 3.573994410776525}
+{'loss': 0.001, 'grad_norm': 0.0007329423679038882, 'learning_rate': 0.0005357438511144727, 'epoch': 3.580274437152636}
+{'eval_loss': 9.791496268007904e-05, 'eval_accuracy': 0.511, 'eval_auc': 0.7123344175531757, 'eval_f1': 0.3702840639183328, 'eval_mcc': 0.1638296320350086, 'eval_recall': 0.511, 'eval_runtime': 59.565, 'eval_samples_per_second': 335.768, 'eval_steps_per_second': 1.763, 'epoch': 3.580274437152636}
+{'loss': 0.001, 'grad_norm': 0.0007642555283382535, 'learning_rate': 0.0005355057435147773, 'epoch': 3.586554463528747}
+{'loss': 0.001, 'grad_norm': 0.0005109080811962485, 'learning_rate': 0.0005352672486850606, 'epoch': 3.592834489904858}
+{'loss': 0.001, 'grad_norm': 0.000740671472158283, 'learning_rate': 0.0005350283670174671, 'epoch': 3.5991145162809683}
+{'loss': 0.001, 'grad_norm': 0.00070755067281425, 'learning_rate': 0.0005347890989047777, 'epoch': 3.6053945426570793}
+{'loss': 0.001, 'grad_norm': 0.000832495978102088, 'learning_rate': 0.0005345494447404089, 'epoch': 3.61167456903319}
+{'eval_loss': 9.768974996404722e-05, 'eval_accuracy': 0.50375, 'eval_auc': 0.712821521105695, 'eval_f1': 0.3678830038705726, 'eval_mcc': 0.15675720045726663, 'eval_recall': 0.50375, 'eval_runtime': 60.8814, 'eval_samples_per_second': 328.508, 'eval_steps_per_second': 1.725, 'epoch': 3.61167456903319}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-11500
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-11500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-11500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-11500
+
+
+{'loss': 0.001, 'grad_norm': 0.0007505343528464437, 'learning_rate': 0.0005343094049184116, 'epoch': 3.6179545954093006}
+{'loss': 0.001, 'grad_norm': 0.0007601729594171047, 'learning_rate': 0.0005340689798334709, 'epoch': 3.6242346217854116}
+{'loss': 0.001, 'grad_norm': 0.0004599094099830836, 'learning_rate': 0.0005338281698809058, 'epoch': 3.6305146481615225}
+{'loss': 0.001, 'grad_norm': 0.0007029063999652863, 'learning_rate': 0.0005335869754566672, 'epoch': 3.636794674537633}
+{'loss': 0.001, 'grad_norm': 0.0005170577205717564, 'learning_rate': 0.0005333453969573391, 'epoch': 3.643074700913744}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'eval_loss': 9.740961104398593e-05, 'eval_accuracy': 0.5095, 'eval_auc': 0.7146169592606776, 'eval_f1': 0.37120505976868784, 'eval_mcc': 0.16223816211106373, 'eval_recall': 0.5095, 'eval_runtime': 59.7802, 'eval_samples_per_second': 334.559, 'eval_steps_per_second': 1.756, 'epoch': 3.643074700913744}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+{'loss': 0.001, 'grad_norm': 0.0007826769724488258, 'learning_rate': 0.0005331034347801367, 'epoch': 3.6493547272898548}
+{'loss': 0.001, 'grad_norm': 0.0005900566466152668, 'learning_rate': 0.0005328610893229059, 'epoch': 3.6556347536659652}
+{'loss': 0.001, 'grad_norm': 0.0010328814387321472, 'learning_rate': 0.0005326183609841228, 'epoch': 3.661914780042076}
+{'loss': 0.001, 'grad_norm': 0.0005916346563026309, 'learning_rate': 0.0005323752501628932, 'epoch': 3.668194806418187}
+{'loss': 0.001, 'grad_norm': 0.0004911499563604593, 'learning_rate': 0.000532131757258952, 'epoch': 3.6744748327942975}
+{'eval_loss': 9.776907972991467e-05, 'eval_accuracy': 0.51045, 'eval_auc': 0.7134166676517223, 'eval_f1': 0.3696454454862117, 'eval_mcc': 0.16142725572669742, 'eval_recall': 0.51045, 'eval_runtime': 59.5833, 'eval_samples_per_second': 335.665, 'eval_steps_per_second': 1.762, 'epoch': 3.6744748327942975}
+{'loss': 0.001, 'grad_norm': 0.0006523748743347824, 'learning_rate': 0.0005318878826726618, 'epoch': 3.6807548591704085}
+{'loss': 0.001, 'grad_norm': 0.0005333666340447962, 'learning_rate': 0.0005316436268050132, 'epoch': 3.6870348855465194}
+{'loss': 0.001, 'grad_norm': 0.0005906150327064097, 'learning_rate': 0.0005313989900576236, 'epoch': 3.69331491192263}
+{'loss': 0.001, 'grad_norm': 0.0007394382846541703, 'learning_rate': 0.0005311539728327367, 'epoch': 3.6995949382987408}
+{'loss': 0.001, 'grad_norm': 0.0008712598355486989, 'learning_rate': 0.0005309085755332217, 'epoch': 3.7058749646748517}
+{'eval_loss': 9.801724809221923e-05, 'eval_accuracy': 0.50245, 'eval_auc': 0.71325747116225, 'eval_f1': 0.36855769360970464, 'eval_mcc': 0.15610158542894548, 'eval_recall': 0.50245, 'eval_runtime': 59.9228, 'eval_samples_per_second': 333.763, 'eval_steps_per_second': 1.752, 'epoch': 3.7058749646748517}
+{'loss': 0.001, 'grad_norm': 0.000749685859773308, 'learning_rate': 0.0005306627985625728, 'epoch': 3.712154991050962}
+{'loss': 0.001, 'grad_norm': 0.0007194855134002864, 'learning_rate': 0.0005304166423249087, 'epoch': 3.718435017427073}
+{'loss': 0.001, 'grad_norm': 0.0006142627680674195, 'learning_rate': 0.000530170107224971, 'epoch': 3.724715043803184}
+{'loss': 0.001, 'grad_norm': 0.000668459280859679, 'learning_rate': 0.0005299231936681252, 'epoch': 3.730995070179295}
+{'loss': 0.001, 'grad_norm': 0.0007349852239713073, 'learning_rate': 0.0005296759020603583, 'epoch': 3.737275096555406}
+{'eval_loss': 9.766779112396762e-05, 'eval_accuracy': 0.5056, 'eval_auc': 0.712247220729256, 'eval_f1': 0.3682891728197789, 'eval_mcc': 0.1557861515472228, 'eval_recall': 0.5056, 'eval_runtime': 60.3187, 'eval_samples_per_second': 331.572, 'eval_steps_per_second': 1.741, 'epoch': 3.737275096555406}
+{'loss': 0.001, 'grad_norm': 0.0006396899116225541, 'learning_rate': 0.0005294282328082795, 'epoch': 3.7435551229315163}
+{'loss': 0.001, 'grad_norm': 0.0006496928981505334, 'learning_rate': 0.0005291801863191183, 'epoch': 3.749835149307627}
+{'loss': 0.001, 'grad_norm': 0.0005845930427312851, 'learning_rate': 0.0005289317630007252, 'epoch': 3.756115175683738}
+{'loss': 0.001, 'grad_norm': 0.0004973277100361884, 'learning_rate': 0.0005286829632615695, 'epoch': 3.7623952020598486}
+{'loss': 0.001, 'grad_norm': 0.0009350343025289476, 'learning_rate': 0.0005284337875107402, 'epoch': 3.7686752284359595}
+{'eval_loss': 9.620265336707234e-05, 'eval_accuracy': 0.5057, 'eval_auc': 0.7168437195631654, 'eval_f1': 0.3680002533665709, 'eval_mcc': 0.1567752319067516, 'eval_recall': 0.5057, 'eval_runtime': 60.4418, 'eval_samples_per_second': 330.897, 'eval_steps_per_second': 1.737, 'epoch': 3.7686752284359595}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/best_model
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-12000
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-12000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-12000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v3_af_inter_5class/inter/genomix-masked_lm-1024/checkpoint-12000
+
+
+08/10/2025 15:02:17 - WARNING - huggingface_hub.repocard - Repo card metadata block was not found. Setting CardData to empty.
+{'loss': 0.001, 'grad_norm': 0.000885868794284761, 'learning_rate': 0.0005281842361579442, 'epoch': 3.7749552548120704}
+{'loss': 0.001, 'grad_norm': 0.0005971767823211849, 'learning_rate': 0.0005279343096135059, 'epoch': 3.781235281188181}
+{'loss': 0.001, 'grad_norm': 0.0006938577280379832, 'learning_rate': 0.0005276840082883666, 'epoch': 3.7875153075642918}
+{'loss': 0.001, 'grad_norm': 0.0004889325355179608, 'learning_rate': 0.0005274333325940842, 'epoch': 3.7937953339404027}
+{'loss': 0.001, 'grad_norm': 0.0005690311081707478, 'learning_rate': 0.0005271822829428316, 'epoch': 3.800075360316513}
+{'eval_loss': 9.879217395791784e-05, 'eval_accuracy': 0.499, 'eval_auc': 0.7114026811015856, 'eval_f1': 0.3673021710172548, 'eval_mcc': 0.15318741893958465, 'eval_recall': 0.499, 'eval_runtime': 59.6751, 'eval_samples_per_second': 335.148, 'eval_steps_per_second': 1.76, 'epoch': 3.800075360316513}
+{'loss': 0.001, 'grad_norm': 0.0006166016682982445, 'learning_rate': 0.0005269308597473971, 'epoch': 3.806355386692624}
+{'loss': 0.001, 'grad_norm': 0.0006323810084722936, 'learning_rate': 0.0005266790634211828, 'epoch': 3.812635413068735}
+{'loss': 0.001, 'grad_norm': 0.0007999434019438922, 'learning_rate': 0.0005264268943782047, 'epoch': 3.8189154394448455}
+{'loss': 0.001, 'grad_norm': 0.000843317830003798, 'learning_rate': 0.0005261743530330912, 'epoch': 3.8251954658209564}
+{'loss': 0.001, 'grad_norm': 0.0006612293072976172, 'learning_rate': 0.0005259214398010833, 'epoch': 3.8314754921970673}
+{'eval_loss': 9.831217175815254e-05, 'eval_accuracy': 0.5105, 'eval_auc': 0.7089215260702476, 'eval_f1': 0.3692438166950647, 'eval_mcc': 0.16067610361409873, 'eval_recall': 0.5105, 'eval_runtime': 59.3955, 'eval_samples_per_second': 336.726, 'eval_steps_per_second': 1.768, 'epoch': 3.8314754921970673}
+{'loss': 0.001, 'grad_norm': 0.0005237210425548255, 'learning_rate': 0.000525668155098033, 'epoch': 3.8377555185731778}
+{'loss': 0.001, 'grad_norm': 0.0007115553016774356, 'learning_rate': 0.0005254144993404036, 'epoch': 3.8440355449492887}
+{'loss': 0.001, 'grad_norm': 0.0005834668991155922, 'learning_rate': 0.0005251604729452683, 'epoch': 3.8503155713253996}
+{'loss': 0.001, 'grad_norm': 0.0007084198296070099, 'learning_rate': 0.0005249060763303094, 'epoch': 3.8565955977015105}
+{'loss': 0.001, 'grad_norm': 0.0008983268635347486, 'learning_rate': 0.0005246513099138185, 'epoch': 3.862875624077621}
+{'eval_loss': 9.786165173863992e-05, 'eval_accuracy': 0.5054, 'eval_auc': 0.7139458573466912, 'eval_f1': 0.3672598129627958, 'eval_mcc': 0.15381627558071748, 'eval_recall': 0.5054, 'eval_runtime': 59.162, 'eval_samples_per_second': 338.055, 'eval_steps_per_second': 1.775, 'epoch': 3.862875624077621}

@@ -1,0 +1,11 @@
+cyclone001-agent-26
+--nproc_per_node 4 --nnodes 1 --node_rank 0 --master_addr cyclone001-agent-26 --master_port 30342
+
+torchrun.sh ---------------
+NNODES=1, 
+HOST=cyclone001-agent-26,
+HOSTFILE=/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/log3/227072.nodefile, 
+MASTER_IP=cyclone001-agent-26, 
+HOST_RANK=1, 
+NODE_RANK=0
+---------------------------

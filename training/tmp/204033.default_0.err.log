@@ -1,0 +1,329 @@
+cuda-11.8.0 remove successful
+gcc-12.2.0 remove successful
+gcc-12.2.0 loaded successful
+cuda-11.8.0 loaded successful
+[INFO|configuration_utils.py:1140] 2025-03-02 12:42:49,271 >> Generate config GenerationConfig {
+  "bos_token_id": 5,
+  "eos_token_id": 6,
+  "pad_token_id": 9
+}
+
+[INFO|trainer.py:684] 2025-03-02 12:42:55,217 >> max_steps is given, it will override any value given in num_train_epochs
+[INFO|trainer.py:734] 2025-03-02 12:42:55,217 >> Using auto half precision backend
+[INFO|trainer.py:2362] 2025-03-02 12:42:55,559 >> ***** Running training *****
+[INFO|trainer.py:2363] 2025-03-02 12:42:55,559 >>   Num examples = 12,122,820
+[INFO|trainer.py:2364] 2025-03-02 12:42:55,559 >>   Num Epochs = 11
+[INFO|trainer.py:2365] 2025-03-02 12:42:55,559 >>   Instantaneous batch size per device = 80
+[INFO|trainer.py:2368] 2025-03-02 12:42:55,559 >>   Total train batch size (w. parallel, distributed & accumulation) = 12,800
+[INFO|trainer.py:2369] 2025-03-02 12:42:55,559 >>   Gradient Accumulation steps = 20
+[INFO|trainer.py:2370] 2025-03-02 12:42:55,560 >>   Total optimization steps = 10,000
+[INFO|trainer.py:2371] 2025-03-02 12:42:55,563 >>   Number of trainable parameters = 73,694,784
+[INFO|trainer.py:4203] 2025-03-02 13:11:54,503 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 13:11:54,503 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-02 13:11:54,503 >>   Batch size = 80
+[INFO|trainer.py:4203] 2025-03-02 13:50:03,211 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 13:50:03,211 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-02 13:50:03,211 >>   Batch size = 80
+[INFO|trainer.py:4203] 2025-03-02 14:30:15,993 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 14:30:15,993 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-02 14:30:15,993 >>   Batch size = 80
+[INFO|trainer.py:4203] 2025-03-02 15:10:37,424 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 15:10:37,424 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-02 15:10:37,425 >>   Batch size = 80
+[INFO|trainer.py:4203] 2025-03-02 15:51:14,326 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 15:51:14,326 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-02 15:51:14,327 >>   Batch size = 80
+[INFO|configuration_utils.py:419] 2025-03-02 15:58:37,907 >> Configuration saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-500/config.json
+[INFO|configuration_utils.py:909] 2025-03-02 15:58:37,912 >> Configuration saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-500/generation_config.json
+[INFO|modeling_utils.py:3042] 2025-03-02 15:58:40,056 >> Model weights saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-500/pytorch_model.bin
+[INFO|modeling_utils.py:3042] 2025-03-02 15:58:41,954 >> Model weights saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-500/pytorch_model.backbone.bin
+[INFO|tokenization_utils_base.py:2485] 2025-03-02 15:58:41,958 >> tokenizer config file saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-02 15:58:41,961 >> Special tokens file saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-500/special_tokens_map.json
+[INFO|trainer.py:4203] 2025-03-02 16:31:50,191 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 16:31:50,191 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-02 16:31:50,192 >>   Batch size = 80
+[INFO|trainer.py:4203] 2025-03-02 17:12:21,824 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 17:12:21,824 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-02 17:12:21,825 >>   Batch size = 80
+[INFO|trainer.py:4203] 2025-03-02 17:52:58,839 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 17:52:58,840 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-02 17:52:58,840 >>   Batch size = 80
+[INFO|trainer.py:4203] 2025-03-02 18:33:38,355 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 18:33:38,355 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-02 18:33:38,356 >>   Batch size = 80
+[INFO|trainer.py:4203] 2025-03-02 19:14:16,465 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 19:14:16,465 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-02 19:14:16,465 >>   Batch size = 80
+[INFO|configuration_utils.py:419] 2025-03-02 19:21:38,225 >> Configuration saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-1000/config.json
+[INFO|configuration_utils.py:909] 2025-03-02 19:21:38,230 >> Configuration saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-1000/generation_config.json
+[INFO|modeling_utils.py:3042] 2025-03-02 19:21:40,150 >> Model weights saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-1000/pytorch_model.bin
+[INFO|modeling_utils.py:3042] 2025-03-02 19:21:42,010 >> Model weights saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-1000/pytorch_model.backbone.bin
+[INFO|tokenization_utils_base.py:2485] 2025-03-02 19:21:42,013 >> tokenizer config file saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-1000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-02 19:21:42,018 >> Special tokens file saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-1000/special_tokens_map.json
+[INFO|trainer.py:4203] 2025-03-02 19:54:57,583 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 19:54:57,584 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-02 19:54:57,584 >>   Batch size = 80
+[INFO|trainer.py:4203] 2025-03-02 20:35:42,237 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 20:35:42,238 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-02 20:35:42,238 >>   Batch size = 80
+[INFO|trainer.py:4203] 2025-03-02 21:16:09,340 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 21:16:09,340 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-02 21:16:09,340 >>   Batch size = 80
+[INFO|trainer.py:4203] 2025-03-02 21:57:00,258 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 21:57:00,258 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-02 21:57:00,258 >>   Batch size = 80
+[INFO|trainer.py:4203] 2025-03-02 22:37:46,761 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 22:37:46,761 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-02 22:37:46,761 >>   Batch size = 80
+[INFO|configuration_utils.py:419] 2025-03-02 22:45:10,454 >> Configuration saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-1500/config.json
+[INFO|configuration_utils.py:909] 2025-03-02 22:45:10,477 >> Configuration saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-1500/generation_config.json
+[INFO|modeling_utils.py:3042] 2025-03-02 22:45:12,313 >> Model weights saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-1500/pytorch_model.bin
+[INFO|modeling_utils.py:3042] 2025-03-02 22:45:14,713 >> Model weights saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-1500/pytorch_model.backbone.bin
+[INFO|tokenization_utils_base.py:2485] 2025-03-02 22:45:14,717 >> tokenizer config file saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-1500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-02 22:45:14,719 >> Special tokens file saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-1500/special_tokens_map.json
+[INFO|trainer.py:4203] 2025-03-02 23:18:36,675 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 23:18:36,675 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-02 23:18:36,675 >>   Batch size = 80
+[INFO|trainer.py:4203] 2025-03-02 23:59:34,665 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-02 23:59:34,665 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-02 23:59:34,665 >>   Batch size = 80
+[INFO|trainer.py:4203] 2025-03-03 00:40:26,206 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 00:40:26,206 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-03 00:40:26,206 >>   Batch size = 80
+[INFO|trainer.py:4203] 2025-03-03 01:20:56,857 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 01:20:56,857 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-03 01:20:56,857 >>   Batch size = 80
+[INFO|trainer.py:4203] 2025-03-03 02:01:47,116 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 02:01:47,116 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-03 02:01:47,116 >>   Batch size = 80
+[INFO|configuration_utils.py:419] 2025-03-03 02:09:07,795 >> Configuration saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-2000/config.json
+[INFO|configuration_utils.py:909] 2025-03-03 02:09:07,798 >> Configuration saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-2000/generation_config.json
+[INFO|modeling_utils.py:3042] 2025-03-03 02:09:09,645 >> Model weights saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-2000/pytorch_model.bin
+[INFO|modeling_utils.py:3042] 2025-03-03 02:09:11,321 >> Model weights saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-2000/pytorch_model.backbone.bin
+[INFO|tokenization_utils_base.py:2485] 2025-03-03 02:09:11,325 >> tokenizer config file saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-2000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-03 02:09:11,327 >> Special tokens file saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-2000/special_tokens_map.json
+[INFO|trainer.py:4203] 2025-03-03 02:42:52,032 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 02:42:52,032 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-03 02:42:52,032 >>   Batch size = 80
+[INFO|trainer.py:4203] 2025-03-03 03:23:36,519 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 03:23:36,519 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-03 03:23:36,519 >>   Batch size = 80
+[INFO|trainer.py:4203] 2025-03-03 04:04:39,265 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 04:04:39,265 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-03 04:04:39,265 >>   Batch size = 80
+[INFO|trainer.py:4203] 2025-03-03 04:45:47,423 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 04:45:47,423 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-03 04:45:47,424 >>   Batch size = 80
+[INFO|trainer.py:4203] 2025-03-03 05:26:51,312 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 05:26:51,312 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-03 05:26:51,312 >>   Batch size = 80
+[INFO|configuration_utils.py:419] 2025-03-03 05:34:13,618 >> Configuration saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-2500/config.json
+[INFO|configuration_utils.py:909] 2025-03-03 05:34:13,624 >> Configuration saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-2500/generation_config.json
+[INFO|modeling_utils.py:3042] 2025-03-03 05:34:15,547 >> Model weights saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-2500/pytorch_model.bin
+[INFO|modeling_utils.py:3042] 2025-03-03 05:34:17,776 >> Model weights saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-2500/pytorch_model.backbone.bin
+[INFO|tokenization_utils_base.py:2485] 2025-03-03 05:34:17,784 >> tokenizer config file saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-2500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-03 05:34:17,786 >> Special tokens file saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-2500/special_tokens_map.json
+[INFO|trainer.py:4203] 2025-03-03 06:08:07,436 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 06:08:07,436 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-03 06:08:07,436 >>   Batch size = 80
+[INFO|trainer.py:4203] 2025-03-03 06:49:14,523 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 06:49:14,523 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-03 06:49:14,523 >>   Batch size = 80
+[INFO|trainer.py:4203] 2025-03-03 07:30:24,230 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 07:30:24,231 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-03 07:30:24,231 >>   Batch size = 80
+[INFO|trainer.py:4203] 2025-03-03 08:11:00,491 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 08:11:00,491 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-03 08:11:00,491 >>   Batch size = 80
+[INFO|trainer.py:4203] 2025-03-03 08:51:58,737 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-03-03 08:51:58,739 >>   Num examples = 60002
+[INFO|trainer.py:4208] 2025-03-03 08:51:58,739 >>   Batch size = 80
+[INFO|configuration_utils.py:419] 2025-03-03 08:59:21,797 >> Configuration saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-3000/config.json
+[INFO|configuration_utils.py:909] 2025-03-03 08:59:21,802 >> Configuration saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-3000/generation_config.json
+[INFO|modeling_utils.py:3042] 2025-03-03 08:59:23,652 >> Model weights saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-3000/pytorch_model.bin
+[INFO|modeling_utils.py:3042] 2025-03-03 08:59:30,562 >> Model weights saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-3000/pytorch_model.backbone.bin
+[INFO|tokenization_utils_base.py:2485] 2025-03-03 08:59:30,572 >> tokenizer config file saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-3000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-03-03 08:59:30,580 >> Special tokens file saved in /home/share/huadjyin/home/baiyong01/projects/genomix/model_output/combine_T2T/genomix-causal_lm-1024-sr2-ks2/checkpoint-3000/special_tokens_map.json
+[rank5]: Traceback (most recent call last):
+[rank5]:   File "/home/share/huadjyin/home/baiyong01/projects/genomix/training/train_causallm.py", line 570, in <module>
+[rank5]:     main()
+[rank5]:   File "/home/share/huadjyin/home/baiyong01/projects/genomix/training/train_causallm.py", line 521, in main
+[rank5]:     train_result = trainer.train(resume_from_checkpoint=checkpoint, ignore_keys_for_eval=["aux_loss"])
+[rank5]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/transformers/trainer.py", line 2164, in train
+[rank5]:     return inner_training_loop(
+[rank5]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/transformers/trainer.py", line 2524, in _inner_training_loop
+[rank5]:     tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+[rank5]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/transformers/trainer.py", line 3654, in training_step
+[rank5]:     loss = self.compute_loss(model, inputs, num_items_in_batch=num_items_in_batch)
+[rank5]:   File "/home/share/huadjyin/home/baiyong01/projects/genomix/training/../genomix/trainer/trainer.py", line 97, in compute_loss
+[rank5]:     outputs = model(input_ids=input_ids, labels=labels)
+[rank5]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+[rank5]:     return self._call_impl(*args, **kwargs)
+[rank5]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+[rank5]:     return forward_call(*args, **kwargs)
+[rank5]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/nn/parallel/distributed.py", line 1636, in forward
+[rank5]:     else self._run_ddp_forward(*inputs, **kwargs)
+[rank5]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/nn/parallel/distributed.py", line 1454, in _run_ddp_forward
+[rank5]:     return self.module(*inputs, **kwargs)  # type: ignore[index]
+[rank5]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+[rank5]:     return self._call_impl(*args, **kwargs)
+[rank5]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+[rank5]:     return forward_call(*args, **kwargs)
+[rank5]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/accelerate/utils/operations.py", line 823, in forward
+[rank5]:     return model_forward(*args, **kwargs)
+[rank5]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/accelerate/utils/operations.py", line 811, in __call__
+[rank5]:     return convert_to_fp32(self.model_forward(*args, **kwargs))
+[rank5]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/amp/autocast_mode.py", line 43, in decorate_autocast
+[rank5]:     return func(*args, **kwargs)
+[rank5]:   File "/home/share/huadjyin/home/baiyong01/projects/genomix/training/../genomix/models/genomix_modeling.py", line 770, in forward
+[rank5]:     model_output = self.backbone(
+[rank5]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+[rank5]:     return self._call_impl(*args, **kwargs)
+[rank5]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+[rank5]:     return forward_call(*args, **kwargs)
+[rank5]:   File "/home/share/huadjyin/home/baiyong01/projects/genomix/training/../genomix/models/genomix_modeling.py", line 533, in forward
+[rank5]:     hidden_states, residual, router_logits = layer(
+[rank5]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+[rank5]:     return self._call_impl(*args, **kwargs)
+[rank5]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+[rank5]:     return forward_call(*args, **kwargs)
+[rank5]:   File "/home/share/huadjyin/home/baiyong01/projects/genomix/training/../genomix/models/genomix_block.py", line 341, in forward
+[rank5]:     hidden_states, router_logits = self.mlp(hidden_states)
+[rank5]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+[rank5]:     return self._call_impl(*args, **kwargs)
+[rank5]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+[rank5]:     return forward_call(*args, **kwargs)
+[rank5]:   File "/home/share/huadjyin/home/baiyong01/projects/genomix/training/../genomix/models/genomix_moe.py", line 98, in forward
+[rank5]:     expert_mask = torch.nn.functional.one_hot(selected_experts, num_classes=self.num_experts).permute(2, 1, 0)
+[rank5]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/utils/data/_utils/signal_handling.py", line 67, in handler
+[rank5]:     _error_if_any_worker_fails()
+[rank5]: RuntimeError: DataLoader worker (pid 1459207) is killed by signal: Terminated. 
+[rank7]: Traceback (most recent call last):
+[rank7]:   File "/home/share/huadjyin/home/baiyong01/projects/genomix/training/train_causallm.py", line 570, in <module>
+[rank7]:     main()
+[rank7]:   File "/home/share/huadjyin/home/baiyong01/projects/genomix/training/train_causallm.py", line 521, in main
+[rank7]:     train_result = trainer.train(resume_from_checkpoint=checkpoint, ignore_keys_for_eval=["aux_loss"])
+[rank7]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/transformers/trainer.py", line 2164, in train
+[rank7]:     return inner_training_loop(
+[rank7]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/transformers/trainer.py", line 2524, in _inner_training_loop
+[rank7]:     tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+[rank7]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/transformers/trainer.py", line 3687, in training_step
+[rank7]:     self.accelerator.backward(loss, **kwargs)
+[rank7]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/accelerate/accelerator.py", line 2241, in backward
+[rank7]:     loss.backward(**kwargs)
+[rank7]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/_tensor.py", line 521, in backward
+[rank7]:     torch.autograd.backward(
+[rank7]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/autograd/__init__.py", line 289, in backward
+[rank7]:     _engine_run_backward(
+[rank7]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/autograd/graph.py", line 769, in _engine_run_backward
+[rank7]:     return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[rank7]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/utils/data/_utils/signal_handling.py", line 67, in handler
+[rank7]:     _error_if_any_worker_fails()
+[rank7]: RuntimeError: DataLoader worker (pid 1459210) is killed by signal: Terminated. 
+[rank6]: Traceback (most recent call last):
+[rank6]:   File "/home/share/huadjyin/home/baiyong01/projects/genomix/training/train_causallm.py", line 570, in <module>
+[rank6]:     main()
+[rank6]:   File "/home/share/huadjyin/home/baiyong01/projects/genomix/training/train_causallm.py", line 521, in main
+[rank6]:     train_result = trainer.train(resume_from_checkpoint=checkpoint, ignore_keys_for_eval=["aux_loss"])
+[rank6]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/transformers/trainer.py", line 2164, in train
+[rank6]:     return inner_training_loop(
+[rank6]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/transformers/trainer.py", line 2524, in _inner_training_loop
+[rank6]:     tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+[rank6]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/transformers/trainer.py", line 3687, in training_step
+[rank6]:     self.accelerator.backward(loss, **kwargs)
+[rank6]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/accelerate/accelerator.py", line 2241, in backward
+[rank6]:     loss.backward(**kwargs)
+[rank6]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/_tensor.py", line 521, in backward
+[rank6]:     torch.autograd.backward(
+[rank6]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/autograd/__init__.py", line 289, in backward
+[rank6]:     _engine_run_backward(
+[rank6]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/autograd/graph.py", line 769, in _engine_run_backward
+[rank6]:     return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[rank6]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/utils/data/_utils/signal_handling.py", line 67, in handler
+[rank6]:     _error_if_any_worker_fails()
+[rank6]: RuntimeError: DataLoader worker (pid 1459208) is killed by signal: Terminated. 
+[rank4]: Traceback (most recent call last):
+[rank4]:   File "/home/share/huadjyin/home/baiyong01/projects/genomix/training/train_causallm.py", line 570, in <module>
+[rank4]:     main()
+[rank4]:   File "/home/share/huadjyin/home/baiyong01/projects/genomix/training/train_causallm.py", line 521, in main
+[rank4]:     train_result = trainer.train(resume_from_checkpoint=checkpoint, ignore_keys_for_eval=["aux_loss"])
+[rank4]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/transformers/trainer.py", line 2164, in train
+[rank4]:     return inner_training_loop(
+[rank4]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/transformers/trainer.py", line 2524, in _inner_training_loop
+[rank4]:     tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+[rank4]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/transformers/trainer.py", line 3687, in training_step
+[rank4]:     self.accelerator.backward(loss, **kwargs)
+[rank4]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/accelerate/accelerator.py", line 2241, in backward
+[rank4]:     loss.backward(**kwargs)
+[rank4]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/_tensor.py", line 521, in backward
+[rank4]:     torch.autograd.backward(
+[rank4]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/autograd/__init__.py", line 289, in backward
+[rank4]:     _engine_run_backward(
+[rank4]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/autograd/graph.py", line 769, in _engine_run_backward
+[rank4]:     return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[rank4]:   File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/utils/data/_utils/signal_handling.py", line 67, in handler
+[rank4]:     _error_if_any_worker_fails()
+[rank4]: RuntimeError: DataLoader worker (pid 1459209) is killed by signal: Terminated. 
+W0303 09:16:52.197000 70373509252752 torch/distributed/elastic/multiprocessing/api.py:858] Sending process 3121740 closing signal SIGTERM
+W0303 09:16:52.198000 70373509252752 torch/distributed/elastic/multiprocessing/api.py:858] Sending process 3121742 closing signal SIGTERM
+W0303 09:16:52.199000 70373509252752 torch/distributed/elastic/multiprocessing/api.py:858] Sending process 3121743 closing signal SIGTERM
+E0303 09:16:52.927000 70373509252752 torch/distributed/elastic/multiprocessing/api.py:833] failed (exitcode: 1) local_rank: 1 (pid: 3121741) of binary: /home/share/huadjyin/home/baiyong01/.conda/envs/py10/bin/python
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/bin/torchrun", line 33, in <module>
+    sys.exit(load_entry_point('torch==2.4.1+cuda118', 'console_scripts', 'torchrun')())
+  File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 348, in wrapper
+    return f(*args, **kwargs)
+  File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/distributed/run.py", line 901, in main
+    run(args)
+  File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/distributed/run.py", line 892, in run
+    elastic_launch(
+  File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 133, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home/share/huadjyin/home/baiyong01/.conda/envs/py10/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 264, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+train_causallm.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2025-03-03_09:16:52
+  host      : cyclone001-agent-43
+  rank      : 5 (local_rank: 1)
+  exitcode  : 1 (pid: 3121741)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

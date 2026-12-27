@@ -1,0 +1,2 @@
+/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/k-fold_data_split.py:375: UserWarning: scipy.stats.shapiro: For N > 5000, computed p-value may not be accurate. Current N is 763192.
+  stat, p = stats_test.shapiro(continuous_data)

@@ -1,0 +1,270 @@
+cuda-11.8.0 remove successful
+gcc-12.2.0 remove successful
+gcc-12.2.0 loaded successful
+cuda-11.8.0 loaded successful
+Process #0 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00000_of_00040.arrow
+Process #1 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00001_of_00040.arrow
+Process #2 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00002_of_00040.arrow
+Process #3 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00003_of_00040.arrow
+Process #4 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00004_of_00040.arrow
+Process #5 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00005_of_00040.arrow
+Process #6 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00006_of_00040.arrow
+Process #7 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00007_of_00040.arrow
+Process #8 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00008_of_00040.arrow
+Process #9 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00009_of_00040.arrow
+Process #10 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00010_of_00040.arrow
+Process #11 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00011_of_00040.arrow
+Process #12 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00012_of_00040.arrow
+Process #13 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00013_of_00040.arrow
+Process #14 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00014_of_00040.arrow
+Process #15 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00015_of_00040.arrow
+Process #16 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00016_of_00040.arrow
+Process #17 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00017_of_00040.arrow
+Process #18 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00018_of_00040.arrow
+Process #19 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00019_of_00040.arrow
+Process #20 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00020_of_00040.arrow
+Process #21 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00021_of_00040.arrow
+Process #22 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00022_of_00040.arrow
+Process #23 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00023_of_00040.arrow
+Process #24 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00024_of_00040.arrow
+Process #25 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00025_of_00040.arrow
+Process #26 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00026_of_00040.arrow
+Process #27 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00027_of_00040.arrow
+Process #28 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00028_of_00040.arrow
+Process #29 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00029_of_00040.arrow
+Process #30 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00030_of_00040.arrow
+Process #31 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00031_of_00040.arrow
+Process #32 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00032_of_00040.arrow
+Process #33 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00033_of_00040.arrow
+Process #34 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00034_of_00040.arrow
+Process #35 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00035_of_00040.arrow
+Process #36 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00036_of_00040.arrow
+Process #37 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00037_of_00040.arrow
+Process #38 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00038_of_00040.arrow
+Process #39 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_00039_of_00040.arrow
+Loading cached processed dataset at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-b0d1f0472cab7053_*_of_00040.arrow
+Concatenating 40 shards
+Process #0 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00000_of_00040.arrow
+Process #1 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00001_of_00040.arrow
+Process #2 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00002_of_00040.arrow
+Process #3 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00003_of_00040.arrow
+Process #4 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00004_of_00040.arrow
+Process #5 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00005_of_00040.arrow
+Process #6 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00006_of_00040.arrow
+Process #7 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00007_of_00040.arrow
+Process #8 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00008_of_00040.arrow
+Process #9 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00009_of_00040.arrow
+Process #10 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00010_of_00040.arrow
+Process #11 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00011_of_00040.arrow
+Process #12 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00012_of_00040.arrow
+Process #13 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00013_of_00040.arrow
+Process #14 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00014_of_00040.arrow
+Process #15 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00015_of_00040.arrow
+Process #16 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00016_of_00040.arrow
+Process #17 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00017_of_00040.arrow
+Process #18 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00018_of_00040.arrow
+Process #19 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00019_of_00040.arrow
+Process #20 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00020_of_00040.arrow
+Process #21 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00021_of_00040.arrow
+Process #22 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00022_of_00040.arrow
+Process #23 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00023_of_00040.arrow
+Process #24 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00024_of_00040.arrow
+Process #25 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00025_of_00040.arrow
+Process #26 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00026_of_00040.arrow
+Process #27 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00027_of_00040.arrow
+Process #28 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00028_of_00040.arrow
+Process #29 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00029_of_00040.arrow
+Process #30 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00030_of_00040.arrow
+Process #31 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00031_of_00040.arrow
+Process #32 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00032_of_00040.arrow
+Process #33 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00033_of_00040.arrow
+Process #34 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00034_of_00040.arrow
+Process #35 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00035_of_00040.arrow
+Process #36 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00036_of_00040.arrow
+Process #37 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00037_of_00040.arrow
+Process #38 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00038_of_00040.arrow
+Process #39 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_00039_of_00040.arrow
+Loading cached processed dataset at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-f1940c14abfdc5c0_*_of_00040.arrow
+Concatenating 40 shards
+[INFO|modeling_utils.py:3950] 2025-06-10 22:57:59,591 >> loading weights file /home/share/huadjyin/home/xiaodefu/project/genomix/model_output/combine_T2T/genomix-masked_lm-1024-sr2-ks2-downsample/checkpoint-3500/pytorch_model.bin
+[INFO|modeling_utils.py:4849] 2025-06-10 22:58:01,806 >> All model checkpoint weights were used when initializing GenoMixForMaskedLM.
+
+[INFO|modeling_utils.py:4857] 2025-06-10 22:58:01,806 >> All the weights of GenoMixForMaskedLM were initialized from the model checkpoint at /home/share/huadjyin/home/xiaodefu/project/genomix/model_output/combine_T2T/genomix-masked_lm-1024-sr2-ks2-downsample/checkpoint-3500.
+If your task is similar to the task the model of the checkpoint was trained on, you can already use GenoMixForMaskedLM for predictions without further training.
+[INFO|trainer.py:684] 2025-06-10 22:58:07,174 >> max_steps is given, it will override any value given in num_train_epochs
+[INFO|trainer.py:734] 2025-06-10 22:58:07,175 >> Using auto half precision backend
+[INFO|trainer.py:2362] 2025-06-10 22:58:19,861 >> ***** Running training *****
+[INFO|trainer.py:2363] 2025-06-10 22:58:19,861 >>   Num examples = 11,975,248
+[INFO|trainer.py:2364] 2025-06-10 22:58:19,861 >>   Num Epochs = 33
+[INFO|trainer.py:2365] 2025-06-10 22:58:19,861 >>   Instantaneous batch size per device = 48
+[INFO|trainer.py:2368] 2025-06-10 22:58:19,862 >>   Total train batch size (w. parallel, distributed & accumulation) = 3,840
+[INFO|trainer.py:2369] 2025-06-10 22:58:19,862 >>   Gradient Accumulation steps = 10
+[INFO|trainer.py:2370] 2025-06-10 22:58:19,862 >>   Total optimization steps = 100,000
+[INFO|trainer.py:2371] 2025-06-10 22:58:19,874 >>   Number of trainable parameters = 1,975,809
+[INFO|trainer.py:4203] 2025-06-10 23:17:34,870 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-06-10 23:17:34,871 >>   Num examples = 50000
+[INFO|trainer.py:4208] 2025-06-10 23:17:34,871 >>   Batch size = 48
+[rank1]: Traceback (most recent call last):
+[rank1]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_finetune_AF.py", line 516, in <module>
+[rank1]:     main()
+[rank1]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_finetune_AF.py", line 486, in main
+[rank1]:     train_result = trainer.train(resume_from_checkpoint=checkpoint, ignore_keys_for_eval=["aux_loss"])
+[rank1]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 2164, in train
+[rank1]:     return inner_training_loop(
+[rank1]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 2591, in _inner_training_loop
+[rank1]:     self._maybe_log_save_evaluate(
+[rank1]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 3049, in _maybe_log_save_evaluate
+[rank1]:     metrics = self._evaluate(trial, ignore_keys_for_eval)
+[rank1]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 3003, in _evaluate
+[rank1]:     metrics = self.evaluate(ignore_keys=ignore_keys_for_eval)
+[rank1]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 4050, in evaluate
+[rank1]:     output = eval_loop(
+[rank1]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 4339, in evaluation_loop
+[rank1]:     metrics = self.compute_metrics(
+[rank1]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_finetune_AF.py", line 226, in compute_metrics
+[rank1]:     mse1 = mean_squared_error(y_true_valid,y_pred_valid)
+[rank1]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/sklearn/utils/_param_validation.py", line 213, in wrapper
+[rank1]:     return func(*args, **kwargs)
+[rank1]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/sklearn/metrics/_regression.py", line 506, in mean_squared_error
+[rank1]:     y_type, y_true, y_pred, multioutput = _check_reg_targets(
+[rank1]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/sklearn/metrics/_regression.py", line 113, in _check_reg_targets
+[rank1]:     y_pred = check_array(y_pred, ensure_2d=False, dtype=dtype)
+[rank1]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/sklearn/utils/validation.py", line 1064, in check_array
+[rank1]:     _assert_all_finite(
+[rank1]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/sklearn/utils/validation.py", line 123, in _assert_all_finite
+[rank1]:     _assert_all_finite_element_wise(
+[rank1]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/sklearn/utils/validation.py", line 172, in _assert_all_finite_element_wise
+[rank1]:     raise ValueError(msg_err)
+[rank1]: ValueError: Input contains NaN.
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_finetune_AF.py", line 516, in <module>
+[rank0]:     main()
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_finetune_AF.py", line 486, in main
+[rank0]:     train_result = trainer.train(resume_from_checkpoint=checkpoint, ignore_keys_for_eval=["aux_loss"])
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 2164, in train
+[rank0]:     return inner_training_loop(
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 2591, in _inner_training_loop
+[rank0]:     self._maybe_log_save_evaluate(
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 3049, in _maybe_log_save_evaluate
+[rank0]:     metrics = self._evaluate(trial, ignore_keys_for_eval)
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 3003, in _evaluate
+[rank0]:     metrics = self.evaluate(ignore_keys=ignore_keys_for_eval)
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 4050, in evaluate
+[rank0]:     output = eval_loop(
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 4339, in evaluation_loop
+[rank0]:     metrics = self.compute_metrics(
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_finetune_AF.py", line 226, in compute_metrics
+[rank0]:     mse1 = mean_squared_error(y_true_valid,y_pred_valid)
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/sklearn/utils/_param_validation.py", line 213, in wrapper
+[rank0]:     return func(*args, **kwargs)
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/sklearn/metrics/_regression.py", line 506, in mean_squared_error
+[rank0]:     y_type, y_true, y_pred, multioutput = _check_reg_targets(
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/sklearn/metrics/_regression.py", line 113, in _check_reg_targets
+[rank0]:     y_pred = check_array(y_pred, ensure_2d=False, dtype=dtype)
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/sklearn/utils/validation.py", line 1064, in check_array
+[rank0]:     _assert_all_finite(
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/sklearn/utils/validation.py", line 123, in _assert_all_finite
+[rank0]:     _assert_all_finite_element_wise(
+[rank0]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/sklearn/utils/validation.py", line 172, in _assert_all_finite_element_wise
+[rank0]:     raise ValueError(msg_err)
+[rank0]: ValueError: Input contains NaN.
+[rank3]: Traceback (most recent call last):
+[rank3]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_finetune_AF.py", line 516, in <module>
+[rank3]:     main()
+[rank3]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_finetune_AF.py", line 486, in main
+[rank3]:     train_result = trainer.train(resume_from_checkpoint=checkpoint, ignore_keys_for_eval=["aux_loss"])
+[rank3]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 2164, in train
+[rank3]:     return inner_training_loop(
+[rank3]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 2591, in _inner_training_loop
+[rank3]:     self._maybe_log_save_evaluate(
+[rank3]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 3049, in _maybe_log_save_evaluate
+[rank3]:     metrics = self._evaluate(trial, ignore_keys_for_eval)
+[rank3]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 3003, in _evaluate
+[rank3]:     metrics = self.evaluate(ignore_keys=ignore_keys_for_eval)
+[rank3]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 4050, in evaluate
+[rank3]:     output = eval_loop(
+[rank3]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 4339, in evaluation_loop
+[rank3]:     metrics = self.compute_metrics(
+[rank3]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_finetune_AF.py", line 226, in compute_metrics
+[rank3]:     mse1 = mean_squared_error(y_true_valid,y_pred_valid)
+[rank3]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/sklearn/utils/_param_validation.py", line 213, in wrapper
+[rank3]:     return func(*args, **kwargs)
+[rank3]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/sklearn/metrics/_regression.py", line 506, in mean_squared_error
+[rank3]:     y_type, y_true, y_pred, multioutput = _check_reg_targets(
+[rank3]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/sklearn/metrics/_regression.py", line 113, in _check_reg_targets
+[rank3]:     y_pred = check_array(y_pred, ensure_2d=False, dtype=dtype)
+[rank3]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/sklearn/utils/validation.py", line 1064, in check_array
+[rank3]:     _assert_all_finite(
+[rank3]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/sklearn/utils/validation.py", line 123, in _assert_all_finite
+[rank3]:     _assert_all_finite_element_wise(
+[rank3]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/sklearn/utils/validation.py", line 172, in _assert_all_finite_element_wise
+[rank3]:     raise ValueError(msg_err)
+[rank3]: ValueError: Input contains NaN.
+[rank2]: Traceback (most recent call last):
+[rank2]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_finetune_AF.py", line 516, in <module>
+[rank2]:     main()
+[rank2]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_finetune_AF.py", line 486, in main
+[rank2]:     train_result = trainer.train(resume_from_checkpoint=checkpoint, ignore_keys_for_eval=["aux_loss"])
+[rank2]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 2164, in train
+[rank2]:     return inner_training_loop(
+[rank2]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 2591, in _inner_training_loop
+[rank2]:     self._maybe_log_save_evaluate(
+[rank2]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 3049, in _maybe_log_save_evaluate
+[rank2]:     metrics = self._evaluate(trial, ignore_keys_for_eval)
+[rank2]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 3003, in _evaluate
+[rank2]:     metrics = self.evaluate(ignore_keys=ignore_keys_for_eval)
+[rank2]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 4050, in evaluate
+[rank2]:     output = eval_loop(
+[rank2]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/transformers/trainer.py", line 4339, in evaluation_loop
+[rank2]:     metrics = self.compute_metrics(
+[rank2]:   File "/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_finetune_AF.py", line 226, in compute_metrics
+[rank2]:     mse1 = mean_squared_error(y_true_valid,y_pred_valid)
+[rank2]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/sklearn/utils/_param_validation.py", line 213, in wrapper
+[rank2]:     return func(*args, **kwargs)
+[rank2]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/sklearn/metrics/_regression.py", line 506, in mean_squared_error
+[rank2]:     y_type, y_true, y_pred, multioutput = _check_reg_targets(
+[rank2]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/sklearn/metrics/_regression.py", line 113, in _check_reg_targets
+[rank2]:     y_pred = check_array(y_pred, ensure_2d=False, dtype=dtype)
+[rank2]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/sklearn/utils/validation.py", line 1064, in check_array
+[rank2]:     _assert_all_finite(
+[rank2]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/sklearn/utils/validation.py", line 123, in _assert_all_finite
+[rank2]:     _assert_all_finite_element_wise(
+[rank2]:   File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/sklearn/utils/validation.py", line 172, in _assert_all_finite_element_wise
+[rank2]:     raise ValueError(msg_err)
+[rank2]: ValueError: Input contains NaN.
+W0610 23:18:29.966000 70381945702256 torch/distributed/elastic/multiprocessing/api.py:858] Sending process 315132 closing signal SIGTERM
+W0610 23:18:29.967000 70381945702256 torch/distributed/elastic/multiprocessing/api.py:858] Sending process 315133 closing signal SIGTERM
+W0610 23:18:29.967000 70381945702256 torch/distributed/elastic/multiprocessing/api.py:858] Sending process 315134 closing signal SIGTERM
+E0610 23:18:30.446000 70381945702256 torch/distributed/elastic/multiprocessing/api.py:833] failed (exitcode: 1) local_rank: 3 (pid: 315135) of binary: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/bin/python
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/bin/torchrun", line 33, in <module>
+    sys.exit(load_entry_point('torch==2.4.1+cuda118', 'console_scripts', 'torchrun')())
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 348, in wrapper
+    return f(*args, **kwargs)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/torch/distributed/run.py", line 901, in main
+    run(args)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/torch/distributed/run.py", line 892, in run
+    elastic_launch(
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 133, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/torch/distributed/launcher/api.py", line 264, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+run_finetune_AF.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2025-06-10_23:18:29
+  host      : cyclone001-agent-51
+  rank      : 3 (local_rank: 3)
+  exitcode  : 1 (pid: 315135)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================
+/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_multi_node_launch_finetune.sh: line 32: syntax error near unexpected token `}'
+/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/run_multi_node_launch_finetune.sh: line 32: `}'

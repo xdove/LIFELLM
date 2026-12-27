@@ -1,0 +1,25 @@
+cuda-11.8.0 remove successful
+gcc-12.2.0 remove successful
+gcc-12.2.0 loaded successful
+cuda-11.8.0 loaded successful
+[INFO|configuration_utils.py:1140] 2025-03-03 09:26:24,905 >> Generate config GenerationConfig {
+  "bos_token_id": 5,
+  "eos_token_id": 6,
+  "pad_token_id": 9
+}
+
+[INFO|trainer.py:684] 2025-03-03 09:26:29,694 >> max_steps is given, it will override any value given in num_train_epochs
+[INFO|trainer.py:734] 2025-03-03 09:26:29,695 >> Using auto half precision backend
+[INFO|trainer.py:2362] 2025-03-03 09:26:32,467 >> ***** Running training *****
+[INFO|trainer.py:2363] 2025-03-03 09:26:32,468 >>   Num examples = 93,206
+[INFO|trainer.py:2364] 2025-03-03 09:26:32,468 >>   Num Epochs = 18
+[INFO|trainer.py:2365] 2025-03-03 09:26:32,468 >>   Instantaneous batch size per device = 1
+[INFO|trainer.py:2368] 2025-03-03 09:26:32,468 >>   Total train batch size (w. parallel, distributed & accumulation) = 160
+[INFO|trainer.py:2369] 2025-03-03 09:26:32,468 >>   Gradient Accumulation steps = 20
+[INFO|trainer.py:2370] 2025-03-03 09:26:32,468 >>   Total optimization steps = 10,000
+[INFO|trainer.py:2371] 2025-03-03 09:26:32,472 >>   Number of trainable parameters = 86,234,560
+W0303 09:36:01.825000 70369582728848 torch/distributed/elastic/agent/server/api.py:688] Received Signals.SIGTERM death signal, shutting down workers
+W0303 09:36:01.828000 70369582728848 torch/distributed/elastic/multiprocessing/api.py:858] Sending process 1028438 closing signal SIGTERM
+W0303 09:36:01.829000 70369582728848 torch/distributed/elastic/multiprocessing/api.py:858] Sending process 1028439 closing signal SIGTERM
+W0303 09:36:01.829000 70369582728848 torch/distributed/elastic/multiprocessing/api.py:858] Sending process 1028440 closing signal SIGTERM
+W0303 09:36:01.830000 70369582728848 torch/distributed/elastic/multiprocessing/api.py:858] Sending process 1028441 closing signal SIGTERM

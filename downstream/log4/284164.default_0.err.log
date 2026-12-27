@@ -1,0 +1,635 @@
+samtools-1.20 remove successful
+cuda-11.8.0 remove successful
+gcc-12.2.0 remove successful
+htslib-1.21 remove successful
+gcc-12.2.0 loaded successful
+cuda-11.8.0 loaded successful
+[INFO|trainer.py:684] 2025-08-25 21:38:05,342 >> max_steps is given, it will override any value given in num_train_epochs
+[INFO|trainer.py:734] 2025-08-25 21:38:05,344 >> Using auto half precision backend
+[INFO|trainer.py:2768] 2025-08-25 21:38:05,349 >> Loading model from /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-9500.
+[INFO|trainer.py:2362] 2025-08-25 21:38:08,824 >> ***** Running training *****
+[INFO|trainer.py:2363] 2025-08-25 21:38:08,825 >>   Num examples = 13,691,914
+[INFO|trainer.py:2364] 2025-08-25 21:38:08,825 >>   Num Epochs = 2
+[INFO|trainer.py:2365] 2025-08-25 21:38:08,825 >>   Instantaneous batch size per device = 5
+[INFO|trainer.py:2368] 2025-08-25 21:38:08,825 >>   Total train batch size (w. parallel, distributed & accumulation) = 400
+[INFO|trainer.py:2369] 2025-08-25 21:38:08,825 >>   Gradient Accumulation steps = 10
+[INFO|trainer.py:2370] 2025-08-25 21:38:08,825 >>   Total optimization steps = 50,000
+[INFO|trainer.py:2371] 2025-08-25 21:38:08,837 >>   Number of trainable parameters = 1,976,578
+[INFO|trainer.py:2393] 2025-08-25 21:38:08,839 >>   Continuing training from checkpoint, will skip to saved global_step
+[INFO|trainer.py:2394] 2025-08-25 21:38:08,839 >>   Continuing training from epoch 0
+[INFO|trainer.py:2395] 2025-08-25 21:38:08,839 >>   Continuing training from global step 9500
+[INFO|trainer.py:2397] 2025-08-25 21:38:08,839 >>   Will skip the first 0 epochs then the first 95000 batches in the first epoch.
+[INFO|trainer.py:3068] 2025-08-25 21:38:12,091 >> Didn't find an RNG file for process 4, if you are resuming a training that wasn't launched in a distributed fashion, reproducibility is not guaranteed.
+[INFO|trainer.py:4203] 2025-08-25 22:44:09,707 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-25 22:44:09,708 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-25 22:44:09,709 >>   Batch size = 24
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-25 22:51:41,482 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-25 22:51:42,629 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-25 22:51:42,924 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-25 22:51:42,986 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-08-25 22:51:42,989 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/best_model/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-08-25 22:51:42,992 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/best_model/special_tokens_map.json
+[INFO|trainer.py:4203] 2025-08-25 23:57:20,038 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-25 23:57:20,038 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-25 23:57:20,039 >>   Batch size = 24
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-26 00:04:51,979 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-26 00:04:52,184 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-26 00:04:53,850 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-08-26 00:04:53,855 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/best_model/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-08-26 00:04:53,858 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/best_model/special_tokens_map.json
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-26 00:04:54,932 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:4203] 2025-08-26 01:10:53,774 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-26 01:10:53,775 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-26 01:10:53,775 >>   Batch size = 24
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-26 01:18:22,350 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-26 01:18:26,828 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-08-26 01:18:26,830 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/best_model/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-08-26 01:18:26,833 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/best_model/special_tokens_map.json
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-26 01:18:29,502 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-26 01:18:29,506 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:4203] 2025-08-26 02:24:27,477 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-26 02:24:27,477 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-26 02:24:27,477 >>   Batch size = 24
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-26 02:31:56,047 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-08-26 02:31:56,053 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/best_model/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-08-26 02:31:56,058 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/best_model/special_tokens_map.json
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-26 02:31:59,840 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-26 02:32:00,725 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-26 02:32:02,355 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:4203] 2025-08-26 03:38:06,118 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-26 03:38:06,119 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-26 03:38:06,119 >>   Batch size = 24
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-26 03:45:44,542 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-26 03:45:44,771 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-26 03:45:44,793 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-08-26 03:45:44,797 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-10000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-08-26 03:45:44,801 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-10000/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-08-26 03:45:45,113 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:4203] 2025-08-26 04:52:01,792 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-26 04:52:01,793 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-26 04:52:01,793 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-26 06:06:02,850 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-26 06:06:02,851 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-26 06:06:02,851 >>   Batch size = 24
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-26 06:13:36,872 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-26 06:13:37,727 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-26 06:13:37,756 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-08-26 06:13:37,759 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/best_model/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-08-26 06:13:37,762 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/best_model/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-08-26 06:13:37,990 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:4203] 2025-08-26 07:19:59,969 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-26 07:19:59,970 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-26 07:19:59,970 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-26 08:34:16,437 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-26 08:34:16,437 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-26 08:34:16,438 >>   Batch size = 24
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-26 08:41:44,824 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-26 08:41:50,589 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-26 08:41:50,938 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-08-26 08:41:50,941 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/best_model/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-08-26 08:41:50,943 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/best_model/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-08-26 08:41:51,122 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:4203] 2025-08-26 09:48:33,523 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-26 09:48:33,524 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-26 09:48:33,525 >>   Batch size = 24
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-26 09:56:09,132 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-08-26 09:56:09,137 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-10500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-08-26 09:56:09,142 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-10500/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-08-26 09:56:10,563 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-26 09:56:10,582 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-26 09:56:10,590 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:4203] 2025-08-26 11:02:51,387 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-26 11:02:51,388 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-26 11:02:51,388 >>   Batch size = 24
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-26 11:10:25,470 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-08-26 11:10:25,476 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/best_model/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-08-26 11:10:25,480 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/best_model/special_tokens_map.json
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-26 11:10:26,868 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-26 11:10:27,903 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-26 11:10:28,483 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:4203] 2025-08-26 12:17:03,287 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-26 12:17:03,287 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-26 12:17:03,287 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-26 13:31:01,705 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-26 13:31:01,706 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-26 13:31:01,706 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-26 14:45:08,729 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-26 14:45:08,730 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-26 14:45:08,730 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-26 15:58:58,999 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-26 15:58:59,000 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-26 15:58:59,000 >>   Batch size = 24
+Repo card metadata block was not found. Setting CardData to empty.
+Repo card metadata block was not found. Setting CardData to empty.
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-26 16:06:36,547 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-26 16:06:36,550 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-26 16:06:36,792 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-08-26 16:06:36,796 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-11000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-08-26 16:06:36,800 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-11000/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-08-26 16:06:36,805 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:4203] 2025-08-26 17:12:40,210 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-26 17:12:40,211 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-26 17:12:40,211 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-26 18:25:58,821 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-26 18:25:58,821 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-26 18:25:58,821 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-26 19:39:20,950 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-26 19:39:20,950 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-26 19:39:20,950 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-26 20:52:45,760 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-26 20:52:45,761 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-26 20:52:45,761 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-26 22:06:08,372 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-26 22:06:08,372 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-26 22:06:08,372 >>   Batch size = 24
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-26 22:13:49,082 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-26 22:13:49,127 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-08-26 22:13:49,132 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-11500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-08-26 22:13:49,134 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-11500/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-08-26 22:13:49,167 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-26 22:13:50,508 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:4203] 2025-08-26 23:19:45,446 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-26 23:19:45,446 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-26 23:19:45,446 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-27 00:33:19,196 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-27 00:33:19,196 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-27 00:33:19,196 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-27 01:46:58,668 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-27 01:46:58,669 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-27 01:46:58,669 >>   Batch size = 24
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-27 01:54:30,662 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-08-27 01:54:30,668 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/best_model/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-08-27 01:54:30,672 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/best_model/special_tokens_map.json
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-27 01:54:30,998 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-27 01:54:32,186 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-27 01:54:32,242 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:4203] 2025-08-27 03:00:57,653 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-27 03:00:57,653 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-27 03:00:57,653 >>   Batch size = 24
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-27 03:08:26,242 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-08-27 03:08:26,246 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/best_model/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-08-27 03:08:26,252 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/best_model/special_tokens_map.json
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-27 03:08:31,833 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-27 03:08:32,530 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-27 03:08:33,809 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:4203] 2025-08-27 04:14:51,689 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-27 04:14:51,689 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-27 04:14:51,689 >>   Batch size = 24
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-27 04:22:33,200 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-27 04:22:34,574 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-27 04:22:34,574 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-27 04:22:34,667 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-08-27 04:22:34,670 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-12000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-08-27 04:22:34,673 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-12000/special_tokens_map.json
+[INFO|trainer.py:4203] 2025-08-27 05:29:03,814 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-27 05:29:03,814 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-27 05:29:03,814 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-27 06:43:07,184 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-27 06:43:07,184 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-27 06:43:07,185 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-27 07:57:28,705 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-27 07:57:28,705 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-27 07:57:28,705 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-27 09:11:49,140 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-27 09:11:49,140 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-27 09:11:49,140 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-27 10:25:44,975 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-27 10:25:44,975 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-27 10:25:44,975 >>   Batch size = 24
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-27 10:33:25,338 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-08-27 10:33:25,341 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-12500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-08-27 10:33:25,344 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-12500/special_tokens_map.json
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-27 10:33:26,646 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-27 10:33:26,795 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-27 10:33:26,800 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:4203] 2025-08-27 11:39:40,958 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-27 11:39:40,958 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-27 11:39:40,958 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-27 12:53:39,467 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-27 12:53:39,467 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-27 12:53:39,467 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-27 14:07:50,055 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-27 14:07:50,055 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-27 14:07:50,055 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-27 15:21:41,811 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-27 15:21:41,812 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-27 15:21:41,812 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-27 16:35:49,047 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-27 16:35:49,048 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-27 16:35:49,049 >>   Batch size = 24
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+Repo card metadata block was not found. Setting CardData to empty.
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-27 16:43:33,270 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+Repo card metadata block was not found. Setting CardData to empty.
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-27 16:43:34,536 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-27 16:43:34,902 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-27 16:43:34,902 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-08-27 16:43:34,905 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-13000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-08-27 16:43:34,908 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-13000/special_tokens_map.json
+[INFO|trainer.py:4203] 2025-08-27 17:50:12,172 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-27 17:50:12,172 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-27 17:50:12,172 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-27 19:04:30,070 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-27 19:04:30,070 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-27 19:04:30,070 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-27 20:18:27,550 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-27 20:18:27,550 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-27 20:18:27,550 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-27 21:32:43,079 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-27 21:32:43,079 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-27 21:32:43,079 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-27 22:46:57,404 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-27 22:46:57,404 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-27 22:46:57,404 >>   Batch size = 24
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-27 22:54:40,869 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-27 22:54:40,886 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-27 22:54:40,905 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-08-27 22:54:40,907 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-13500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-08-27 22:54:40,910 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-13500/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-08-27 22:54:40,917 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:4203] 2025-08-28 00:01:13,276 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-28 00:01:13,279 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-28 00:01:13,279 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-28 01:15:07,799 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-28 01:15:07,799 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-28 01:15:07,799 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-28 02:29:23,391 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-28 02:29:23,391 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-28 02:29:23,391 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-28 03:42:48,762 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-28 03:42:48,762 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-28 03:42:48,762 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-28 04:56:45,307 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-28 04:56:45,307 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-28 04:56:45,308 >>   Batch size = 24
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+Repo card metadata block was not found. Setting CardData to empty.
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-28 05:04:22,201 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-28 05:04:23,636 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-08-28 05:04:23,641 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-14000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-08-28 05:04:23,645 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-14000/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-08-28 05:04:23,647 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-28 05:04:23,663 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:4203] 2025-08-28 06:10:57,745 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-28 06:10:57,745 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-28 06:10:57,745 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-28 07:24:49,231 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-28 07:24:49,231 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-28 07:24:49,231 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-28 08:38:38,417 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-28 08:38:38,417 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-28 08:38:38,417 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-28 09:52:25,398 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-28 09:52:25,398 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-28 09:52:25,399 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-28 11:06:31,208 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-28 11:06:31,211 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-28 11:06:31,211 >>   Batch size = 24
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-28 11:14:14,914 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-28 11:14:15,012 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-08-28 11:14:15,015 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-14500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-08-28 11:14:15,017 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-14500/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-08-28 11:14:15,046 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-28 11:14:15,091 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:4203] 2025-08-28 12:20:39,247 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-28 12:20:39,247 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-28 12:20:39,247 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-28 13:34:41,600 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-28 13:34:41,600 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-28 13:34:41,600 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-28 14:49:07,868 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-28 14:49:07,868 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-28 14:49:07,868 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-28 16:03:02,890 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-28 16:03:02,891 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-28 16:03:02,891 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-28 17:17:02,563 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-28 17:17:02,563 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-28 17:17:02,563 >>   Batch size = 24
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+Repo card metadata block was not found. Setting CardData to empty.
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-28 17:24:49,140 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-28 17:24:49,224 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-28 17:24:49,342 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-28 17:24:49,349 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-08-28 17:24:49,352 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-15000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-08-28 17:24:49,354 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-15000/special_tokens_map.json
+[INFO|trainer.py:4203] 2025-08-28 18:31:02,223 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-28 18:31:02,223 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-28 18:31:02,223 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-28 19:45:09,665 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-28 19:45:09,665 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-28 19:45:09,665 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-28 20:59:16,509 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-28 20:59:16,510 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-28 20:59:16,510 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-28 22:13:19,842 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-28 22:13:19,842 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-28 22:13:19,842 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-28 23:27:12,013 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-28 23:27:12,015 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-28 23:27:12,015 >>   Batch size = 24
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-28 23:35:00,606 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-28 23:35:01,800 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-08-28 23:35:01,803 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-15500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-08-28 23:35:01,805 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-15500/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-08-28 23:35:01,806 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-28 23:35:01,851 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:4203] 2025-08-29 00:41:35,233 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-29 00:41:35,234 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-29 00:41:35,234 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-29 01:55:31,446 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-29 01:55:31,446 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-29 01:55:31,446 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-29 03:09:28,697 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-29 03:09:28,697 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-29 03:09:28,697 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-29 04:23:35,656 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-29 04:23:35,656 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-29 04:23:35,656 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-29 05:37:50,179 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-29 05:37:50,179 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-29 05:37:50,179 >>   Batch size = 24
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-29 05:45:38,696 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-29 05:45:38,930 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-08-29 05:45:38,934 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-16000/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-08-29 05:45:38,938 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-16000/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-08-29 05:45:39,107 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-29 05:45:39,394 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|trainer.py:4203] 2025-08-29 06:51:58,478 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-29 06:51:58,479 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-29 06:51:58,479 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-29 08:06:04,616 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-29 08:06:04,616 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-29 08:06:04,616 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-29 09:20:23,232 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-29 09:20:23,232 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-29 09:20:23,232 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-29 10:34:33,270 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-29 10:34:33,273 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-29 10:34:33,273 >>   Batch size = 24
+[INFO|trainer.py:4203] 2025-08-29 11:48:50,655 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:4205] 2025-08-29 11:48:50,655 >>   Num examples = 10000
+[INFO|trainer.py:4208] 2025-08-29 11:48:50,655 >>   Batch size = 24
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/peft/utils/save_and_load.py:243: UserWarning: Could not find a config file in  - will assume that the vocabulary was not modified.
+  warnings.warn(
+[WARNING|trainer.py:796] 2025-08-29 11:56:28,941 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-29 11:56:29,008 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[WARNING|trainer.py:796] 2025-08-29 11:56:29,081 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+[INFO|tokenization_utils_base.py:2485] 2025-08-29 11:56:29,084 >> tokenizer config file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-16500/tokenizer_config.json
+[INFO|tokenization_utils_base.py:2494] 2025-08-29 11:56:29,086 >> Special tokens file saved in /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/v4_ner_unmask_811/inter/genomix-masked_lm-1024/checkpoint-16500/special_tokens_map.json
+[WARNING|trainer.py:796] 2025-08-29 11:56:29,100 >> Trainer.tokenizer is now deprecated. You should use Trainer.processing_class instead.
+W0829 12:57:22.762000 70370432599904 torch/distributed/elastic/agent/server/api.py:688] Received Signals.SIGTERM death signal, shutting down workers
+W0829 12:57:22.762000 70370432599904 torch/distributed/elastic/multiprocessing/api.py:858] Sending process 2193531 closing signal SIGTERM
+W0829 12:57:22.763000 70370432599904 torch/distributed/elastic/multiprocessing/api.py:858] Sending process 2193532 closing signal SIGTERM
+W0829 12:57:22.764000 70370432599904 torch/distributed/elastic/multiprocessing/api.py:858] Sending process 2193533 closing signal SIGTERM
+W0829 12:57:22.764000 70370432599904 torch/distributed/elastic/multiprocessing/api.py:858] Sending process 2193534 closing signal SIGTERM

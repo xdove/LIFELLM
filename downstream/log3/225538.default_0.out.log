@@ -1,0 +1,57 @@
+
+06/06/2025 10:28:01 - INFO - __main__ - Dataset({
+    features: ['input_ids', 'input_ner', 'variant_type', 'gene_name', 'CLNSIG', 'CLNSIG_id', 'AF', 'chr', 'pos', 'ref', 'alt', 'location'],
+    num_rows: 14969060
+})
+Dataset({
+    features: ['input_ids', 'input_ner', 'variant_type', 'gene_name', 'CLNSIG', 'CLNSIG_id', 'AF', 'chr', 'pos', 'ref', 'alt', 'location'],
+    num_rows: 763192
+})
+0                 [0]
+1         [1.315e-05]
+2            [0.5366]
+3         [3.286e-05]
+4         [2.628e-05]
+             ...     
+763187       [0.0004]
+763188    [3.946e-05]
+763189       [0.5911]
+763190    [6.574e-06]
+763191       [0.0005]
+Name: AF, Length: 763192, dtype: object
+0         0.000000
+1         0.000013
+2         0.536600
+3         0.000033
+4         0.000026
+            ...   
+763187    0.000400
+763188    0.000039
+763189    0.591100
+763190    0.000007
+763191    0.000500
+Name: AF, Length: 763192, dtype: float64
+========================================
+特征 'AF' 的统计信息:
+ mean: 0.02
+median: 0.00
+  std: 0.09
+  min: 0.00
+  max: 1.00
+  25%: 0.00
+  75%: 0.00
+========================================
+
+详细分布描述:
+count    763192.000000
+mean          0.017894
+std           0.094538
+min           0.000000
+25%           0.000013
+50%           0.000026
+75%           0.000100
+max           1.000000
+Name: AF, dtype: float64
+
+Shapiro-Wilk正态性检验: statistic=0.189, p-value=0.000
+数据可能不符合正态分布

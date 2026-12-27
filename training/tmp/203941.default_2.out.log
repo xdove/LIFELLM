@@ -1,0 +1,1159 @@
+cyclone001-agent-43
+--nproc_per_node 4 --nnodes 4 --node_rank 1 --master_addr cyclone001-agent-43 --master_port 30342
+
+torchrun.sh ---------------
+NNODES=4, 
+HOST=cyclone001-agent-61,
+HOSTFILE=/home/share/huadjyin/home/baiyong01/projects/genomix/training/tmp/203941.nodefile, 
+MASTER_IP=cyclone001-agent-43, 
+HOST_RANK=2, 
+NODE_RANK=1
+---------------------------
+03/01/2025 08:06:24 - WARNING - __main__ - Process rank: 2, device: cuda:2, n_gpu: 1, distributed training: True, 16-bits training: False
+03/01/2025 08:06:24 - WARNING - __main__ - Process rank: 3, device: cuda:3, n_gpu: 1, distributed training: True, 16-bits training: False
+03/01/2025 08:06:24 - WARNING - __main__ - Process rank: 0, device: cuda:0, n_gpu: 1, distributed training: True, 16-bits training: False
+03/01/2025 08:06:24 - INFO - __main__ - CAUSAL_LM training for combine_T2T with input length 1024 and d_model 256
+03/01/2025 08:06:24 - WARNING - __main__ - Process rank: 1, device: cuda:1, n_gpu: 1, distributed training: True, 16-bits training: False
+03/01/2025 08:06:24 - INFO - __main__ - train file: /home/share/huadjyin/home/baiyong01/repo/genomix/combine_T2T/1024/12122820.combine_T2T_token_TRAIN-input_ids.txt
+03/01/2025 08:06:24 - INFO - __main__ - test file: /home/share/huadjyin/home/baiyong01/repo/genomix/combine_T2T/1024/201588.combine_T2T_token_TEST-input_ids.txt
+03/01/2025 08:06:24 - INFO - __main__ - total training samples: 12122820
+03/01/2025 08:06:24 - INFO - __main__ - total testing samples: 201588
+cyclone001-agent-61:1755828:1755828 [2] NCCL INFO cudaDriverVersion 12020
+cyclone001-agent-61:1755829:1755829 [3] NCCL INFO cudaDriverVersion 12020
+cyclone001-agent-61:1755828:1755828 [2] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-61:1755829:1755829 [3] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-61:1755828:1755828 [2] NCCL INFO Bootstrap : Using eth0:172.16.7.222<0>
+cyclone001-agent-61:1755829:1755829 [3] NCCL INFO Bootstrap : Using eth0:172.16.7.222<0>
+cyclone001-agent-61:1755829:1755829 [3] NCCL INFO NET/Plugin : dlerror=libnccl-net.so: cannot open shared object file: No such file or directory No plugin found (libnccl-net.so), using internal implementation
+cyclone001-agent-61:1755828:1755828 [2] NCCL INFO NET/Plugin : dlerror=libnccl-net.so: cannot open shared object file: No such file or directory No plugin found (libnccl-net.so), using internal implementation
+cyclone001-agent-61:1755827:1755827 [1] NCCL INFO cudaDriverVersion 12020
+cyclone001-agent-61:1755827:1755827 [1] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-61:1755827:1755827 [1] NCCL INFO Bootstrap : Using eth0:172.16.7.222<0>
+cyclone001-agent-61:1755827:1755827 [1] NCCL INFO NET/Plugin : dlerror=libnccl-net.so: cannot open shared object file: No such file or directory No plugin found (libnccl-net.so), using internal implementation
+cyclone001-agent-61:1755826:1755826 [0] NCCL INFO cudaDriverVersion 12020
+cyclone001-agent-61:1755826:1755826 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-61:1755826:1755826 [0] NCCL INFO Bootstrap : Using eth0:172.16.7.222<0>
+cyclone001-agent-61:1755826:1755826 [0] NCCL INFO NET/Plugin : dlerror=libnccl-net.so: cannot open shared object file: No such file or directory No plugin found (libnccl-net.so), using internal implementation
+cyclone001-agent-61:1755828:1756201 [2] NCCL INFO NCCL_IB_DISABLE set by environment to 0.
+cyclone001-agent-61:1755829:1756200 [3] NCCL INFO NCCL_IB_DISABLE set by environment to 0.
+cyclone001-agent-61:1755829:1756200 [3] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-61:1755828:1756201 [2] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-61:1755829:1756200 [3] NCCL INFO NCCL_IB_HCA set to mlx5_0:1,mlx5_1:1,mlx5_2:1,mlx5_3:1
+cyclone001-agent-61:1755828:1756201 [2] NCCL INFO NCCL_IB_HCA set to mlx5_0:1,mlx5_1:1,mlx5_2:1,mlx5_3:1
+cyclone001-agent-61:1755828:1756201 [2] NCCL INFO NET/IB : Using [0]={[0] mlx5_0:1/RoCE, [1] mlx5_1:1/RoCE} [1]={[2] mlx5_2:1/RoCE, [3] mlx5_3:1/RoCE} [RO]; OOB eth0:172.16.7.222<0>
+cyclone001-agent-61:1755829:1756200 [3] NCCL INFO NET/IB : Using [0]={[0] mlx5_0:1/RoCE, [1] mlx5_1:1/RoCE} [1]={[2] mlx5_2:1/RoCE, [3] mlx5_3:1/RoCE} [RO]; OOB eth0:172.16.7.222<0>
+cyclone001-agent-61:1755828:1756201 [2] NCCL INFO Using non-device net plugin version 0
+cyclone001-agent-61:1755828:1756201 [2] NCCL INFO Using network IB
+cyclone001-agent-61:1755829:1756200 [3] NCCL INFO Using non-device net plugin version 0
+cyclone001-agent-61:1755829:1756200 [3] NCCL INFO Using network IB
+cyclone001-agent-61:1755827:1756202 [1] NCCL INFO NCCL_IB_DISABLE set by environment to 0.
+cyclone001-agent-61:1755827:1756202 [1] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-61:1755827:1756202 [1] NCCL INFO NCCL_IB_HCA set to mlx5_0:1,mlx5_1:1,mlx5_2:1,mlx5_3:1
+cyclone001-agent-61:1755826:1756203 [0] NCCL INFO NCCL_IB_DISABLE set by environment to 0.
+cyclone001-agent-61:1755827:1756202 [1] NCCL INFO NET/IB : Using [0]={[0] mlx5_0:1/RoCE, [1] mlx5_1:1/RoCE} [1]={[2] mlx5_2:1/RoCE, [3] mlx5_3:1/RoCE} [RO]; OOB eth0:172.16.7.222<0>
+cyclone001-agent-61:1755827:1756202 [1] NCCL INFO Using non-device net plugin version 0
+cyclone001-agent-61:1755827:1756202 [1] NCCL INFO Using network IB
+cyclone001-agent-61:1755826:1756203 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-61:1755826:1756203 [0] NCCL INFO NCCL_IB_HCA set to mlx5_0:1,mlx5_1:1,mlx5_2:1,mlx5_3:1
+cyclone001-agent-61:1755826:1756203 [0] NCCL INFO NET/IB : Using [0]={[0] mlx5_0:1/RoCE, [1] mlx5_1:1/RoCE} [1]={[2] mlx5_2:1/RoCE, [3] mlx5_3:1/RoCE} [RO]; OOB eth0:172.16.7.222<0>
+cyclone001-agent-61:1755826:1756203 [0] NCCL INFO Using non-device net plugin version 0
+cyclone001-agent-61:1755826:1756203 [0] NCCL INFO Using network IB
+cyclone001-agent-61:1755826:1756203 [0] NCCL INFO comm 0x43d3ed40 rank 4 nranks 16 cudaDev 0 nvmlDev 0 busId 1000 commId 0x6ee95d5557c0338 - Init START
+cyclone001-agent-61:1755829:1756200 [3] NCCL INFO comm 0x414bd710 rank 7 nranks 16 cudaDev 3 nvmlDev 3 busId 82000 commId 0x6ee95d5557c0338 - Init START
+cyclone001-agent-61:1755827:1756202 [1] NCCL INFO comm 0x3d8aea50 rank 5 nranks 16 cudaDev 1 nvmlDev 1 busId 2000 commId 0x6ee95d5557c0338 - Init START
+cyclone001-agent-61:1755828:1756201 [2] NCCL INFO comm 0xd17f540 rank 6 nranks 16 cudaDev 2 nvmlDev 2 busId 81000 commId 0x6ee95d5557c0338 - Init START
+cyclone001-agent-61:1755829:1756200 [3] NCCL INFO Setting affinity for GPU 3 to ffffffff,00000000,00000000
+cyclone001-agent-61:1755826:1756203 [0] NCCL INFO Setting affinity for GPU 0 to ffffffff
+cyclone001-agent-61:1755828:1756201 [2] NCCL INFO Setting affinity for GPU 2 to ffffffff,00000000,00000000
+cyclone001-agent-61:1755827:1756202 [1] NCCL INFO Setting affinity for GPU 1 to ffffffff
+cyclone001-agent-61:1755826:1756203 [0] NCCL INFO comm 0x43d3ed40 rank 4 nRanks 16 nNodes 4 localRanks 4 localRank 0 MNNVL 0
+cyclone001-agent-61:1755829:1756200 [3] NCCL INFO comm 0x414bd710 rank 7 nRanks 16 nNodes 4 localRanks 4 localRank 3 MNNVL 0
+cyclone001-agent-61:1755827:1756202 [1] NCCL INFO comm 0x3d8aea50 rank 5 nRanks 16 nNodes 4 localRanks 4 localRank 1 MNNVL 0
+cyclone001-agent-61:1755828:1756201 [2] NCCL INFO comm 0xd17f540 rank 6 nRanks 16 nNodes 4 localRanks 4 localRank 2 MNNVL 0
+cyclone001-agent-61:1755826:1756203 [0] NCCL INFO Trees [0] 5/-1/-1->4->9 [1] 5/0/-1->4->12
+cyclone001-agent-61:1755829:1756200 [3] NCCL INFO Trees [0] -1/-1/-1->7->6 [1] -1/-1/-1->7->6
+cyclone001-agent-61:1755827:1756202 [1] NCCL INFO Trees [0] 6/-1/-1->5->4 [1] 6/8/-1->5->4
+cyclone001-agent-61:1755828:1756201 [2] NCCL INFO Trees [0] 7/-1/-1->6->5 [1] 7/-1/-1->6->5
+cyclone001-agent-61:1755826:1756203 [0] NCCL INFO P2P Chunksize set to 131072
+cyclone001-agent-61:1755829:1756200 [3] NCCL INFO P2P Chunksize set to 131072
+cyclone001-agent-61:1755827:1756202 [1] NCCL INFO P2P Chunksize set to 131072
+cyclone001-agent-61:1755828:1756201 [2] NCCL INFO P2P Chunksize set to 131072
+cyclone001-agent-61:1755826:1756203 [0] NCCL INFO Channel 00/0 : 3[3] -> 4[0] [receive] via NET/IB/0
+cyclone001-agent-61:1755826:1756203 [0] NCCL INFO Channel 01/0 : 3[3] -> 4[0] [receive] via NET/IB/0
+cyclone001-agent-61:1755826:1756203 [0] NCCL INFO Channel 00 : 4[0] -> 5[1] via SHM/direct/direct
+cyclone001-agent-61:1755826:1756203 [0] NCCL INFO Channel 01 : 4[0] -> 5[1] via SHM/direct/direct
+cyclone001-agent-61:1755828:1756201 [2] NCCL INFO Channel 00 : 6[2] -> 7[3] via SHM/direct/direct
+cyclone001-agent-61:1755828:1756201 [2] NCCL INFO Channel 01 : 6[2] -> 7[3] via SHM/direct/direct
+cyclone001-agent-61:1755827:1756202 [1] NCCL INFO Channel 00 : 5[1] -> 6[2] via SHM/direct/direct
+cyclone001-agent-61:1755827:1756202 [1] NCCL INFO Channel 01 : 5[1] -> 6[2] via SHM/direct/direct
+cyclone001-agent-61:1755829:1756200 [3] NCCL INFO Channel 00/0 : 7[3] -> 8[0] [send] via NET/IB/0
+cyclone001-agent-61:1755829:1756200 [3] NCCL INFO Channel 01/0 : 7[3] -> 8[0] [send] via NET/IB/0
+cyclone001-agent-61:1755826:1756612 [0] NCCL INFO NCCL_IB_GID_INDEX set by environment to 3.
+cyclone001-agent-61:1755829:1756609 [3] NCCL INFO NCCL_IB_GID_INDEX set by environment to 3.
+cyclone001-agent-61:1755826:1756612 [0] NCCL INFO NCCL_IB_TIMEOUT set by environment to 23.
+cyclone001-agent-61:1755826:1756612 [0] NCCL INFO NCCL_IB_RETRY_CNT set by environment to 7.
+cyclone001-agent-61:1755829:1756609 [3] NCCL INFO NCCL_IB_TIMEOUT set by environment to 23.
+cyclone001-agent-61:1755829:1756609 [3] NCCL INFO NCCL_IB_RETRY_CNT set by environment to 7.
+cyclone001-agent-61:1755829:1756200 [3] NCCL INFO Connected all rings
+cyclone001-agent-61:1755828:1756201 [2] NCCL INFO Connected all rings
+cyclone001-agent-61:1755827:1756202 [1] NCCL INFO Connected all rings
+cyclone001-agent-61:1755826:1756203 [0] NCCL INFO Connected all rings
+cyclone001-agent-61:1755829:1756200 [3] NCCL INFO Channel 00 : 7[3] -> 6[2] via SHM/direct/direct
+cyclone001-agent-61:1755826:1756203 [0] NCCL INFO Channel 01/0 : 0[0] -> 4[0] [receive] via NET/IB/0
+cyclone001-agent-61:1755829:1756200 [3] NCCL INFO Channel 01 : 7[3] -> 6[2] via SHM/direct/direct
+cyclone001-agent-61:1755827:1756202 [1] NCCL INFO Channel 01/0 : 5[1] -> 8[0] [send] via NET/IB/0
+cyclone001-agent-61:1755827:1756202 [1] NCCL INFO Channel 01/0 : 8[0] -> 5[1] [receive] via NET/IB/0
+cyclone001-agent-61:1755826:1756203 [0] NCCL INFO Channel 00/0 : 4[0] -> 9[1] [send] via NET/IB/0
+cyclone001-agent-61:1755826:1756203 [0] NCCL INFO Channel 01/0 : 12[0] -> 4[0] [receive] via NET/IB/0
+cyclone001-agent-61:1755826:1756203 [0] NCCL INFO Channel 01/0 : 4[0] -> 12[0] [send] via NET/IB/0
+cyclone001-agent-61:1755826:1756203 [0] NCCL INFO Channel 00/0 : 9[1] -> 4[0] [receive] via NET/IB/0
+cyclone001-agent-61:1755826:1756203 [0] NCCL INFO Channel 01/0 : 4[0] -> 0[0] [send] via NET/IB/0
+cyclone001-agent-61:1755828:1756201 [2] NCCL INFO Channel 00 : 6[2] -> 5[1] via SHM/direct/direct
+cyclone001-agent-61:1755828:1756201 [2] NCCL INFO Channel 01 : 6[2] -> 5[1] via SHM/direct/direct
+cyclone001-agent-61:1755827:1756202 [1] NCCL INFO Channel 00 : 5[1] -> 4[0] via SHM/direct/direct
+cyclone001-agent-61:1755827:1756202 [1] NCCL INFO Channel 01 : 5[1] -> 4[0] via SHM/direct/direct
+cyclone001-agent-61:1755829:1756200 [3] NCCL INFO Connected all trees
+cyclone001-agent-61:1755829:1756200 [3] NCCL INFO threadThresholds 8/8/64 | 128/8/64 | 512 | 512
+cyclone001-agent-61:1755829:1756200 [3] NCCL INFO 2 coll channels, 0 collnet channels, 0 nvls channels, 2 p2p channels, 1 p2p channels per peer
+cyclone001-agent-61:1755827:1756614 [1] NCCL INFO NCCL_IB_GID_INDEX set by environment to 3.
+cyclone001-agent-61:1755827:1756614 [1] NCCL INFO NCCL_IB_TIMEOUT set by environment to 23.
+cyclone001-agent-61:1755827:1756614 [1] NCCL INFO NCCL_IB_RETRY_CNT set by environment to 7.
+cyclone001-agent-61:1755826:1756203 [0] NCCL INFO Connected all trees
+cyclone001-agent-61:1755826:1756203 [0] NCCL INFO threadThresholds 8/8/64 | 128/8/64 | 512 | 512
+cyclone001-agent-61:1755827:1756202 [1] NCCL INFO Connected all trees
+cyclone001-agent-61:1755826:1756203 [0] NCCL INFO 2 coll channels, 0 collnet channels, 0 nvls channels, 2 p2p channels, 1 p2p channels per peer
+cyclone001-agent-61:1755828:1756201 [2] NCCL INFO Connected all trees
+cyclone001-agent-61:1755827:1756202 [1] NCCL INFO threadThresholds 8/8/64 | 128/8/64 | 512 | 512
+cyclone001-agent-61:1755828:1756201 [2] NCCL INFO threadThresholds 8/8/64 | 128/8/64 | 512 | 512
+cyclone001-agent-61:1755827:1756202 [1] NCCL INFO 2 coll channels, 0 collnet channels, 0 nvls channels, 2 p2p channels, 1 p2p channels per peer
+cyclone001-agent-61:1755828:1756201 [2] NCCL INFO 2 coll channels, 0 collnet channels, 0 nvls channels, 2 p2p channels, 1 p2p channels per peer
+cyclone001-agent-61:1755829:1756200 [3] NCCL INFO comm 0x414bd710 rank 7 nranks 16 cudaDev 3 nvmlDev 3 busId 82000 commId 0x6ee95d5557c0338 - Init COMPLETE
+cyclone001-agent-61:1755828:1756201 [2] NCCL INFO comm 0xd17f540 rank 6 nranks 16 cudaDev 2 nvmlDev 2 busId 81000 commId 0x6ee95d5557c0338 - Init COMPLETE
+cyclone001-agent-61:1755827:1756202 [1] NCCL INFO comm 0x3d8aea50 rank 5 nranks 16 cudaDev 1 nvmlDev 1 busId 2000 commId 0x6ee95d5557c0338 - Init COMPLETE
+cyclone001-agent-61:1755826:1756203 [0] NCCL INFO comm 0x43d3ed40 rank 4 nranks 16 cudaDev 0 nvmlDev 0 busId 1000 commId 0x6ee95d5557c0338 - Init COMPLETE
+03/01/2025 08:06:43 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+03/01/2025 08:06:43 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+03/01/2025 08:06:43 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+03/01/2025 08:06:43 - INFO - __main__ - number of layers: 72
+03/01/2025 08:06:43 - INFO - __main__ - backbone_blocks_idx (end inclusive): ((0, 3), (5, 8), (10, 13), (15, 18), (20, 23), (25, 28), (30, 33), (35, 38), (40, 43), (45, 48), (50, 53), (55, 58), (60, 63), (65, 68), (70, 71))
+03/01/2025 08:06:43 - INFO - __main__ - attn_layer_idx: [4, 9, 14, 19, 24, 29, 34, 39, 44, 49, 54, 59, 64, 69]
+03/01/2025 08:06:43 - INFO - __main__ - ffn_layer_idx: [4, 9, 14, 19, 24, 29, 34, 39, 44, 49, 54, 59, 64, 69]
+03/01/2025 08:06:43 - INFO - __main__ - moe_layer_idx: [3, 8, 13, 18, 23, 28, 33, 38, 43, 48, 53, 58, 63, 68, 71]
+03/01/2025 08:06:43 - INFO - __main__ - GenoMix config: 
+{
+  "attn_cfg": {
+    "d_conv": 4,
+    "head_dim": 32,
+    "num_heads": 8,
+    "out_proj_bias": false,
+    "qkv_proj_bias": false,
+    "rotary_emb_dim": 32
+  },
+  "attn_layer_idx": [
+    4,
+    9,
+    14,
+    19,
+    24,
+    29,
+    34,
+    39,
+    44,
+    49,
+    54,
+    59,
+    64,
+    69
+  ],
+  "bidirectional_cfg": {
+    "bidirectional": false,
+    "bidirectional_strategy": "add",
+    "bidirectional_weight_tie": true
+  },
+  "bos_token_id": 5,
+  "d_intermediate": 512,
+  "d_model": 256,
+  "downstreaming_task_cfg": {
+    "hidden_dropout_prob": 0.1,
+    "num_labels": 10,
+    "pool_output_seq_len": 1,
+    "pool_strategy": "mean",
+    "sequence_problem_type": "single_label_classification"
+  },
+  "eos_token_id": 6,
+  "ffn_enable_layer_idx": [
+    4,
+    9,
+    14,
+    19,
+    24,
+    29,
+    34,
+    39,
+    44,
+    49,
+    54,
+    59,
+    64,
+    69
+  ],
+  "fused_add_norm": true,
+  "initializer_cfg": {
+    "initializer_range": 0.1,
+    "rescale_prenorm_residual": true
+  },
+  "input_embedding_cfg": {
+    "fusion_type": "add",
+    "use_tabular_embedding": false
+  },
+  "is_causal": true,
+  "long_term_cfg": {
+    "enable_long_term": true,
+    "lt_conv_bias": false,
+    "lt_conv_dilation": 1,
+    "lt_conv_ds_kernel_size": 3,
+    "lt_conv_groups": 256,
+    "lt_conv_sampling_rate": 2,
+    "lt_init_encoder_d_intermediate": 0
+  },
+  "model_type": "genomix-mamba2",
+  "moe_cfg": {
+    "moe_d_intermediate": 512,
+    "moe_num_experts": 8,
+    "moe_num_experts_per_tok": 2
+  },
+  "moe_layer_idx": [
+    3,
+    8,
+    13,
+    18,
+    23,
+    28,
+    33,
+    38,
+    43,
+    48,
+    53,
+    58,
+    63,
+    68,
+    71
+  ],
+  "n_layers": 72,
+  "norm_epsilon": 1e-05,
+  "output_router_logits": true,
+  "pad_token_id": 9,
+  "pad_vocab_size_multiple": 8,
+  "residual_in_fp32": true,
+  "rms_norm": true,
+  "router_aux_loss_coef": 0.01,
+  "ssm_cfg": {
+    "A_init_range": [
+      1,
+      16
+    ],
+    "D_has_hdim": false,
+    "bias": false,
+    "chunk_size": 256,
+    "conv_bias": true,
+    "conv_init": null,
+    "d_conv": 4,
+    "d_ssm": null,
+    "d_state": 64,
+    "dt_init_floor": 0.0001,
+    "dt_limit": [
+      0.0,
+      Infinity
+    ],
+    "dt_max": 0.1,
+    "dt_min": 0.001,
+    "expand": 2,
+    "headdim": 32,
+    "ngroups": 1,
+    "norm_before_gate": false,
+    "process_group": null,
+    "rmsnorm": true,
+    "sequence_parallel": true,
+    "use_mem_eff_path": true
+  },
+  "transformers_version": "4.47.1",
+  "vocab_size": 10
+}
+
+03/01/2025 08:06:43 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+03/01/2025 08:06:44 - INFO - __main__ - model: 
+GenoMixForCausalLM(
+  (backbone): GenoMixModel(
+    (embeddings): Embedding(16, 256)
+    (long_term_pre_encoder): GenomixLongTermEnocder(
+      (shallow_encoder): GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+      )
+    )
+    (long_term_post_encoder): GenomixLongTermEnocder(
+      (shallow_encoder): GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+      )
+    )
+    (ds_proj): DownSamplingConvProjection(
+      (conv1d): Conv1d(256, 256, kernel_size=(3,), stride=(2,), groups=256, bias=False)
+      (act): SiLU()
+      (norm_f): RMSNorm()
+    )
+    (us_proj): UpSamplingConvProjection(
+      (conv1d): Conv1d(512, 256, kernel_size=(3,), stride=(1,), bias=False)
+      (act): SiLU()
+      (norm_f): RMSNorm()
+    )
+    (layers): ModuleList(
+      (0-2): 3 x GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+      )
+      (3): GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GenoMixSparseMoeBlock(
+          (router): Linear(in_features=256, out_features=8, bias=False)
+          (experts): ModuleList(
+            (0-7): 8 x GatedMLP(
+              (fc1): Linear(in_features=256, out_features=1024, bias=False)
+              (fc2): Linear(in_features=512, out_features=256, bias=False)
+            )
+          )
+        )
+      )
+      (4): GenoMixMamba2Block(
+        (mixer): MHA(
+          (rotary_emb): RotaryEmbedding()
+          (in_proj): Linear(in_features=256, out_features=768, bias=False)
+          (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+          (out_proj): Linear(in_features=256, out_features=256, bias=False)
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GatedMLP(
+          (fc1): Linear(in_features=256, out_features=1024, bias=False)
+          (fc2): Linear(in_features=512, out_features=256, bias=False)
+        )
+      )
+      (5-7): 3 x GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+      )
+      (8): GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GenoMixSparseMoeBlock(
+          (router): Linear(in_features=256, out_features=8, bias=False)
+          (experts): ModuleList(
+            (0-7): 8 x GatedMLP(
+              (fc1): Linear(in_features=256, out_features=1024, bias=False)
+              (fc2): Linear(in_features=512, out_features=256, bias=False)
+            )
+          )
+        )
+      )
+      (9): GenoMixMamba2Block(
+        (mixer): MHA(
+          (rotary_emb): RotaryEmbedding()
+          (in_proj): Linear(in_features=256, out_features=768, bias=False)
+          (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+          (out_proj): Linear(in_features=256, out_features=256, bias=False)
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GatedMLP(
+          (fc1): Linear(in_features=256, out_features=1024, bias=False)
+          (fc2): Linear(in_features=512, out_features=256, bias=False)
+        )
+      )
+      (10-12): 3 x GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+      )
+      (13): GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GenoMixSparseMoeBlock(
+          (router): Linear(in_features=256, out_features=8, bias=False)
+          (experts): ModuleList(
+            (0-7): 8 x GatedMLP(
+              (fc1): Linear(in_features=256, out_features=1024, bias=False)
+              (fc2): Linear(in_features=512, out_features=256, bias=False)
+            )
+          )
+        )
+      )
+      (14): GenoMixMamba2Block(
+        (mixer): MHA(
+          (rotary_emb): RotaryEmbedding()
+          (in_proj): Linear(in_features=256, out_features=768, bias=False)
+          (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+          (out_proj): Linear(in_features=256, out_features=256, bias=False)
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GatedMLP(
+          (fc1): Linear(in_features=256, out_features=1024, bias=False)
+          (fc2): Linear(in_features=512, out_features=256, bias=False)
+        )
+      )
+      (15-17): 3 x GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+      )
+      (18): GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GenoMixSparseMoeBlock(
+          (router): Linear(in_features=256, out_features=8, bias=False)
+          (experts): ModuleList(
+            (0-7): 8 x GatedMLP(
+              (fc1): Linear(in_features=256, out_features=1024, bias=False)
+              (fc2): Linear(in_features=512, out_features=256, bias=False)
+            )
+          )
+        )
+      )
+      (19): GenoMixMamba2Block(
+        (mixer): MHA(
+          (rotary_emb): RotaryEmbedding()
+          (in_proj): Linear(in_features=256, out_features=768, bias=False)
+          (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+          (out_proj): Linear(in_features=256, out_features=256, bias=False)
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GatedMLP(
+          (fc1): Linear(in_features=256, out_features=1024, bias=False)
+          (fc2): Linear(in_features=512, out_features=256, bias=False)
+        )
+      )
+      (20-22): 3 x GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+      )
+      (23): GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GenoMixSparseMoeBlock(
+          (router): Linear(in_features=256, out_features=8, bias=False)
+          (experts): ModuleList(
+            (0-7): 8 x GatedMLP(
+              (fc1): Linear(in_features=256, out_features=1024, bias=False)
+              (fc2): Linear(in_features=512, out_features=256, bias=False)
+            )
+          )
+        )
+      )
+      (24): GenoMixMamba2Block(
+        (mixer): MHA(
+          (rotary_emb): RotaryEmbedding()
+          (in_proj): Linear(in_features=256, out_features=768, bias=False)
+          (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+          (out_proj): Linear(in_features=256, out_features=256, bias=False)
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GatedMLP(
+          (fc1): Linear(in_features=256, out_features=1024, bias=False)
+          (fc2): Linear(in_features=512, out_features=256, bias=False)
+        )
+      )
+      (25-27): 3 x GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+      )
+      (28): GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GenoMixSparseMoeBlock(
+          (router): Linear(in_features=256, out_features=8, bias=False)
+          (experts): ModuleList(
+            (0-7): 8 x GatedMLP(
+              (fc1): Linear(in_features=256, out_features=1024, bias=False)
+              (fc2): Linear(in_features=512, out_features=256, bias=False)
+            )
+          )
+        )
+      )
+      (29): GenoMixMamba2Block(
+        (mixer): MHA(
+          (rotary_emb): RotaryEmbedding()
+          (in_proj): Linear(in_features=256, out_features=768, bias=False)
+          (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+          (out_proj): Linear(in_features=256, out_features=256, bias=False)
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GatedMLP(
+          (fc1): Linear(in_features=256, out_features=1024, bias=False)
+          (fc2): Linear(in_features=512, out_features=256, bias=False)
+        )
+      )
+      (30-32): 3 x GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+      )
+      (33): GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GenoMixSparseMoeBlock(
+          (router): Linear(in_features=256, out_features=8, bias=False)
+          (experts): ModuleList(
+            (0-7): 8 x GatedMLP(
+              (fc1): Linear(in_features=256, out_features=1024, bias=False)
+              (fc2): Linear(in_features=512, out_features=256, bias=False)
+            )
+          )
+        )
+      )
+      (34): GenoMixMamba2Block(
+        (mixer): MHA(
+          (rotary_emb): RotaryEmbedding()
+          (in_proj): Linear(in_features=256, out_features=768, bias=False)
+          (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+          (out_proj): Linear(in_features=256, out_features=256, bias=False)
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GatedMLP(
+          (fc1): Linear(in_features=256, out_features=1024, bias=False)
+          (fc2): Linear(in_features=512, out_features=256, bias=False)
+        )
+      )
+      (35-37): 3 x GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+      )
+      (38): GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GenoMixSparseMoeBlock(
+          (router): Linear(in_features=256, out_features=8, bias=False)
+          (experts): ModuleList(
+            (0-7): 8 x GatedMLP(
+              (fc1): Linear(in_features=256, out_features=1024, bias=False)
+              (fc2): Linear(in_features=512, out_features=256, bias=False)
+            )
+          )
+        )
+      )
+      (39): GenoMixMamba2Block(
+        (mixer): MHA(
+          (rotary_emb): RotaryEmbedding()
+          (in_proj): Linear(in_features=256, out_features=768, bias=False)
+          (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+          (out_proj): Linear(in_features=256, out_features=256, bias=False)
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GatedMLP(
+          (fc1): Linear(in_features=256, out_features=1024, bias=False)
+          (fc2): Linear(in_features=512, out_features=256, bias=False)
+        )
+      )
+      (40-42): 3 x GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+      )
+      (43): GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GenoMixSparseMoeBlock(
+          (router): Linear(in_features=256, out_features=8, bias=False)
+          (experts): ModuleList(
+            (0-7): 8 x GatedMLP(
+              (fc1): Linear(in_features=256, out_features=1024, bias=False)
+              (fc2): Linear(in_features=512, out_features=256, bias=False)
+            )
+          )
+        )
+      )
+      (44): GenoMixMamba2Block(
+        (mixer): MHA(
+          (rotary_emb): RotaryEmbedding()
+          (in_proj): Linear(in_features=256, out_features=768, bias=False)
+          (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+          (out_proj): Linear(in_features=256, out_features=256, bias=False)
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GatedMLP(
+          (fc1): Linear(in_features=256, out_features=1024, bias=False)
+          (fc2): Linear(in_features=512, out_features=256, bias=False)
+        )
+      )
+      (45-47): 3 x GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+      )
+      (48): GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GenoMixSparseMoeBlock(
+          (router): Linear(in_features=256, out_features=8, bias=False)
+          (experts): ModuleList(
+            (0-7): 8 x GatedMLP(
+              (fc1): Linear(in_features=256, out_features=1024, bias=False)
+              (fc2): Linear(in_features=512, out_features=256, bias=False)
+            )
+          )
+        )
+      )
+      (49): GenoMixMamba2Block(
+        (mixer): MHA(
+          (rotary_emb): RotaryEmbedding()
+          (in_proj): Linear(in_features=256, out_features=768, bias=False)
+          (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+          (out_proj): Linear(in_features=256, out_features=256, bias=False)
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GatedMLP(
+          (fc1): Linear(in_features=256, out_features=1024, bias=False)
+          (fc2): Linear(in_features=512, out_features=256, bias=False)
+        )
+      )
+      (50-52): 3 x GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+      )
+      (53): GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GenoMixSparseMoeBlock(
+          (router): Linear(in_features=256, out_features=8, bias=False)
+          (experts): ModuleList(
+            (0-7): 8 x GatedMLP(
+              (fc1): Linear(in_features=256, out_features=1024, bias=False)
+              (fc2): Linear(in_features=512, out_features=256, bias=False)
+            )
+          )
+        )
+      )
+      (54): GenoMixMamba2Block(
+        (mixer): MHA(
+          (rotary_emb): RotaryEmbedding()
+          (in_proj): Linear(in_features=256, out_features=768, bias=False)
+          (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+          (out_proj): Linear(in_features=256, out_features=256, bias=False)
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GatedMLP(
+          (fc1): Linear(in_features=256, out_features=1024, bias=False)
+          (fc2): Linear(in_features=512, out_features=256, bias=False)
+        )
+      )
+      (55-57): 3 x GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+      )
+      (58): GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GenoMixSparseMoeBlock(
+          (router): Linear(in_features=256, out_features=8, bias=False)
+          (experts): ModuleList(
+            (0-7): 8 x GatedMLP(
+              (fc1): Linear(in_features=256, out_features=1024, bias=False)
+              (fc2): Linear(in_features=512, out_features=256, bias=False)
+            )
+          )
+        )
+      )
+      (59): GenoMixMamba2Block(
+        (mixer): MHA(
+          (rotary_emb): RotaryEmbedding()
+          (in_proj): Linear(in_features=256, out_features=768, bias=False)
+          (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+          (out_proj): Linear(in_features=256, out_features=256, bias=False)
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GatedMLP(
+          (fc1): Linear(in_features=256, out_features=1024, bias=False)
+          (fc2): Linear(in_features=512, out_features=256, bias=False)
+        )
+      )
+      (60-62): 3 x GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+      )
+      (63): GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GenoMixSparseMoeBlock(
+          (router): Linear(in_features=256, out_features=8, bias=False)
+          (experts): ModuleList(
+            (0-7): 8 x GatedMLP(
+              (fc1): Linear(in_features=256, out_features=1024, bias=False)
+              (fc2): Linear(in_features=512, out_features=256, bias=False)
+            )
+          )
+        )
+      )
+      (64): GenoMixMamba2Block(
+        (mixer): MHA(
+          (rotary_emb): RotaryEmbedding()
+          (in_proj): Linear(in_features=256, out_features=768, bias=False)
+          (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+          (out_proj): Linear(in_features=256, out_features=256, bias=False)
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GatedMLP(
+          (fc1): Linear(in_features=256, out_features=1024, bias=False)
+          (fc2): Linear(in_features=512, out_features=256, bias=False)
+        )
+      )
+      (65-67): 3 x GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+      )
+      (68): GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GenoMixSparseMoeBlock(
+          (router): Linear(in_features=256, out_features=8, bias=False)
+          (experts): ModuleList(
+            (0-7): 8 x GatedMLP(
+              (fc1): Linear(in_features=256, out_features=1024, bias=False)
+              (fc2): Linear(in_features=512, out_features=256, bias=False)
+            )
+          )
+        )
+      )
+      (69): GenoMixMamba2Block(
+        (mixer): MHA(
+          (rotary_emb): RotaryEmbedding()
+          (in_proj): Linear(in_features=256, out_features=768, bias=False)
+          (conv1d): Conv1d(768, 768, kernel_size=(4,), stride=(1,), padding=(3,), groups=768)
+          (out_proj): Linear(in_features=256, out_features=256, bias=False)
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GatedMLP(
+          (fc1): Linear(in_features=256, out_features=1024, bias=False)
+          (fc2): Linear(in_features=512, out_features=256, bias=False)
+        )
+      )
+      (70): GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+      )
+      (71): GenoMixMamba2Block(
+        (mixer): GenoMixMamba2Extension(
+          (mixer_fwd): Mamba2(
+            (in_proj): Linear(in_features=256, out_features=1168, bias=False)
+            (conv1d): Conv1d(640, 640, kernel_size=(4,), stride=(1,), padding=(3,), groups=640)
+            (act): SiLU()
+            (norm): RMSNorm()
+            (out_proj): Linear(in_features=512, out_features=256, bias=False)
+          )
+        )
+        (norm): RMSNorm()
+        (norm2): RMSNorm()
+        (mlp): GenoMixSparseMoeBlock(
+          (router): Linear(in_features=256, out_features=8, bias=False)
+          (experts): ModuleList(
+            (0-7): 8 x GatedMLP(
+              (fc1): Linear(in_features=256, out_features=1024, bias=False)
+              (fc2): Linear(in_features=512, out_features=256, bias=False)
+            )
+          )
+        )
+      )
+    )
+    (norm_f): RMSNorm()
+  )
+  (lm_head): Linear(in_features=256, out_features=16, bias=False)
+)
+03/01/2025 08:06:44 - INFO - __main__ - num params: 82901056
+03/01/2025 08:06:44 - INFO - __main__ - num trainable params: 82901056
+03/01/2025 08:06:44 - INFO - __main__ - ^^^^^^^^tf32 is set: False
+03/01/2025 08:06:44 - INFO - __main__ - ^^^^^^^^fp16 = False
+03/01/2025 08:06:44 - INFO - __main__ - ^^^^^^^^Learning rate: 0.0006
+03/01/2025 08:06:44 - INFO - __main__ - ^^^^^^^^LR scheduler type : cosine
+03/01/2025 08:06:44 - INFO - __main__ - ^^^^^^^^model config steps: {'moe_num_experts': 8, 'moe_num_experts_per_tok': 2, 'moe_d_intermediate': 512}
+[2025-03-01 08:06:44,344] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-03-01 08:06:44,345] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-03-01 08:06:44,345] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-03-01 08:06:44,345] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+03/01/2025 08:06:49 - INFO - __main__ - >>>>>>>>>>>>>>>>Start training and evaluatoin......
+{'loss': 54.6954, 'grad_norm': 195.66355895996094, 'learning_rate': 8e-06, 'epoch': 0.03378663738491427}
+{'loss': 45.6543, 'grad_norm': 181.76040649414062, 'learning_rate': 1.6e-05, 'epoch': 0.06757327476982854}
+{'loss': 32.6042, 'grad_norm': 36.93079376220703, 'learning_rate': 2.3999999999999997e-05, 'epoch': 0.1013599121547428}
+{'loss': 27.582, 'grad_norm': 29.10105323791504, 'learning_rate': 3.2e-05, 'epoch': 0.13514654953965707}
+{'loss': 26.9726, 'grad_norm': 53.89796447753906, 'learning_rate': 3.9999999999999996e-05, 'epoch': 0.16893318692457132}
+{'eval_loss': 1.3717374801635742, 'eval_accuracy': 0.320915141864121, 'eval_runtime': 444.5972, 'eval_samples_per_second': 134.958, 'eval_steps_per_second': 0.133, 'epoch': 0.16893318692457132}
+{'loss': 26.8959, 'grad_norm': 60.262454986572266, 'learning_rate': 4.7999999999999994e-05, 'epoch': 0.2027198243094856}
+{'loss': 26.7628, 'grad_norm': 41.47843551635742, 'learning_rate': 5.6e-05, 'epoch': 0.23650646169439987}
+{'loss': 26.7733, 'grad_norm': 13.723100662231445, 'learning_rate': 6.4e-05, 'epoch': 0.27029309907931415}
+{'loss': 26.4726, 'grad_norm': 29.268531799316406, 'learning_rate': 7.199999999999999e-05, 'epoch': 0.3040797364642284}
+{'loss': 26.5451, 'grad_norm': 12.320303916931152, 'learning_rate': 7.999999999999999e-05, 'epoch': 0.33786637384914264}
+{'eval_loss': 1.3299009799957275, 'eval_accuracy': 0.37107243052797556, 'eval_runtime': 444.0148, 'eval_samples_per_second': 135.135, 'eval_steps_per_second': 0.133, 'epoch': 0.33786637384914264}
+{'loss': 26.3664, 'grad_norm': 19.32339859008789, 'learning_rate': 8.8e-05, 'epoch': 0.3716530112340569}
+{'loss': 26.1944, 'grad_norm': 32.98078918457031, 'learning_rate': 9.599999999999999e-05, 'epoch': 0.4054396486189712}
+{'loss': 25.8218, 'grad_norm': 28.84345245361328, 'learning_rate': 0.000104, 'epoch': 0.43922628600388547}
+{'loss': 25.1047, 'grad_norm': 36.862239837646484, 'learning_rate': 0.000112, 'epoch': 0.47301292338879974}
+{'loss': 24.3321, 'grad_norm': 53.080604553222656, 'learning_rate': 0.00011999999999999999, 'epoch': 0.506799560773714}
+{'eval_loss': 1.2330602407455444, 'eval_accuracy': 0.4313581042899743, 'eval_runtime': 438.3747, 'eval_samples_per_second': 136.874, 'eval_steps_per_second': 0.135, 'epoch': 0.506799560773714}
+{'loss': 25.4289, 'grad_norm': 49.37228775024414, 'learning_rate': 0.000128, 'epoch': 0.5405861981586283}
+{'loss': 25.2526, 'grad_norm': 29.426513671875, 'learning_rate': 0.00013599999999999997, 'epoch': 0.5743728355435426}
+{'loss': 25.1753, 'grad_norm': 19.372920989990234, 'learning_rate': 0.00014399999999999998, 'epoch': 0.6081594729284568}
+{'loss': 25.2236, 'grad_norm': 16.412721633911133, 'learning_rate': 0.000152, 'epoch': 0.641946110313371}
+{'loss': 25.1424, 'grad_norm': 34.51945495605469, 'learning_rate': 0.00015999999999999999, 'epoch': 0.6757327476982853}
+{'eval_loss': 1.200646996498108, 'eval_accuracy': 0.4431644067387392, 'eval_runtime': 439.5252, 'eval_samples_per_second': 136.515, 'eval_steps_per_second': 0.134, 'epoch': 0.6757327476982853}
+{'loss': 25.039, 'grad_norm': 37.11274337768555, 'learning_rate': 0.000168, 'epoch': 0.7095193850831996}
+{'loss': 24.667, 'grad_norm': 38.86946487426758, 'learning_rate': 0.000176, 'epoch': 0.7433060224681138}
+{'loss': 24.1327, 'grad_norm': 103.21744537353516, 'learning_rate': 0.00018399999999999997, 'epoch': 0.7770926598530281}
+{'loss': 24.7021, 'grad_norm': 31.46803855895996, 'learning_rate': 0.00019199999999999998, 'epoch': 0.8108792972379424}
+{'loss': 24.4263, 'grad_norm': 18.577590942382812, 'learning_rate': 0.00019999999999999998, 'epoch': 0.8446659346228567}
+{'eval_loss': 1.1566665172576904, 'eval_accuracy': 0.4736709981938367, 'eval_runtime': 439.0479, 'eval_samples_per_second': 136.664, 'eval_steps_per_second': 0.134, 'epoch': 0.8446659346228567}
+{'loss': 24.2606, 'grad_norm': 14.852581977844238, 'learning_rate': 0.000208, 'epoch': 0.8784525720077709}
+{'loss': 23.6171, 'grad_norm': 31.24151039123535, 'learning_rate': 0.00021599999999999996, 'epoch': 0.9122392093926852}
+{'loss': 23.1112, 'grad_norm': 33.52849578857422, 'learning_rate': 0.000224, 'epoch': 0.9460258467775995}
+{'loss': 23.8884, 'grad_norm': 20.267005920410156, 'learning_rate': 0.00023199999999999997, 'epoch': 0.9798124841625138}
+{'loss': 22.7334, 'grad_norm': 31.433849334716797, 'learning_rate': 0.00023999999999999998, 'epoch': 1.0135146549539658}
+{'eval_loss': 1.1486941576004028, 'eval_accuracy': 0.4756851865120299, 'eval_runtime': 438.0679, 'eval_samples_per_second': 136.97, 'eval_steps_per_second': 0.135, 'epoch': 1.0135146549539658}
+{'loss': 24.139, 'grad_norm': 8.962898254394531, 'learning_rate': 0.00024799999999999996, 'epoch': 1.04730129233888}
+{'loss': 24.3306, 'grad_norm': 22.84394645690918, 'learning_rate': 0.000256, 'epoch': 1.0810879297237943}
+{'loss': 24.0952, 'grad_norm': 18.599666595458984, 'learning_rate': 0.00026399999999999997, 'epoch': 1.1148745671087086}
+{'loss': 23.8904, 'grad_norm': 34.85255432128906, 'learning_rate': 0.00027199999999999994, 'epoch': 1.1486612044936229}
+{'loss': 23.5786, 'grad_norm': 22.85721206665039, 'learning_rate': 0.00028, 'epoch': 1.1824478418785371}
+{'eval_loss': 1.1091573238372803, 'eval_accuracy': 0.49919766441151214, 'eval_runtime': 436.9773, 'eval_samples_per_second': 137.311, 'eval_steps_per_second': 0.135, 'epoch': 1.1824478418785371}
+{'loss': 23.634, 'grad_norm': 10.650823593139648, 'learning_rate': 0.00028799999999999995, 'epoch': 1.2162344792634512}
+{'loss': 23.502, 'grad_norm': 10.639802932739258, 'learning_rate': 0.000296, 'epoch': 1.2500211166483655}
+{'loss': 22.0337, 'grad_norm': 40.341556549072266, 'learning_rate': 0.000304, 'epoch': 1.2838077540332797}
+{'loss': 23.5967, 'grad_norm': 26.06494903564453, 'learning_rate': 0.000312, 'epoch': 1.317594391418194}
+{'loss': 23.1815, 'grad_norm': 24.6552791595459, 'learning_rate': 0.00031999999999999997, 'epoch': 1.3513810288031083}
+{'eval_loss': 1.1080565452575684, 'eval_accuracy': 0.49600495558587276, 'eval_runtime': 438.3596, 'eval_samples_per_second': 136.878, 'eval_steps_per_second': 0.135, 'epoch': 1.3513810288031083}
+{'loss': 23.038, 'grad_norm': 31.238208770751953, 'learning_rate': 0.00032799999999999995, 'epoch': 1.3851676661880226}
+{'loss': 22.557, 'grad_norm': 34.46886444091797, 'learning_rate': 0.000336, 'epoch': 1.4189543035729368}
+{'loss': 22.294, 'grad_norm': 20.516910552978516, 'learning_rate': 0.000344, 'epoch': 1.4527409409578511}
+{'loss': 22.8571, 'grad_norm': 25.040992736816406, 'learning_rate': 0.000352, 'epoch': 1.4865275783427654}
+{'loss': 21.9371, 'grad_norm': 30.939451217651367, 'learning_rate': 0.00035999999999999997, 'epoch': 1.5203142157276797}
+{'eval_loss': 1.1023672819137573, 'eval_accuracy': 0.5018364490489613, 'eval_runtime': 441.7319, 'eval_samples_per_second': 135.834, 'eval_steps_per_second': 0.134, 'epoch': 1.5203142157276797}
+{'loss': 23.1052, 'grad_norm': 11.378308296203613, 'learning_rate': 0.00036799999999999995, 'epoch': 1.554100853112594}
+{'loss': 23.547, 'grad_norm': 19.137205123901367, 'learning_rate': 0.000376, 'epoch': 1.5878874904975082}
+{'loss': 23.1387, 'grad_norm': 25.668073654174805, 'learning_rate': 0.00038399999999999996, 'epoch': 1.6216741278824225}
+{'loss': 23.1086, 'grad_norm': 19.589405059814453, 'learning_rate': 0.00039199999999999993, 'epoch': 1.6554607652673368}
+{'loss': 23.0835, 'grad_norm': 15.786417961120605, 'learning_rate': 0.00039999999999999996, 'epoch': 1.689247402652251}
+{'eval_loss': 1.0784434080123901, 'eval_accuracy': 0.5205922428848331, 'eval_runtime': 436.7822, 'eval_samples_per_second': 137.373, 'eval_steps_per_second': 0.135, 'epoch': 1.689247402652251}
+{'loss': 23.1266, 'grad_norm': 10.373771667480469, 'learning_rate': 0.000408, 'epoch': 1.7230340400371653}
+{'loss': 23.0063, 'grad_norm': 16.194238662719727, 'learning_rate': 0.000416, 'epoch': 1.7568206774220796}
+{'loss': 22.3071, 'grad_norm': 17.44162368774414, 'learning_rate': 0.00042399999999999995, 'epoch': 1.7906073148069939}
+{'loss': 22.8398, 'grad_norm': 15.443981170654297, 'learning_rate': 0.00043199999999999993, 'epoch': 1.8243939521919081}
+{'loss': 22.8783, 'grad_norm': 6.148198127746582, 'learning_rate': 0.0004399999999999999, 'epoch': 1.8581805895768224}
+{'eval_loss': 1.0571539402008057, 'eval_accuracy': 0.531879110057687, 'eval_runtime': 437.1927, 'eval_samples_per_second': 137.244, 'eval_steps_per_second': 0.135, 'epoch': 1.8581805895768224}
+{'loss': 22.5049, 'grad_norm': 6.677753448486328, 'learning_rate': 0.000448, 'epoch': 1.8919672269617367}
+{'loss': 21.8604, 'grad_norm': 10.820756912231445, 'learning_rate': 0.00045599999999999997, 'epoch': 1.925753864346651}
+{'loss': 21.8006, 'grad_norm': 8.173988342285156, 'learning_rate': 0.00046399999999999995, 'epoch': 1.9595405017315652}
+{'loss': 21.7858, 'grad_norm': 16.902450561523438, 'learning_rate': 0.0004719999999999999, 'epoch': 1.9933271391164795}
+{'loss': 22.1161, 'grad_norm': 7.290197849273682, 'learning_rate': 0.00047999999999999996, 'epoch': 2.0270293099079315}
+{'eval_loss': 1.074476718902588, 'eval_accuracy': 0.525345114758801, 'eval_runtime': 438.3252, 'eval_samples_per_second': 136.889, 'eval_steps_per_second': 0.135, 'epoch': 2.0270293099079315}
+{'loss': 22.7879, 'grad_norm': 7.378282070159912, 'learning_rate': 0.000488, 'epoch': 2.060815947292846}
+{'loss': 23.0147, 'grad_norm': 24.184043884277344, 'learning_rate': 0.0004959999999999999, 'epoch': 2.09460258467776}
+{'loss': 22.8084, 'grad_norm': 19.494482040405273, 'learning_rate': 0.0005039999999999999, 'epoch': 2.1283892220626743}
+{'loss': 22.7801, 'grad_norm': 7.126681327819824, 'learning_rate': 0.000512, 'epoch': 2.1621758594475886}
+{'loss': 22.8982, 'grad_norm': 10.148076057434082, 'learning_rate': 0.00052, 'epoch': 2.195962496832503}
+{'eval_loss': 1.0523958206176758, 'eval_accuracy': 0.5350560487996767, 'eval_runtime': 440.2442, 'eval_samples_per_second': 136.293, 'eval_steps_per_second': 0.134, 'epoch': 2.195962496832503}
+{'loss': 22.4387, 'grad_norm': 9.394989013671875, 'learning_rate': 0.0005279999999999999, 'epoch': 2.229749134217417}
+{'loss': 21.9878, 'grad_norm': 13.798238754272461, 'learning_rate': 0.0005359999999999999, 'epoch': 2.2635357716023314}
+{'loss': 21.9268, 'grad_norm': 8.585383415222168, 'learning_rate': 0.0005439999999999999, 'epoch': 2.2973224089872457}
+{'loss': 22.4805, 'grad_norm': 7.777743339538574, 'learning_rate': 0.000552, 'epoch': 2.33110904637216}
+{'loss': 22.0719, 'grad_norm': 13.63376235961914, 'learning_rate': 0.00056, 'epoch': 2.3648956837570743}
+{'eval_loss': 1.0413846969604492, 'eval_accuracy': 0.5388660716848702, 'eval_runtime': 441.6152, 'eval_samples_per_second': 135.869, 'eval_steps_per_second': 0.134, 'epoch': 2.3648956837570743}
+{'loss': 21.9778, 'grad_norm': 9.191849708557129, 'learning_rate': 0.0005679999999999999, 'epoch': 2.3986823211419885}
+{'loss': 21.755, 'grad_norm': 10.274702072143555, 'learning_rate': 0.0005759999999999999, 'epoch': 2.4324689585269024}
+{'loss': 21.5252, 'grad_norm': 12.768857955932617, 'learning_rate': 0.000584, 'epoch': 2.466255595911817}
+{'loss': 20.5119, 'grad_norm': 13.023523330688477, 'learning_rate': 0.000592, 'epoch': 2.500042233296731}
+{'loss': 21.9106, 'grad_norm': 14.46835708618164, 'learning_rate': 0.0006, 'epoch': 2.5338288706816456}
+{'eval_loss': 1.058694839477539, 'eval_accuracy': 0.5308115177522756, 'eval_runtime': 439.3349, 'eval_samples_per_second': 136.575, 'eval_steps_per_second': 0.134, 'epoch': 2.5338288706816456}
+{'loss': 23.1219, 'grad_norm': 8.01795768737793, 'learning_rate': 0.0005999918038260536, 'epoch': 2.5676155080665595}
+{'loss': 22.8133, 'grad_norm': 12.714529037475586, 'learning_rate': 0.000599967215752063, 'epoch': 2.601402145451474}
+{'loss': 22.6267, 'grad_norm': 10.156004905700684, 'learning_rate': 0.0005999262371215489, 'epoch': 2.635188782836388}
+{'loss': 22.387, 'grad_norm': 10.87378978729248, 'learning_rate': 0.0005998688701736313, 'epoch': 2.6689754202213027}
+{'loss': 22.404, 'grad_norm': 13.017178535461426, 'learning_rate': 0.0005997951180429068, 'epoch': 2.7027620576062166}
+{'eval_loss': 1.0367475748062134, 'eval_accuracy': 0.5450983500940976, 'eval_runtime': 438.8916, 'eval_samples_per_second': 136.713, 'eval_steps_per_second': 0.134, 'epoch': 2.7027620576062166}
+{'loss': 22.379, 'grad_norm': 8.070569038391113, 'learning_rate': 0.0005997049847592773, 'epoch': 2.736548694991131}
+{'loss': 22.1972, 'grad_norm': 9.96550178527832, 'learning_rate': 0.00059959847524773, 'epoch': 2.770335332376045}
+{'loss': 22.1744, 'grad_norm': 9.198001861572266, 'learning_rate': 0.0005994755953280679, 'epoch': 2.8041219697609594}
+{'loss': 22.217, 'grad_norm': 7.5098748207092285, 'learning_rate': 0.0005993363517145925, 'epoch': 2.8379086071458737}
+{'loss': 22.2566, 'grad_norm': 12.678763389587402, 'learning_rate': 0.0005991807520157364, 'epoch': 2.871695244530788}
+{'eval_loss': 1.0186326503753662, 'eval_accuracy': 0.5522944282437245, 'eval_runtime': 435.9044, 'eval_samples_per_second': 137.649, 'eval_steps_per_second': 0.135, 'epoch': 2.871695244530788}
+{'loss': 21.5185, 'grad_norm': 11.556574821472168, 'learning_rate': 0.0005990088047336474, 'epoch': 2.9054818819157022}
+{'loss': 21.5778, 'grad_norm': 8.256988525390625, 'learning_rate': 0.0005988205192637244, 'epoch': 2.9392685193006165}
+{'loss': 21.1267, 'grad_norm': 7.599917411804199, 'learning_rate': 0.0005986159058941039, 'epoch': 2.9730551566855308}
+{'loss': 19.8405, 'grad_norm': 24.714988708496094, 'learning_rate': 0.0005983949758050978, 'epoch': 3.0067573274769828}
+{'loss': 21.8268, 'grad_norm': 13.224286079406738, 'learning_rate': 0.0005981577410685821, 'epoch': 3.040543964861897}
+{'eval_loss': 1.03797447681427, 'eval_accuracy': 0.5422616574234101, 'eval_runtime': 441.3056, 'eval_samples_per_second': 135.965, 'eval_steps_per_second': 0.134, 'epoch': 3.040543964861897}
+{'loss': 22.8202, 'grad_norm': 5.9056267738342285, 'learning_rate': 0.000597904214647338, 'epoch': 3.0743306022468113}
+{'loss': 22.4072, 'grad_norm': 9.357239723205566, 'learning_rate': 0.0005976344103943434, 'epoch': 3.1081172396317256}

@@ -1,0 +1,135 @@
+cyclone001-agent-187
+08/25/2025 12:01:20 - WARNING - __main__ - Process rank: 3, device: cuda:3, n_gpu: 1, distributed training: True, 16-bits training: False
+08/25/2025 12:01:20 - WARNING - __main__ - Process rank: 1, device: cuda:1, n_gpu: 1, distributed training: True, 16-bits training: False
+08/25/2025 12:01:20 - WARNING - __main__ - Process rank: 0, device: cuda:0, n_gpu: 1, distributed training: True, 16-bits training: False
+08/25/2025 12:01:20 - INFO - __main__ - loading last pretrain model from:/home/share/huadjyin/home/baiyong01/repo/genomix/model/mlm/integrated
+08/25/2025 12:01:20 - WARNING - __main__ - Process rank: 2, device: cuda:2, n_gpu: 1, distributed training: True, 16-bits training: False
+08/25/2025 12:01:20 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+08/25/2025 12:01:20 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+08/25/2025 12:01:20 - INFO - __main__ - vocab size load by tokenizer: 10
+08/25/2025 12:01:20 - INFO - __main__ - number of layers: 35
+08/25/2025 12:01:20 - INFO - __main__ - backbone_blocks_idx (end inclusive): ((0, 3), (5, 8), (10, 13), (15, 18), (20, 23), (25, 28), (30, 33))
+08/25/2025 12:01:20 - INFO - __main__ - attn_layer_idx: [4, 9, 14, 19, 24, 29, 34]
+08/25/2025 12:01:20 - INFO - __main__ - ffn_layer_idx: [0, 1, 2, 4, 5, 6, 7, 9, 10, 11, 12, 14, 15, 16, 17, 19, 20, 21, 22, 24, 25, 26, 27, 29, 30, 31, 32, 34]
+08/25/2025 12:01:20 - INFO - __main__ - moe_layer_idx: [3, 8, 13, 18, 23, 28, 33]
+08/25/2025 12:01:20 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+08/25/2025 12:01:20 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+08/25/2025 12:01:21 - INFO - __main__ - Start generate dataset for /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Effect_size/GTEx_Cells_Cultured
+08/25/2025 12:01:21 - INFO - __main__ - generate finetune  dataset is DatasetDict({
+    train: Dataset({
+        features: ['input_ids', 'input_slope', 'variant_type', 'chr', 'pos', 'ref', 'alt', 'location'],
+        num_rows: 93906
+    })
+    vali: Dataset({
+        features: ['input_ids', 'input_slope', 'variant_type', 'chr', 'pos', 'ref', 'alt', 'location'],
+        num_rows: 10434
+    })
+})
+08/25/2025 12:01:21 - INFO - __main__ - train_dataset info is Dataset({
+    features: ['input_ids', 'input_slope', 'variant_type', 'chr', 'pos', 'ref', 'alt', 'location'],
+    num_rows: 10434
+})
+08/25/2025 12:01:24 - WARNING - bitsandbytes.cextension - Could not find the bitsandbytes CUDA binary at PosixPath('/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cuda118.so')
+08/25/2025 12:01:24 - ERROR - bitsandbytes.cextension - Could not load bitsandbytes native library: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+08/25/2025 12:01:24 - WARNING - bitsandbytes.cextension - 
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+08/25/2025 12:01:24 - WARNING - bitsandbytes.cextension - Could not find the bitsandbytes CUDA binary at PosixPath('/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cuda118.so')
+08/25/2025 12:01:24 - ERROR - bitsandbytes.cextension - Could not load bitsandbytes native library: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+08/25/2025 12:01:24 - WARNING - bitsandbytes.cextension - 
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+08/25/2025 12:01:24 - WARNING - bitsandbytes.cextension - Could not find the bitsandbytes CUDA binary at PosixPath('/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cuda118.so')
+08/25/2025 12:01:24 - ERROR - bitsandbytes.cextension - Could not load bitsandbytes native library: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+08/25/2025 12:01:24 - WARNING - bitsandbytes.cextension - 
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+08/25/2025 12:01:24 - WARNING - bitsandbytes.cextension - Could not find the bitsandbytes CUDA binary at PosixPath('/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cuda118.so')
+08/25/2025 12:01:24 - ERROR - bitsandbytes.cextension - Could not load bitsandbytes native library: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+08/25/2025 12:01:24 - WARNING - bitsandbytes.cextension - 
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+State_dict Length of GenomixInfeModelAF is:3604
+State_dict Length of GenomixInfeModelAF is:3604
+State_dict Length of GenomixInfeModelAF is:3604
+State_dict Length of GenomixInfeModelAF is:3604
+08/25/2025 12:01:25 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3604
+08/25/2025 12:01:25 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3604
+08/25/2025 12:01:25 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3604
+08/25/2025 12:01:25 - INFO - __main__ - Complete the loading of weights from :/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/ft_EffectSize_Cells_Cultured/inter/genomix-masked_lm-1024/best_model
+08/25/2025 12:01:25 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3604
+08/25/2025 12:01:26 - INFO - __main__ - finetuning model size: 120.2M parameters
+08/25/2025 12:01:59 - INFO - __main__ - mse: 0.0577898770570755, r2_score: 0.6353187358821515, pearsonr: 0.8003702371369392, spearmanr:0.7882165994560603
+08/25/2025 12:02:19 - INFO - __main__ - mse: 0.06779609620571136, r2_score: 0.6294647552382013, pearsonr: 0.8008651866243823, spearmanr:0.7874054186464443
+08/25/2025 12:02:39 - INFO - __main__ - mse: 0.07449429482221603, r2_score: 0.6141392159469985, pearsonr: 0.7886151447757555, spearmanr:0.782264170492727
+08/25/2025 12:02:58 - INFO - __main__ - mse: 0.06656239926815033, r2_score: 0.6300391547317621, pearsonr: 0.8040037276988938, spearmanr:0.8044793294825272
+08/25/2025 12:03:05 - INFO - __main__ - mse: 0.03906125947833061, r2_score: 0.7793691532295566, pearsonr: 0.8921646368314956, spearmanr:0.8730742941269257
+08/25/2025 12:03:07 - INFO - __main__ - vals datasets totale metrics is below:
+08/25/2025 12:03:07 - INFO - __main__ - 整体mse: 0.06747285276651382
+08/25/2025 12:03:07 - INFO - __main__ - 整体pearsonr: 0.796137706742324
+08/25/2025 12:03:07 - INFO - __main__ - 整体r2_score: 0.6268301010131836
+08/25/2025 12:03:07 - INFO - __main__ - 整体spearmanr: 0.7792403175136977

@@ -1,0 +1,9 @@
+03/05/2025 20:56:35 - INFO - __main__ - start Traverse the variation data!!!
+03/05/2025 20:56:38 - INFO - __main__ - begin process chr1 ,length of the total sequence is248956422
+03/05/2025 21:01:41 - INFO - __main__ - There are 0 variants onchr1 
+03/05/2025 21:01:48 - INFO - __main__ - There was no mutation in the 0 fragment of chromosome chr1
+03/05/2025 21:01:48 - INFO - __main__ - There was no mutation in the 1 fragment of chromosome chr1
+03/05/2025 21:01:48 - INFO - __main__ - There was no mutation in the 2 fragment of chromosome chr1
+03/05/2025 21:01:48 - INFO - __main__ - There was no mutation in the 3 fragment of chromosome chr1
+03/05/2025 21:01:48 - INFO - __main__ - There was no mutation in the 4 fragment of chromosome chr1
+03/05/2025 21:01:48 - INFO - __main__ - There was no mutation in the 5 fragment of chromosome chr1

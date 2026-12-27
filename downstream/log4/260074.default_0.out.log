@@ -1,0 +1,33 @@
+
+07/23/2025 23:12:50 - INFO - __main__ - The number of total seamples is ：3248876
+07/23/2025 23:12:50 - INFO - __main__ - The number of cases where CLNSIG_id equals 0 is ：1106974
+07/23/2025 23:12:50 - INFO - __main__ - The number of cases where CLNSIG_id equals 1 is ：163672
+07/23/2025 23:12:50 - INFO - __main__ - The number of cases where CLNSIG_id equals 2 is ：1724064
+07/23/2025 23:12:50 - INFO - __main__ - CLNSIG list 为空的数是：261 
+07/23/2025 23:12:50 - INFO - __main__ - AF 为空的数是：1466625 ; AF不为空的数量是：1528346 , 占比为：0.48969589354955356
+07/23/2025 23:12:50 - INFO - __main__ - SNV的变异数目为：2994971，snv 占的比例为：0.9218483561699492
+07/23/2025 23:12:50 - INFO - __main__ - af 高频：126904, af 低频：1401442
+========================================
+特征 'AF' 的统计信息:
+ mean: 0.017985
+median: 0.000026
+  std: 0.094740
+  min: 0.000000
+  max: 1.000000
+  25%: 0.000013
+  75%: 0.000100
+========================================
+
+详细分布描述:
+count    1.528346e+06
+mean     1.798467e-02
+std      9.473956e-02
+min      0.000000e+00
+25%      1.313000e-05
+50%      2.629000e-05
+75%      1.000000e-04
+max      1.000000e+00
+Name: AF, dtype: float64
+
+Shapiro-Wilk正态性检验: statistic=0.189650, p-value=0.000000
+数据可能不符合正态分布

@@ -1,0 +1,219 @@
+cyclone001-agent-51
+08/30/2025 22:44:04 - WARNING - __main__ - Process rank: 1, device: cuda:1, n_gpu: 1, distributed training: True, 16-bits training: False
+08/30/2025 22:44:04 - WARNING - __main__ - Process rank: 3, device: cuda:3, n_gpu: 1, distributed training: True, 16-bits training: False
+08/30/2025 22:44:04 - WARNING - __main__ - Process rank: 0, device: cuda:0, n_gpu: 1, distributed training: True, 16-bits training: False
+08/30/2025 22:44:04 - WARNING - __main__ - Process rank: 2, device: cuda:2, n_gpu: 1, distributed training: True, 16-bits training: False
+08/30/2025 22:44:04 - INFO - __main__ - loading last pretrain model from:/home/share/huadjyin/home/baiyong01/repo/genomix/model/mlm/integrated
+08/30/2025 22:44:04 - INFO - __main__ - vocab size load by tokenizer: 10
+08/30/2025 22:44:04 - INFO - __main__ - number of layers: 35
+08/30/2025 22:44:04 - INFO - __main__ - backbone_blocks_idx (end inclusive): ((0, 3), (5, 8), (10, 13), (15, 18), (20, 23), (25, 28), (30, 33))
+08/30/2025 22:44:04 - INFO - __main__ - attn_layer_idx: [4, 9, 14, 19, 24, 29, 34]
+08/30/2025 22:44:04 - INFO - __main__ - ffn_layer_idx: [0, 1, 2, 4, 5, 6, 7, 9, 10, 11, 12, 14, 15, 16, 17, 19, 20, 21, 22, 24, 25, 26, 27, 29, 30, 31, 32, 34]
+08/30/2025 22:44:04 - INFO - __main__ - moe_layer_idx: [3, 8, 13, 18, 23, 28, 33]
+08/30/2025 22:44:04 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+08/30/2025 22:44:04 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+08/30/2025 22:44:04 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+08/30/2025 22:44:04 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+08/30/2025 22:44:05 - INFO - __main__ - Start generate dataset for /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809
+08/30/2025 22:44:07 - INFO - __main__ - generate finetune  dataset is DatasetDict({
+    train: Dataset({
+        features: ['input_ids', 'input_ner', 'variant_type', 'variant_id', 'gene_name', 'CLNSIG_id', 'CLNSIG', 'AF', 'AF_id', 'MC', 'chr', 'pos', 'ref', 'alt', 'location'],
+        num_rows: 13691914
+    })
+    vali: Dataset({
+        features: ['input_ids', 'input_ner', 'variant_type', 'variant_id', 'gene_name', 'CLNSIG_id', 'CLNSIG', 'AF', 'AF_id', 'MC', 'chr', 'pos', 'ref', 'alt', 'location'],
+        num_rows: 1521324
+    })
+    test: Dataset({
+        features: ['input_ids', 'input_ner', 'variant_type', 'variant_id', 'gene_name', 'CLNSIG_id', 'CLNSIG', 'AF', 'AF_id', 'MC', 'chr', 'pos', 'ref', 'alt', 'location'],
+        num_rows: 200390
+    })
+})
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #0 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00000_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #1 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00001_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #2 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00002_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #3 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00003_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #4 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00004_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #5 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00005_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #6 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00006_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #7 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00007_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #8 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00008_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #9 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00009_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #10 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00010_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #11 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00011_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #12 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00012_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #13 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00013_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #14 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00014_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #15 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00015_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #16 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00016_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #17 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00017_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #18 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00018_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #19 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00019_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #20 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00020_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #21 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00021_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #22 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00022_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #23 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00023_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #24 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00024_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #25 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00025_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #26 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00026_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #27 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00027_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #28 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00028_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #29 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00029_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #30 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00030_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #31 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00031_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #32 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00032_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #33 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00033_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #34 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00034_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #35 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00035_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #36 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00036_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #37 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00037_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #38 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00038_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Process #39 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_00039_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Loading cached processed dataset at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar0706_gnoad41_l024_tokened_vusintest_809/test/cache-ac185391c553666b_*_of_00040.arrow
+08/30/2025 22:44:07 - INFO - datasets.arrow_dataset - Concatenating 40 shards
+08/30/2025 22:44:09 - WARNING - bitsandbytes.cextension - Could not find the bitsandbytes CUDA binary at PosixPath('/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cuda118.so')
+08/30/2025 22:44:09 - WARNING - bitsandbytes.cextension - Could not find the bitsandbytes CUDA binary at PosixPath('/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cuda118.so')
+08/30/2025 22:44:09 - WARNING - bitsandbytes.cextension - Could not find the bitsandbytes CUDA binary at PosixPath('/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cuda118.so')
+08/30/2025 22:44:09 - ERROR - bitsandbytes.cextension - Could not load bitsandbytes native library: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+08/30/2025 22:44:09 - ERROR - bitsandbytes.cextension - Could not load bitsandbytes native library: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+08/30/2025 22:44:09 - ERROR - bitsandbytes.cextension - Could not load bitsandbytes native library: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+08/30/2025 22:44:09 - WARNING - bitsandbytes.cextension - 
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+08/30/2025 22:44:09 - WARNING - bitsandbytes.cextension - 
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+08/30/2025 22:44:09 - WARNING - bitsandbytes.cextension - 
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+08/30/2025 22:44:10 - WARNING - bitsandbytes.cextension - Could not find the bitsandbytes CUDA binary at PosixPath('/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cuda118.so')
+08/30/2025 22:44:10 - ERROR - bitsandbytes.cextension - Could not load bitsandbytes native library: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+08/30/2025 22:44:10 - WARNING - bitsandbytes.cextension - 
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+3604
+3604
+3604
+3604
+08/30/2025 22:44:11 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3604
+08/30/2025 22:44:11 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3604
+08/30/2025 22:44:11 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3604
+08/30/2025 22:44:11 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3604
+08/30/2025 22:44:11 - INFO - __main__ - Complete the loading of weights from :/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/combine_ner_clnsig_829/inter/genomix-masked_lm-1024/best_model/
+08/30/2025 22:44:12 - INFO - __main__ - finetuning model size: 120.1M parameters
+08/30/2025 22:45:39 - INFO - __main__ - accuracy: 0.9990071614583333 , auc: 0.9231345104268491 , f1:0.9985552400728146 ,mcc:  0.06926095041462625, recall_score:0.015
+08/30/2025 22:45:39 - INFO - __main__ - accuracy: 0.9033333333333333 , auc: 0.9522482945819494 , f1:0.9155082070707071 ,mcc:  0.5795351512827975, recall_score:0.8431372549019608
+08/30/2025 22:45:53 - INFO - __main__ - accuracy: 0.9990087890625 , auc: 0.9182576572173347 , f1:0.9985560985414029 ,mcc:  0.07053951866690157, recall_score:0.015
+08/30/2025 22:45:53 - INFO - __main__ - accuracy: 0.94 , auc: 0.9611203358501207 , f1:0.9424327821711 ,mcc:  0.6934714707334158, recall_score:0.7966101694915254
+08/30/2025 22:46:07 - INFO - __main__ - accuracy: 0.9989860026041667 , auc: 0.9171374551971326 , f1:0.9985411226583745 ,mcc:  0.052075746309783885, recall_score:0.013333333333333334
+08/30/2025 22:46:07 - INFO - __main__ - accuracy: 0.8916666666666667 , auc: 0.9289409121811356 , f1:0.9007520564759909 ,mcc:  0.54040904477365, recall_score:0.7301587301587301
+08/30/2025 22:46:21 - INFO - __main__ - accuracy: 0.9989876302083334 , auc: 0.9266106169219072 , f1:0.9985359697121593 ,mcc:  0.04179750402772727, recall_score:0.01
+08/30/2025 22:46:22 - INFO - __main__ - accuracy: 0.9 , auc: 0.9281902370114582 , f1:0.910903616290033 ,mcc:  0.4741172307842266, recall_score:0.6739130434782609
+08/30/2025 22:46:36 - INFO - __main__ - accuracy: 0.998994140625 , auc: 0.9220873981753015 , f1:0.9985270246438633 ,mcc:  0.01722949132888144, recall_score:0.0033333333333333335
+08/30/2025 22:46:37 - INFO - __main__ - accuracy: 0.9233333333333333 , auc: 0.9579790712884237 , f1:0.9311582824464476 ,mcc:  0.5749064734605385, recall_score:0.7727272727272727
+08/30/2025 22:46:51 - INFO - __main__ - accuracy: 0.9989827473958334 , auc: 0.9224282149451504 , f1:0.9985334411381782 ,mcc:  0.04004762032248673, recall_score:0.01
+08/30/2025 22:46:52 - INFO - __main__ - accuracy: 0.91 , auc: 0.9319974813881996 , f1:0.9183481232761721 ,mcc:  0.5313603207906662, recall_score:0.7142857142857143
+08/30/2025 22:47:06 - INFO - __main__ - accuracy: 0.9990006510416667 , auc: 0.9259378964374931 , f1:0.998539647402311 ,mcc:  0.041492429101630535, recall_score:0.008333333333333333
+08/30/2025 22:47:08 - INFO - __main__ - accuracy: 0.92 , auc: 0.9631410872994498 , f1:0.928562177719151 ,mcc:  0.5928755542972263, recall_score:0.8085106382978723
+08/30/2025 22:47:22 - INFO - __main__ - accuracy: 0.9989973958333334 , auc: 0.9287678016726404 , f1:0.9985530751382199 ,mcc:  0.06783729200891496, recall_score:0.016666666666666666
+08/30/2025 22:47:23 - INFO - __main__ - accuracy: 0.9433333333333334 , auc: 0.966163167776071 , f1:0.9493544620517097 ,mcc:  0.6849521738271529, recall_score:0.9047619047619048
+08/30/2025 22:47:37 - INFO - __main__ - accuracy: 0.9989973958333334 , auc: 0.9126434818616271 , f1:0.9985410293194322 ,mcc:  0.046103610441429486, recall_score:0.01
+08/30/2025 22:47:38 - INFO - __main__ - accuracy: 0.9316666666666666 , auc: 0.9476902173913043 , f1:0.9375433577686395 ,mcc:  0.6337370168448155, recall_score:0.8125
+08/30/2025 22:47:52 - INFO - __main__ - accuracy: 0.9989990234375 , auc: 0.920488884815901 , f1:0.9985326205502403 ,mcc:  0.026556850090615255, recall_score:0.005
+08/30/2025 22:47:53 - INFO - __main__ - accuracy: 0.9033333333333333 , auc: 0.9322922922922923 , f1:0.9163982746225736 ,mcc:  0.5375808424864745, recall_score:0.8
+08/30/2025 22:48:07 - INFO - __main__ - accuracy: 0.9989778645833334 , auc: 0.917458770500706 , f1:0.998524888290263 ,mcc:  0.026991317675048487, recall_score:0.006666666666666667
+08/30/2025 22:48:08 - INFO - __main__ - accuracy: 0.9116666666666666 , auc: 0.9507503367899997 , f1:0.9202937118814416 ,mcc:  0.6276045511662002, recall_score:0.847457627118644
+08/30/2025 22:48:22 - INFO - __main__ - accuracy: 0.998994140625 , auc: 0.9211922599652438 , f1:0.9985483773302269 ,mcc:  0.061029629619937215, recall_score:0.015
+08/30/2025 22:48:23 - INFO - __main__ - accuracy: 0.9133333333333333 , auc: 0.9348463069438302 , f1:0.9176525705015188 ,mcc:  0.618969484669446, recall_score:0.75
+08/30/2025 22:48:36 - INFO - __main__ - accuracy: 0.9990152994791667 , auc: 0.9287305582708807 , f1:0.9985655822948257 ,mcc:  0.08626102636412808, recall_score:0.018333333333333333
+08/30/2025 22:48:38 - INFO - __main__ - accuracy: 0.92 , auc: 0.9535279399499583 , f1:0.926669615214507 ,mcc:  0.6182011390589276, recall_score:0.8
+08/30/2025 22:48:52 - INFO - __main__ - accuracy: 0.99900390625 , auc: 0.9227663625502335 , f1:0.9985413253754761 ,mcc:  0.0433543666311143, recall_score:0.008333333333333333
+08/30/2025 22:48:53 - INFO - __main__ - accuracy: 0.9283333333333333 , auc: 0.9694094094094095 , f1:0.9357092123020101 ,mcc:  0.6153219037932194, recall_score:0.8222222222222222
+08/30/2025 22:49:06 - INFO - __main__ - accuracy: 0.9990071614583333 , auc: 0.9289060062995547 , f1:0.9985671685621983 ,mcc:  0.0882602791758482, recall_score:0.021666666666666667
+08/30/2025 22:49:08 - INFO - __main__ - accuracy: 0.92 , auc: 0.9378482068390325 , f1:0.9249533582089553 ,mcc:  0.5885153827874422, recall_score:0.7272727272727273
+08/30/2025 22:49:22 - INFO - __main__ - accuracy: 0.9989811197916667 , auc: 0.921492325133051 , f1:0.9985295860982558 ,mcc:  0.03379898006402623, recall_score:0.008333333333333333
+08/30/2025 22:49:23 - INFO - __main__ - accuracy: 0.915 , auc: 0.9323095205448146 , f1:0.9272246042877179 ,mcc:  0.5500382211494925, recall_score:0.8205128205128205
+08/30/2025 22:49:37 - INFO - __main__ - accuracy: 0.9989990234375 , auc: 0.9197078337134789 , f1:0.9985388085345126 ,mcc:  0.040646167222830924, recall_score:0.008333333333333333
+08/30/2025 22:49:38 - INFO - __main__ - accuracy: 0.9233333333333333 , auc: 0.9531054680524305 , f1:0.9305866283249461 ,mcc:  0.6236453730656613, recall_score:0.8235294117647058
+08/30/2025 22:49:52 - INFO - __main__ - accuracy: 0.9989827473958334 , auc: 0.9273851458129684 , f1:0.9985364392640194 ,mcc:  0.04553513988009927, recall_score:0.011666666666666667
+08/30/2025 22:49:53 - INFO - __main__ - accuracy: 0.91 , auc: 0.9640966195682822 , f1:0.9182285714285715 ,mcc:  0.6093777575717264, recall_score:0.8135593220338984
+08/30/2025 22:50:07 - INFO - __main__ - accuracy: 0.9989908854166667 , auc: 0.9205092198870425 , f1:0.9985406772050465 ,mcc:  0.04880251943270154, recall_score:0.011666666666666667
+08/30/2025 22:50:08 - INFO - __main__ - accuracy: 0.9083333333333333 , auc: 0.9595736607912801 , f1:0.9164780507970958 ,mcc:  0.5517181121210806, recall_score:0.7358490566037735
+08/30/2025 22:50:22 - INFO - __main__ - accuracy: 0.99900390625 , auc: 0.9287128638535898 , f1:0.9985474634483412 ,mcc:  0.05587003467142403, recall_score:0.011666666666666667
+08/30/2025 22:50:23 - INFO - __main__ - accuracy: 0.9216666666666666 , auc: 0.9874038612462722 , f1:0.9325605981568422 ,mcc:  0.6552129104577079, recall_score:0.9565217391304348
+08/30/2025 22:50:37 - INFO - __main__ - accuracy: 0.9989892578125 , auc: 0.9261978372434018 , f1:0.9985398294069104 ,mcc:  0.04809358503761116, recall_score:0.011666666666666667
+08/30/2025 22:50:38 - INFO - __main__ - accuracy: 0.9166666666666666 , auc: 0.9566972477064221 , f1:0.9244159928122193 ,mcc:  0.6163094037212056, recall_score:0.8181818181818182
+08/30/2025 22:50:52 - INFO - __main__ - accuracy: 0.9989990234375 , auc: 0.9189018518518518 , f1:0.9985418729112691 ,mcc:  0.0469572571210618, recall_score:0.01
+08/30/2025 22:50:53 - INFO - __main__ - accuracy: 0.9116666666666666 , auc: 0.9665567199699386 , f1:0.9253289503045337 ,mcc:  0.6071214915047786, recall_score:0.9302325581395349
+08/30/2025 22:51:07 - INFO - __main__ - accuracy: 0.9989990234375 , auc: 0.918863788421853 , f1:0.9985326205502403 ,mcc:  0.026556850090615255, recall_score:0.005
+08/30/2025 22:51:08 - INFO - __main__ - accuracy: 0.91 , auc: 0.9282482482482483 , f1:0.92 ,mcc:  0.5237720824339479, recall_score:0.7333333333333333
+08/30/2025 22:51:23 - INFO - __main__ - accuracy: 0.9989778645833334 , auc: 0.9272117777234713 , f1:0.9985157071792257 ,mcc:  0.007238906043975222, recall_score:0.0016666666666666668
+08/30/2025 22:51:23 - INFO - __main__ - accuracy: 0.9183333333333333 , auc: 0.9322122122122122 , f1:0.9271888774010993 ,mcc:  0.5667285206834388, recall_score:0.7777777777777778
+08/30/2025 22:51:37 - INFO - __main__ - accuracy: 0.9989794921875 , auc: 0.9134750244379277 , f1:0.9985317558696641 ,mcc:  0.03899453345041465, recall_score:0.01
+08/30/2025 22:51:38 - INFO - __main__ - accuracy: 0.9066666666666666 , auc: 0.9295690623245368 , f1:0.9158011070351806 ,mcc:  0.5500313013793361, recall_score:0.75
+08/30/2025 22:51:47 - INFO - __main__ - accuracy: 0.9990011160714286 , auc: 0.9175781514952023 , f1:0.9985455740029061 ,mcc:  0.053270656463098746, recall_score:0.011428571428571429
+08/30/2025 22:51:48 - INFO - __main__ - accuracy: 0.92 , auc: 0.9248466257668712 , f1:0.9289937106918239 ,mcc:  0.5421456700627438, recall_score:0.75

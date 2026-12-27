@@ -1,0 +1,81 @@
+{
+  "MA1642.2": {
+    "matrix_id": "MA1642.2",
+    "name": "NEUROG2",
+    "base_id": "MA1642",
+    "version": 2,
+    "collection": "CORE",
+    "sequence_logo": "https://jaspar.elixir.no/static/logos/svg/MA1642.2.svg",
+    "versions_url": "https://jaspar.elixir.no/api/v1/matrix/MA1642/versions",
+    "sites_url": null,
+    "pfm": {
+      "A": [
+        278.0,
+        33720.0,
+        400.0,
+        32746.0,
+        649.0,
+        280.0,
+        1523.0
+      ],
+      "C": [
+        33559.0,
+        211.0,
+        793.0,
+        952.0,
+        904.0,
+        205.0,
+        2966.0
+      ],
+      "G": [
+        317.0,
+        301.0,
+        30392.0,
+        418.0,
+        323.0,
+        33422.0,
+        24998.0
+      ],
+      "T": [
+        237.0,
+        159.0,
+        2806.0,
+        275.0,
+        32515.0,
+        484.0,
+        4904.0
+      ]
+    },
+    "class": [
+      "Basic helix-loop-helix factors (bHLH)"
+    ],
+    "family": [
+      "Tal-related"
+    ],
+    "tfe_id": [],
+    "medline": [
+      "19389376"
+    ],
+    "pazar_tf_id": [],
+    "comment": "TF has several motif variants.",
+    "remap_tf_name": "NEUROG2",
+    "source": "ReMap",
+    "tax_group": "vertebrates",
+    "type": "ChIP-seq",
+    "tfe_ids": [],
+    "pubmed_ids": [
+      "19389376"
+    ],
+    "pazar_tf_ids": [],
+    "uniprot_ids": [
+      "Q9H2A3"
+    ],
+    "species": [
+      {
+        "tax_id": 9606,
+        "name": "Homo sapiens"
+      }
+    ],
+    "tffm": null
+  }
+}

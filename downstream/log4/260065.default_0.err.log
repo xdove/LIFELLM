@@ -1,0 +1,2 @@
+/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/pro_clinvardata_byEvery.py:370: UserWarning: scipy.stats.shapiro: For N > 5000, computed p-value may not be accurate. Current N is 1617734.
+  stat, p = stats_test.shapiro(continuous_data)

@@ -1,0 +1,49 @@
+Loading libs/nccl/2.17.1-1_cuda11.0
+  ERROR: Module cannot be loaded due to a conflict.
+    HINT: Might try "module unload libs/nccl" first.
+W0807 22:31:56.172000 70374800969984 torch/distributed/run.py:779] 
+W0807 22:31:56.172000 70374800969984 torch/distributed/run.py:779] *****************************************
+W0807 22:31:56.172000 70374800969984 torch/distributed/run.py:779] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0807 22:31:56.172000 70374800969984 torch/distributed/run.py:779] *****************************************
+Process #0 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00000_of_00030.arrow
+Process #1 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00001_of_00030.arrow
+Process #2 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00002_of_00030.arrow
+Process #3 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00003_of_00030.arrow
+Process #4 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00004_of_00030.arrow
+Process #5 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00005_of_00030.arrow
+Process #6 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00006_of_00030.arrow
+Process #7 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00007_of_00030.arrow
+Process #8 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00008_of_00030.arrow
+Process #9 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00009_of_00030.arrow
+Process #10 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00010_of_00030.arrow
+Process #11 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00011_of_00030.arrow
+Process #12 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00012_of_00030.arrow
+Process #13 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00013_of_00030.arrow
+Process #14 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00014_of_00030.arrow
+Process #15 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00015_of_00030.arrow
+Process #16 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00016_of_00030.arrow
+Process #17 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00017_of_00030.arrow
+Process #18 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00018_of_00030.arrow
+Process #19 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00019_of_00030.arrow
+Process #20 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00020_of_00030.arrow
+Process #21 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00021_of_00030.arrow
+Process #22 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00022_of_00030.arrow
+Process #23 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00023_of_00030.arrow
+Process #24 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00024_of_00030.arrow
+Process #25 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00025_of_00030.arrow
+Process #26 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00026_of_00030.arrow
+Process #27 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00027_of_00030.arrow
+Process #28 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00028_of_00030.arrow
+Process #29 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_00029_of_00030.arrow
+Loading cached processed dataset at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinvar_Gnomad41_SNV_1024_tokened_718/train/cache-935ae08be290f428_*_of_00030.arrow
+Concatenating 30 shards
+[INFO|modeling_utils.py:3950] 2025-08-07 22:32:32,178 >> loading weights file /home/share/huadjyin/home/baiyong01/repo/genomix/model/mlm/integrated/checkpoint-16000/pytorch_model.bin
+[INFO|modeling_utils.py:4849] 2025-08-07 22:32:34,327 >> All model checkpoint weights were used when initializing GenoMixForMaskedLM.
+
+[INFO|modeling_utils.py:4857] 2025-08-07 22:32:34,327 >> All the weights of GenoMixForMaskedLM were initialized from the model checkpoint at /home/share/huadjyin/home/baiyong01/repo/genomix/model/mlm/integrated/checkpoint-16000.
+If your task is similar to the task the model of the checkpoint was trained on, you can already use GenoMixForMaskedLM for predictions without further training.
+W0807 22:33:45.915000 70374800969984 torch/distributed/elastic/agent/server/api.py:688] Received Signals.SIGTERM death signal, shutting down workers
+W0807 22:33:45.917000 70374800969984 torch/distributed/elastic/multiprocessing/api.py:858] Sending process 1041244 closing signal SIGTERM
+W0807 22:33:45.917000 70374800969984 torch/distributed/elastic/multiprocessing/api.py:858] Sending process 1041245 closing signal SIGTERM
+W0807 22:33:45.918000 70374800969984 torch/distributed/elastic/multiprocessing/api.py:858] Sending process 1041246 closing signal SIGTERM
+W0807 22:33:45.918000 70374800969984 torch/distributed/elastic/multiprocessing/api.py:858] Sending process 1041247 closing signal SIGTERM

@@ -1,0 +1,1540 @@
+cyclone001-agent-27
+--nproc_per_node 4 --nnodes 2 --node_rank 0 --master_addr cyclone001-agent-27 --master_port 30342
+
+torchrun.sh ---------------
+NNODES=2, 
+HOST=cyclone001-agent-27,
+HOSTFILE=/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/log3/231868.nodefile, 
+MASTER_IP=cyclone001-agent-27, 
+HOST_RANK=1, 
+NODE_RANK=0
+---------------------------
+06/22/2025 11:28:10 - WARNING - __main__ - Process rank: 2, device: cuda:2, n_gpu: 1, distributed training: True, 16-bits training: False
+06/22/2025 11:28:10 - WARNING - __main__ - Process rank: 0, device: cuda:0, n_gpu: 1, distributed training: True, 16-bits training: False
+06/22/2025 11:28:10 - WARNING - __main__ - Process rank: 3, device: cuda:3, n_gpu: 1, distributed training: True, 16-bits training: False
+06/22/2025 11:28:10 - INFO - __main__ - loading last pretrain model from:/home/share/huadjyin/home/xiaodefu/project/genomix/model_output/combine_T2T/genomix-masked_lm-1024-sr2-ks2-downsample
+06/22/2025 11:28:10 - INFO - __main__ - Start generate dataset for /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427
+06/22/2025 11:28:10 - WARNING - __main__ - Process rank: 1, device: cuda:1, n_gpu: 1, distributed training: True, 16-bits training: False
+06/22/2025 11:28:14 - INFO - __main__ - generate finetune  dataset is DatasetDict({
+    train: Dataset({
+        features: ['input_ids', 'input_ner', 'variant_type', 'gene_name', 'CLNSIG', 'CLNSIG_id', 'AF', 'chr', 'pos', 'ref', 'alt', 'location'],
+        num_rows: 11975248
+    })
+    val: Dataset({
+        features: ['input_ids', 'input_ner', 'variant_type', 'gene_name', 'CLNSIG', 'CLNSIG_id', 'AF', 'chr', 'pos', 'ref', 'alt', 'location'],
+        num_rows: 1496906
+    })
+    test: Dataset({
+        features: ['input_ids', 'input_ner', 'variant_type', 'gene_name', 'CLNSIG', 'CLNSIG_id', 'AF', 'chr', 'pos', 'ref', 'alt', 'location'],
+        num_rows: 1496906
+    })
+})
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #0 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00000_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #1 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00001_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #2 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00002_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #3 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00003_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #4 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00004_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #5 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00005_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #6 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00006_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #7 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00007_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #8 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00008_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #9 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00009_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #10 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00010_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #11 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00011_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #12 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00012_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #13 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00013_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #14 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00014_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #15 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00015_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #16 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00016_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #17 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00017_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #18 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00018_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #19 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00019_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #20 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00020_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #21 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00021_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #22 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00022_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #23 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00023_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #24 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00024_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #25 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00025_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #26 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00026_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #27 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00027_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #28 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00028_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #29 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00029_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #30 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00030_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #31 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00031_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #32 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00032_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #33 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00033_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #34 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00034_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #35 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00035_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #36 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00036_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #37 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00037_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #38 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00038_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Process #39 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_00039_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Loading cached processed dataset at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-2a7f51d73f957814_*_of_00040.arrow
+06/22/2025 11:28:15 - INFO - datasets.arrow_dataset - Concatenating 40 shards
+06/22/2025 11:28:15 - INFO - __main__ - train_dataset  dataset is Dataset({
+    features: ['input_ids', 'input_ner', 'variant_type', 'gene_name', 'CLNSIG', 'CLNSIG_id', 'AF', 'chr', 'pos', 'ref', 'alt', 'location'],
+    num_rows: 6114554
+})
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #0 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00000_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #1 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00001_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #2 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00002_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #3 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00003_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #4 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00004_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #5 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00005_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #6 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00006_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #7 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00007_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #8 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00008_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #9 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00009_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #10 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00010_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #11 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00011_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #12 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00012_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #13 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00013_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #14 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00014_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #15 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00015_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #16 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00016_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #17 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00017_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #18 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00018_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #19 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00019_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #20 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00020_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #21 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00021_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #22 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00022_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #23 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00023_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #24 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00024_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #25 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00025_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #26 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00026_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #27 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00027_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #28 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00028_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #29 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00029_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #30 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00030_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #31 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00031_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #32 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00032_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #33 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00033_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #34 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00034_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #35 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00035_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #36 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00036_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #37 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00037_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #38 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00038_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Process #39 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_00039_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Loading cached processed dataset at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-3ed5058ce6750304_*_of_00040.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Concatenating 40 shards
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Loading cached processed dataset at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/train/cache-26b601eab35863da.arrow
+06/22/2025 11:28:16 - INFO - datasets.arrow_dataset - Loading cached processed dataset at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/val/cache-7cc377cd5b1e87e3.arrow
+06/22/2025 11:28:16 - INFO - __main__ - eval_dataset  dataset is Dataset({
+    features: ['input_ids', 'input_ner', 'variant_type', 'gene_name', 'CLNSIG', 'CLNSIG_id', 'AF', 'chr', 'pos', 'ref', 'alt', 'location', 'AF_class'],
+    num_rows: 763984
+})
+06/22/2025 11:28:16 - INFO - __main__ -  train dataset after downsample is: Dataset({
+    features: ['input_ids', 'AF_class', 'location'],
+    num_rows: 6114554
+})
+06/22/2025 11:28:20 - INFO - __main__ - train dataset is: 0
+06/22/2025 11:28:20 - INFO - __main__ - train dataset is: Dataset({
+    features: ['input_ids', 'AF_class', 'location'],
+    num_rows: 50000
+})
+06/22/2025 11:28:20 - INFO - __main__ - vocab size load by tokenizer: 10
+06/22/2025 11:28:20 - INFO - __main__ - number of layers: 35
+06/22/2025 11:28:20 - INFO - __main__ - backbone_blocks_idx (end inclusive): ((0, 3), (5, 8), (10, 13), (15, 18), (20, 23), (25, 28), (30, 33))
+06/22/2025 11:28:20 - INFO - __main__ - attn_layer_idx: [4, 9, 14, 19, 24, 29, 34]
+06/22/2025 11:28:20 - INFO - __main__ - ffn_layer_idx: [0, 1, 2, 4, 5, 6, 7, 9, 10, 11, 12, 14, 15, 16, 17, 19, 20, 21, 22, 24, 25, 26, 27, 29, 30, 31, 32, 34]
+06/22/2025 11:28:20 - INFO - __main__ - moe_layer_idx: [3, 8, 13, 18, 23, 28, 33]
+06/22/2025 11:28:20 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+06/22/2025 11:28:20 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+06/22/2025 11:28:20 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+06/22/2025 11:28:21 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+06/22/2025 11:28:22 - WARNING - bitsandbytes.cextension - Could not find the bitsandbytes CUDA binary at PosixPath('/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cuda118.so')
+06/22/2025 11:28:22 - ERROR - bitsandbytes.cextension - Could not load bitsandbytes native library: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+06/22/2025 11:28:22 - WARNING - bitsandbytes.cextension - 
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+06/22/2025 11:28:22 - INFO - __main__ - device: cpu
+06/22/2025 11:28:22 - WARNING - bitsandbytes.cextension - Could not find the bitsandbytes CUDA binary at PosixPath('/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cuda118.so')
+06/22/2025 11:28:22 - ERROR - bitsandbytes.cextension - Could not load bitsandbytes native library: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+06/22/2025 11:28:22 - WARNING - bitsandbytes.cextension - 
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+06/22/2025 11:28:22 - INFO - __main__ - num params: 118093952
+06/22/2025 11:28:23 - INFO - __main__ - num trainable params: 118093952
+06/22/2025 11:28:23 - INFO - __main__ - ^^^^^^^^tf32 is set: False
+06/22/2025 11:28:23 - INFO - __main__ - ^^^^^^^^fp16 = False
+06/22/2025 11:28:23 - INFO - __main__ - ^^^^^^^^Learning rate: 0.0003
+06/22/2025 11:28:23 - INFO - __main__ - ^^^^^^^^LR scheduler type : cosine
+06/22/2025 11:28:23 - INFO - __main__ - training model from : /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class4/restart_dict/checkpoint-19500
+06/22/2025 11:28:23 - WARNING - bitsandbytes.cextension - Could not find the bitsandbytes CUDA binary at PosixPath('/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cuda118.so')
+06/22/2025 11:28:23 - ERROR - bitsandbytes.cextension - Could not load bitsandbytes native library: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+06/22/2025 11:28:23 - WARNING - bitsandbytes.cextension - 
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+06/22/2025 11:28:23 - WARNING - bitsandbytes.cextension - Could not find the bitsandbytes CUDA binary at PosixPath('/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cuda118.so')
+06/22/2025 11:28:23 - ERROR - bitsandbytes.cextension - Could not load bitsandbytes native library: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+06/22/2025 11:28:23 - WARNING - bitsandbytes.cextension - 
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+06/22/2025 11:28:23 - INFO - __main__ - length of state_dict of GenomixPeftCLNSIGTwo: 3598
+06/22/2025 11:28:24 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+06/22/2025 11:28:24 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+06/22/2025 11:28:24 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+06/22/2025 11:28:24 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+06/22/2025 11:28:24 - INFO - __main__ - finetuning model size: 120.1M parameters
+06/22/2025 11:28:24 - INFO - __main__ - circle_0>>>>>>>>>>>>>>>>>>>>>>>>start!!!!
+下采样后类别分布: [446958 446958]
+下采样后类别分布: [446958 446958]
+06/22/2025 11:29:32 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+06/22/2025 11:29:33 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+下采样后类别分布: [446958 446958]
+[2025-06-22 11:29:33,791] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+06/22/2025 11:29:33 - WARNING - accelerate.utils.other - Detected kernel version 4.19.90, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+下采样后类别分布: [446958 446958]
+[2025-06-22 11:29:34,395] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+06/22/2025 11:29:34 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+06/22/2025 11:29:35 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+[2025-06-22 11:29:35,973] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-06-22 11:29:36,087] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+06/22/2025 11:29:40 - INFO - __main__ - >>>>>>>>>>>>>>>>Start finetuning and evaluatoin......
+cyclone001-agent-27:2554303:2554303 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-27:2554303:2554303 [0] NCCL INFO Bootstrap : Using eth0:172.16.6.251<0>
+cyclone001-agent-27:2554303:2554303 [0] NCCL INFO NET/Plugin : dlerror=libnccl-net.so: cannot open shared object file: No such file or directory No plugin found (libnccl-net.so), using internal implementation
+cyclone001-agent-27:2554303:2554303 [0] NCCL INFO cudaDriverVersion 12020
+cyclone001-agent-27:2554306:2554306 [3] NCCL INFO cudaDriverVersion 12020
+cyclone001-agent-27:2554304:2554304 [1] NCCL INFO cudaDriverVersion 12020
+NCCL version 2.20.5+cuda11.8
+cyclone001-agent-27:2554306:2554306 [3] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-27:2554304:2554304 [1] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-27:2554306:2554306 [3] NCCL INFO Bootstrap : Using eth0:172.16.6.251<0>
+cyclone001-agent-27:2554304:2554304 [1] NCCL INFO Bootstrap : Using eth0:172.16.6.251<0>
+cyclone001-agent-27:2554306:2554306 [3] NCCL INFO NET/Plugin : dlerror=libnccl-net.so: cannot open shared object file: No such file or directory No plugin found (libnccl-net.so), using internal implementation
+cyclone001-agent-27:2554304:2554304 [1] NCCL INFO NET/Plugin : dlerror=libnccl-net.so: cannot open shared object file: No such file or directory No plugin found (libnccl-net.so), using internal implementation
+cyclone001-agent-27:2554305:2554305 [2] NCCL INFO cudaDriverVersion 12020
+cyclone001-agent-27:2554305:2554305 [2] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-27:2554305:2554305 [2] NCCL INFO Bootstrap : Using eth0:172.16.6.251<0>
+cyclone001-agent-27:2554303:2558994 [0] NCCL INFO NCCL_IB_DISABLE set by environment to 0.
+cyclone001-agent-27:2554305:2554305 [2] NCCL INFO NET/Plugin : dlerror=libnccl-net.so: cannot open shared object file: No such file or directory No plugin found (libnccl-net.so), using internal implementation
+cyclone001-agent-27:2554304:2558996 [1] NCCL INFO NCCL_IB_DISABLE set by environment to 0.
+cyclone001-agent-27:2554306:2558995 [3] NCCL INFO NCCL_IB_DISABLE set by environment to 0.
+cyclone001-agent-27:2554303:2558994 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-27:2554303:2558994 [0] NCCL INFO NCCL_IB_HCA set to mlx5_0:1,mlx5_1:1,mlx5_2:1,mlx5_3:1
+cyclone001-agent-27:2554304:2558996 [1] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-27:2554304:2558996 [1] NCCL INFO NCCL_IB_HCA set to mlx5_0:1,mlx5_1:1,mlx5_2:1,mlx5_3:1
+cyclone001-agent-27:2554306:2558995 [3] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-27:2554306:2558995 [3] NCCL INFO NCCL_IB_HCA set to mlx5_0:1,mlx5_1:1,mlx5_2:1,mlx5_3:1
+cyclone001-agent-27:2554304:2558996 [1] NCCL INFO NET/IB : Using [0]={[0] mlx5_0:1/RoCE, [1] mlx5_1:1/RoCE} [1]={[2] mlx5_2:1/RoCE, [3] mlx5_3:1/RoCE} [RO]; OOB eth0:172.16.6.251<0>
+cyclone001-agent-27:2554303:2558994 [0] NCCL INFO NET/IB : Using [0]={[0] mlx5_0:1/RoCE, [1] mlx5_1:1/RoCE} [1]={[2] mlx5_2:1/RoCE, [3] mlx5_3:1/RoCE} [RO]; OOB eth0:172.16.6.251<0>
+cyclone001-agent-27:2554304:2558996 [1] NCCL INFO Using non-device net plugin version 0
+cyclone001-agent-27:2554304:2558996 [1] NCCL INFO Using network IB
+cyclone001-agent-27:2554303:2558994 [0] NCCL INFO Using non-device net plugin version 0
+cyclone001-agent-27:2554306:2558995 [3] NCCL INFO NET/IB : Using [0]={[0] mlx5_0:1/RoCE, [1] mlx5_1:1/RoCE} [1]={[2] mlx5_2:1/RoCE, [3] mlx5_3:1/RoCE} [RO]; OOB eth0:172.16.6.251<0>
+cyclone001-agent-27:2554303:2558994 [0] NCCL INFO Using network IB
+cyclone001-agent-27:2554306:2558995 [3] NCCL INFO Using non-device net plugin version 0
+cyclone001-agent-27:2554306:2558995 [3] NCCL INFO Using network IB
+cyclone001-agent-27:2554305:2558997 [2] NCCL INFO NCCL_IB_DISABLE set by environment to 0.
+cyclone001-agent-27:2554305:2558997 [2] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-27:2554305:2558997 [2] NCCL INFO NCCL_IB_HCA set to mlx5_0:1,mlx5_1:1,mlx5_2:1,mlx5_3:1
+cyclone001-agent-27:2554305:2558997 [2] NCCL INFO NET/IB : Using [0]={[0] mlx5_0:1/RoCE, [1] mlx5_1:1/RoCE} [1]={[2] mlx5_2:1/RoCE, [3] mlx5_3:1/RoCE} [RO]; OOB eth0:172.16.6.251<0>
+cyclone001-agent-27:2554305:2558997 [2] NCCL INFO Using non-device net plugin version 0
+cyclone001-agent-27:2554305:2558997 [2] NCCL INFO Using network IB
+cyclone001-agent-27:2554303:2558994 [0] NCCL INFO comm 0x238b32c0 rank 0 nranks 8 cudaDev 0 nvmlDev 0 busId 1000 commId 0xb7c93957ecddd026 - Init START
+cyclone001-agent-27:2554305:2558997 [2] NCCL INFO comm 0x3c8c4680 rank 2 nranks 8 cudaDev 2 nvmlDev 2 busId 81000 commId 0xb7c93957ecddd026 - Init START
+cyclone001-agent-27:2554304:2558996 [1] NCCL INFO comm 0x342f2e00 rank 1 nranks 8 cudaDev 1 nvmlDev 1 busId 2000 commId 0xb7c93957ecddd026 - Init START
+cyclone001-agent-27:2554306:2558995 [3] NCCL INFO comm 0x12dda100 rank 3 nranks 8 cudaDev 3 nvmlDev 3 busId 82000 commId 0xb7c93957ecddd026 - Init START
+cyclone001-agent-27:2554304:2558996 [1] NCCL INFO Setting affinity for GPU 1 to ffffffff
+cyclone001-agent-27:2554306:2558995 [3] NCCL INFO Setting affinity for GPU 3 to ffffffff,00000000,00000000
+cyclone001-agent-27:2554303:2558994 [0] NCCL INFO Setting affinity for GPU 0 to ffffffff
+cyclone001-agent-27:2554305:2558997 [2] NCCL INFO Setting affinity for GPU 2 to ffffffff,00000000,00000000
+cyclone001-agent-27:2554306:2558995 [3] NCCL INFO comm 0x12dda100 rank 3 nRanks 8 nNodes 2 localRanks 4 localRank 3 MNNVL 0
+cyclone001-agent-27:2554303:2558994 [0] NCCL INFO comm 0x238b32c0 rank 0 nRanks 8 nNodes 2 localRanks 4 localRank 0 MNNVL 0
+cyclone001-agent-27:2554305:2558997 [2] NCCL INFO comm 0x3c8c4680 rank 2 nRanks 8 nNodes 2 localRanks 4 localRank 2 MNNVL 0
+cyclone001-agent-27:2554304:2558996 [1] NCCL INFO comm 0x342f2e00 rank 1 nRanks 8 nNodes 2 localRanks 4 localRank 1 MNNVL 0
+cyclone001-agent-27:2554306:2558995 [3] NCCL INFO Trees [0] -1/-1/-1->3->2 [1] -1/-1/-1->3->2
+cyclone001-agent-27:2554303:2558994 [0] NCCL INFO Channel 00/02 :    0   1   2   3   4   5   6   7
+cyclone001-agent-27:2554305:2558997 [2] NCCL INFO Trees [0] 3/-1/-1->2->1 [1] 3/-1/-1->2->1
+cyclone001-agent-27:2554304:2558996 [1] NCCL INFO Trees [0] 2/-1/-1->1->0 [1] 2/-1/-1->1->0
+cyclone001-agent-27:2554306:2558995 [3] NCCL INFO P2P Chunksize set to 131072
+cyclone001-agent-27:2554303:2558994 [0] NCCL INFO Channel 01/02 :    0   1   2   3   4   5   6   7
+cyclone001-agent-27:2554305:2558997 [2] NCCL INFO P2P Chunksize set to 131072
+cyclone001-agent-27:2554304:2558996 [1] NCCL INFO P2P Chunksize set to 131072
+cyclone001-agent-27:2554303:2558994 [0] NCCL INFO Trees [0] 1/4/-1->0->-1 [1] 1/-1/-1->0->4
+cyclone001-agent-27:2554303:2558994 [0] NCCL INFO P2P Chunksize set to 131072
+cyclone001-agent-27:2554303:2558994 [0] NCCL INFO Channel 00/0 : 7[3] -> 0[0] [receive] via NET/IB/0
+cyclone001-agent-27:2554303:2558994 [0] NCCL INFO Channel 01/0 : 7[3] -> 0[0] [receive] via NET/IB/0
+cyclone001-agent-27:2554303:2558994 [0] NCCL INFO Channel 00 : 0[0] -> 1[1] via SHM/direct/direct
+cyclone001-agent-27:2554304:2558996 [1] NCCL INFO Channel 00 : 1[1] -> 2[2] via SHM/direct/direct
+cyclone001-agent-27:2554303:2558994 [0] NCCL INFO Channel 01 : 0[0] -> 1[1] via SHM/direct/direct
+cyclone001-agent-27:2554304:2558996 [1] NCCL INFO Channel 01 : 1[1] -> 2[2] via SHM/direct/direct
+cyclone001-agent-27:2554305:2558997 [2] NCCL INFO Channel 00 : 2[2] -> 3[3] via SHM/direct/direct
+cyclone001-agent-27:2554305:2558997 [2] NCCL INFO Channel 01 : 2[2] -> 3[3] via SHM/direct/direct
+cyclone001-agent-27:2554306:2558995 [3] NCCL INFO Channel 00/0 : 3[3] -> 4[0] [send] via NET/IB/0
+cyclone001-agent-27:2554306:2558995 [3] NCCL INFO Channel 01/0 : 3[3] -> 4[0] [send] via NET/IB/0
+cyclone001-agent-27:2554303:2561559 [0] NCCL INFO NCCL_IB_GID_INDEX set by environment to 3.
+cyclone001-agent-27:2554306:2561556 [3] NCCL INFO NCCL_IB_GID_INDEX set by environment to 3.
+cyclone001-agent-27:2554303:2561559 [0] NCCL INFO NCCL_IB_TIMEOUT set by environment to 23.
+cyclone001-agent-27:2554303:2561559 [0] NCCL INFO NCCL_IB_RETRY_CNT set by environment to 7.
+cyclone001-agent-27:2554306:2561556 [3] NCCL INFO NCCL_IB_TIMEOUT set by environment to 23.
+cyclone001-agent-27:2554306:2561556 [3] NCCL INFO NCCL_IB_RETRY_CNT set by environment to 7.
+cyclone001-agent-27:2554304:2558996 [1] NCCL INFO Connected all rings
+cyclone001-agent-27:2554303:2558994 [0] NCCL INFO Connected all rings
+cyclone001-agent-27:2554303:2558994 [0] NCCL INFO Channel 00/0 : 4[0] -> 0[0] [receive] via NET/IB/0
+cyclone001-agent-27:2554303:2558994 [0] NCCL INFO Channel 01/0 : 4[0] -> 0[0] [receive] via NET/IB/0
+cyclone001-agent-27:2554303:2558994 [0] NCCL INFO Channel 00/0 : 0[0] -> 4[0] [send] via NET/IB/0
+cyclone001-agent-27:2554303:2558994 [0] NCCL INFO Channel 01/0 : 0[0] -> 4[0] [send] via NET/IB/0
+cyclone001-agent-27:2554305:2558997 [2] NCCL INFO Connected all rings
+cyclone001-agent-27:2554306:2558995 [3] NCCL INFO Connected all rings
+cyclone001-agent-27:2554306:2558995 [3] NCCL INFO Channel 00 : 3[3] -> 2[2] via SHM/direct/direct
+cyclone001-agent-27:2554306:2558995 [3] NCCL INFO Channel 01 : 3[3] -> 2[2] via SHM/direct/direct
+cyclone001-agent-27:2554304:2558996 [1] NCCL INFO Channel 00 : 1[1] -> 0[0] via SHM/direct/direct
+cyclone001-agent-27:2554304:2558996 [1] NCCL INFO Channel 01 : 1[1] -> 0[0] via SHM/direct/direct
+cyclone001-agent-27:2554305:2558997 [2] NCCL INFO Channel 00 : 2[2] -> 1[1] via SHM/direct/direct
+cyclone001-agent-27:2554305:2558997 [2] NCCL INFO Channel 01 : 2[2] -> 1[1] via SHM/direct/direct
+cyclone001-agent-27:2554306:2558995 [3] NCCL INFO Connected all trees
+cyclone001-agent-27:2554306:2558995 [3] NCCL INFO threadThresholds 8/8/64 | 64/8/64 | 512 | 512
+cyclone001-agent-27:2554306:2558995 [3] NCCL INFO 2 coll channels, 0 collnet channels, 0 nvls channels, 2 p2p channels, 1 p2p channels per peer
+cyclone001-agent-27:2554305:2558997 [2] NCCL INFO Connected all trees
+cyclone001-agent-27:2554305:2558997 [2] NCCL INFO threadThresholds 8/8/64 | 64/8/64 | 512 | 512
+cyclone001-agent-27:2554305:2558997 [2] NCCL INFO 2 coll channels, 0 collnet channels, 0 nvls channels, 2 p2p channels, 1 p2p channels per peer
+cyclone001-agent-27:2554303:2558994 [0] NCCL INFO Connected all trees
+cyclone001-agent-27:2554304:2558996 [1] NCCL INFO Connected all trees
+cyclone001-agent-27:2554304:2558996 [1] NCCL INFO threadThresholds 8/8/64 | 64/8/64 | 512 | 512
+cyclone001-agent-27:2554304:2558996 [1] NCCL INFO 2 coll channels, 0 collnet channels, 0 nvls channels, 2 p2p channels, 1 p2p channels per peer
+cyclone001-agent-27:2554303:2558994 [0] NCCL INFO threadThresholds 8/8/64 | 64/8/64 | 512 | 512
+cyclone001-agent-27:2554303:2558994 [0] NCCL INFO 2 coll channels, 0 collnet channels, 0 nvls channels, 2 p2p channels, 1 p2p channels per peer
+cyclone001-agent-27:2554303:2558994 [0] NCCL INFO comm 0x238b32c0 rank 0 nranks 8 cudaDev 0 nvmlDev 0 busId 1000 commId 0xb7c93957ecddd026 - Init COMPLETE
+cyclone001-agent-27:2554304:2558996 [1] NCCL INFO comm 0x342f2e00 rank 1 nranks 8 cudaDev 1 nvmlDev 1 busId 2000 commId 0xb7c93957ecddd026 - Init COMPLETE
+cyclone001-agent-27:2554305:2558997 [2] NCCL INFO comm 0x3c8c4680 rank 2 nranks 8 cudaDev 2 nvmlDev 2 busId 81000 commId 0xb7c93957ecddd026 - Init COMPLETE
+cyclone001-agent-27:2554306:2558995 [3] NCCL INFO comm 0x12dda100 rank 3 nranks 8 cudaDev 3 nvmlDev 3 busId 82000 commId 0xb7c93957ecddd026 - Init COMPLETE
+{'loss': 2.1115, 'grad_norm': 5.490270137786865, 'learning_rate': 5.999999999999999e-06, 'epoch': 0.0859106529209622}
+{'loss': 2.096, 'grad_norm': 5.68204402923584, 'learning_rate': 1.1999999999999999e-05, 'epoch': 0.1718213058419244}
+{'loss': 2.0528, 'grad_norm': 5.795652389526367, 'learning_rate': 1.7999999999999997e-05, 'epoch': 0.25773195876288657}
+{'loss': 2.0409, 'grad_norm': 5.552232265472412, 'learning_rate': 2.3999999999999997e-05, 'epoch': 0.3436426116838488}
+{'loss': 2.0488, 'grad_norm': 6.277630805969238, 'learning_rate': 2.9999999999999997e-05, 'epoch': 0.42955326460481097}
+{'eval_loss': 0.3399941027164459, 'eval_accuracy': 0.86108, 'eval_auc': 0.9436474902331814, 'eval_f1': 0.8879107486328313, 'eval_mcc': 0.49190575124445757, 'eval_recall': 0.0008408984375, 'eval_runtime': 85.3212, 'eval_samples_per_second': 586.021, 'eval_steps_per_second': 1.535, 'epoch': 0.42955326460481097}
+{'loss': 2.023, 'grad_norm': 5.8153276443481445, 'learning_rate': 3.5999999999999994e-05, 'epoch': 0.5154639175257731}
+{'loss': 2.0128, 'grad_norm': 6.134463310241699, 'learning_rate': 4.2e-05, 'epoch': 0.6013745704467354}
+{'loss': 1.9957, 'grad_norm': 5.951544761657715, 'learning_rate': 4.7999999999999994e-05, 'epoch': 0.6872852233676976}
+{'loss': 1.9795, 'grad_norm': 6.109012603759766, 'learning_rate': 5.399999999999999e-05, 'epoch': 0.7731958762886598}
+{'loss': 1.9506, 'grad_norm': 5.95611572265625, 'learning_rate': 5.9999999999999995e-05, 'epoch': 0.8591065292096219}
+{'eval_loss': 0.35940778255462646, 'eval_accuracy': 0.8564, 'eval_auc': 0.9429395648530083, 'eval_f1': 0.884742493344187, 'eval_mcc': 0.4893842474583815, 'eval_recall': 0.000836328125, 'eval_runtime': 85.692, 'eval_samples_per_second': 583.485, 'eval_steps_per_second': 1.529, 'epoch': 0.8591065292096219}
+{'loss': 1.9794, 'grad_norm': 6.216423988342285, 'learning_rate': 6.599999999999999e-05, 'epoch': 0.9450171821305842}
+{'loss': 2.0054, 'grad_norm': 5.786497592926025, 'learning_rate': 7.199999999999999e-05, 'epoch': 1.034364261168385}
+{'loss': 1.9031, 'grad_norm': 6.727432727813721, 'learning_rate': 7.8e-05, 'epoch': 1.120274914089347}
+{'loss': 1.9499, 'grad_norm': 6.1533684730529785, 'learning_rate': 8.4e-05, 'epoch': 1.2061855670103092}
+{'loss': 1.889, 'grad_norm': 5.856021881103516, 'learning_rate': 8.999999999999999e-05, 'epoch': 1.2920962199312716}
+{'eval_loss': 0.3713798522949219, 'eval_accuracy': 0.85376, 'eval_auc': 0.9435728341786142, 'eval_f1': 0.882937177209082, 'eval_mcc': 0.4874884941276949, 'eval_recall': 0.00083375, 'eval_runtime': 85.4295, 'eval_samples_per_second': 585.278, 'eval_steps_per_second': 1.533, 'epoch': 1.2920962199312716}
+{'loss': 1.9109, 'grad_norm': 5.8191351890563965, 'learning_rate': 9.599999999999999e-05, 'epoch': 1.3780068728522337}
+{'loss': 1.9259, 'grad_norm': 6.118434429168701, 'learning_rate': 0.000102, 'epoch': 1.463917525773196}
+{'loss': 1.8947, 'grad_norm': 6.03151798248291, 'learning_rate': 0.00010799999999999998, 'epoch': 1.5498281786941581}
+{'loss': 1.8985, 'grad_norm': 7.044712066650391, 'learning_rate': 0.00011399999999999999, 'epoch': 1.6357388316151202}
+{'loss': 1.8835, 'grad_norm': 6.082054615020752, 'learning_rate': 0.00011999999999999999, 'epoch': 1.7216494845360826}
+{'eval_loss': 0.3710014522075653, 'eval_accuracy': 0.8528, 'eval_auc': 0.9439312145527747, 'eval_f1': 0.8822785761476135, 'eval_mcc': 0.4867482148186382, 'eval_recall': 0.0008328125, 'eval_runtime': 85.1261, 'eval_samples_per_second': 587.364, 'eval_steps_per_second': 1.539, 'epoch': 1.7216494845360826}
+{'loss': 1.8212, 'grad_norm': 6.15067195892334, 'learning_rate': 0.00012599999999999997, 'epoch': 1.8075601374570447}
+{'loss': 1.8548, 'grad_norm': 6.806312084197998, 'learning_rate': 0.00013199999999999998, 'epoch': 1.8934707903780068}
+{'loss': 1.8915, 'grad_norm': 6.02707576751709, 'learning_rate': 0.000138, 'epoch': 1.9793814432989691}
+{'loss': 1.9035, 'grad_norm': 7.118686676025391, 'learning_rate': 0.00014399999999999998, 'epoch': 2.06872852233677}
+{'loss': 1.8542, 'grad_norm': 8.542459487915039, 'learning_rate': 0.00015, 'epoch': 2.154639175257732}
+{'eval_loss': 0.3422878384590149, 'eval_accuracy': 0.8652, 'eval_auc': 0.9423332890393179, 'eval_f1': 0.8908342434474031, 'eval_mcc': 0.49869280100349556, 'eval_recall': 0.000844921875, 'eval_runtime': 87.4583, 'eval_samples_per_second': 571.701, 'eval_steps_per_second': 1.498, 'epoch': 2.154639175257732}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500
+
+
+
+{'loss': 1.8075, 'grad_norm': 6.549728870391846, 'learning_rate': 0.000156, 'epoch': 2.240549828178694}
+{'loss': 1.808, 'grad_norm': 6.915409088134766, 'learning_rate': 0.000162, 'epoch': 2.3264604810996565}
+{'loss': 1.8089, 'grad_norm': 7.023929595947266, 'learning_rate': 0.000168, 'epoch': 2.4123711340206184}
+{'loss': 1.8443, 'grad_norm': 6.1053056716918945, 'learning_rate': 0.00017399999999999997, 'epoch': 2.4982817869415808}
+{'loss': 1.7818, 'grad_norm': 6.484671115875244, 'learning_rate': 0.00017999999999999998, 'epoch': 2.584192439862543}
+{'eval_loss': 0.3754199743270874, 'eval_accuracy': 0.85804, 'eval_auc': 0.941803403269196, 'eval_f1': 0.8858531122106881, 'eval_mcc': 0.4902417263663168, 'eval_recall': 0.0008379296875, 'eval_runtime': 84.9781, 'eval_samples_per_second': 588.387, 'eval_steps_per_second': 1.542, 'epoch': 2.584192439862543}
+{'loss': 1.7992, 'grad_norm': 6.2068047523498535, 'learning_rate': 0.000186, 'epoch': 2.670103092783505}
+{'loss': 1.7961, 'grad_norm': 5.933745384216309, 'learning_rate': 0.00019199999999999998, 'epoch': 2.7560137457044673}
+{'loss': 1.8034, 'grad_norm': 6.347911834716797, 'learning_rate': 0.000198, 'epoch': 2.8419243986254297}
+{'loss': 1.7881, 'grad_norm': 7.0923848152160645, 'learning_rate': 0.000204, 'epoch': 2.927835051546392}
+{'loss': 1.8054, 'grad_norm': 6.291967391967773, 'learning_rate': 0.00020999999999999998, 'epoch': 3.0171821305841924}
+{'eval_loss': 0.3883315324783325, 'eval_accuracy': 0.85316, 'eval_auc': 0.9411238184179479, 'eval_f1': 0.8824384753314065, 'eval_mcc': 0.48399947001372395, 'eval_recall': 0.0008331640625, 'eval_runtime': 84.9105, 'eval_samples_per_second': 588.855, 'eval_steps_per_second': 1.543, 'epoch': 3.0171821305841924}
+{'loss': 1.742, 'grad_norm': 6.3453593254089355, 'learning_rate': 0.00021599999999999996, 'epoch': 3.1030927835051547}
+{'loss': 1.6919, 'grad_norm': 6.653618335723877, 'learning_rate': 0.00022199999999999998, 'epoch': 3.189003436426117}
+{'loss': 1.762, 'grad_norm': 7.456301212310791, 'learning_rate': 0.00022799999999999999, 'epoch': 3.274914089347079}
+{'loss': 1.79, 'grad_norm': 7.929916858673096, 'learning_rate': 0.000234, 'epoch': 3.3608247422680413}
+{'loss': 1.7874, 'grad_norm': 6.95539665222168, 'learning_rate': 0.00023999999999999998, 'epoch': 3.4467353951890036}
+{'eval_loss': 0.4222254157066345, 'eval_accuracy': 0.83942, 'eval_auc': 0.9394624058659615, 'eval_f1': 0.8728765929574593, 'eval_mcc': 0.4692713689035092, 'eval_recall': 0.00081974609375, 'eval_runtime': 85.9255, 'eval_samples_per_second': 581.9, 'eval_steps_per_second': 1.525, 'epoch': 3.4467353951890036}
+{'loss': 1.7711, 'grad_norm': 7.815251350402832, 'learning_rate': 0.00024599999999999996, 'epoch': 3.5326460481099655}
+{'loss': 1.7303, 'grad_norm': 6.7890095710754395, 'learning_rate': 0.00025199999999999995, 'epoch': 3.618556701030928}
+{'loss': 1.7142, 'grad_norm': 7.0653252601623535, 'learning_rate': 0.000258, 'epoch': 3.70446735395189}
+{'loss': 1.7891, 'grad_norm': 6.455466270446777, 'learning_rate': 0.00026399999999999997, 'epoch': 3.790378006872852}
+{'loss': 1.7469, 'grad_norm': 6.773869037628174, 'learning_rate': 0.00027, 'epoch': 3.8762886597938144}
+{'eval_loss': 0.3716338276863098, 'eval_accuracy': 0.86212, 'eval_auc': 0.9403961663281479, 'eval_f1': 0.8885866346376475, 'eval_mcc': 0.49159438707292147, 'eval_recall': 0.0008419140625, 'eval_runtime': 85.2387, 'eval_samples_per_second': 586.588, 'eval_steps_per_second': 1.537, 'epoch': 3.8762886597938144}
+{'loss': 1.7684, 'grad_norm': 6.945873737335205, 'learning_rate': 0.000276, 'epoch': 3.9621993127147768}
+{'loss': 1.7708, 'grad_norm': 7.848772048950195, 'learning_rate': 0.00028199999999999997, 'epoch': 4.051546391752577}
+{'loss': 1.7082, 'grad_norm': 7.4582200050354, 'learning_rate': 0.00028799999999999995, 'epoch': 4.13745704467354}
+{'loss': 1.7094, 'grad_norm': 7.724465847015381, 'learning_rate': 0.000294, 'epoch': 4.223367697594502}
+{'loss': 1.9046, 'grad_norm': 7.5925188064575195, 'learning_rate': 0.0003, 'epoch': 4.309278350515464}
+{'eval_loss': 0.3973642587661743, 'eval_accuracy': 0.83858, 'eval_auc': 0.9404775367898703, 'eval_f1': 0.8722958490614235, 'eval_mcc': 0.4685795441906046, 'eval_recall': 0.00081892578125, 'eval_runtime': 86.3117, 'eval_samples_per_second': 579.295, 'eval_steps_per_second': 1.518, 'epoch': 4.309278350515464}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+
+{'train_runtime': 14924.2882, 'train_samples_per_second': 257.299, 'train_steps_per_second': 0.067, 'train_loss': 1.8661228637695313, 'epoch': 4.309278350515464}
+***** train metrics *****
+  epoch                    =     4.3093
+  train_loss               =     1.8661
+  train_runtime            = 4:08:44.28
+  train_samples            =     893916
+  train_samples_per_second =    257.299
+  train_steps_per_second   =      0.067
+{'eval_loss': 0.39502671360969543, 'eval_accuracy': 0.83852, 'eval_auc': 0.9409884402545022, 'eval_f1': 0.8722768116983854, 'eval_mcc': 0.46938790109090445, 'eval_recall': 0.0008188671875, 'eval_runtime': 91.198, 'eval_samples_per_second': 548.258, 'eval_steps_per_second': 1.436, 'epoch': 4.309278350515464}
+***** eval metrics *****
+  epoch                   =     4.3093
+  eval_accuracy           =     0.8385
+  eval_auc                =      0.941
+  eval_f1                 =     0.8723
+  eval_loss               =      0.395
+  eval_mcc                =     0.4694
+  eval_recall             =     0.0008
+  eval_runtime            = 0:01:31.19
+  eval_samples            =      50000
+  eval_samples_per_second =    548.258
+  eval_steps_per_second   =      1.436
+06/22/2025 15:41:00 - INFO - __main__ - circle__0<<<<<<<<<<<<<<<<Done
+06/22/2025 15:41:00 - INFO - __main__ - circle_1>>>>>>>>>>>>>>>>>>>>>>>>start!!!!
+下采样后类别分布: [446958 446958]
+06/22/2025 15:42:11 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+下采样后类别分布: [446958 446958]
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+06/22/2025 15:42:11 - WARNING - accelerate.utils.other - Detected kernel version 4.19.90, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+06/22/2025 15:42:11 - INFO - __main__ - >>>>>>>>>>>>>>>>Start finetuning and evaluatoin......
+06/22/2025 15:42:11 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+下采样后类别分布: [446958 446958]
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+06/22/2025 15:42:13 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+下采样后类别分布: [446958 446958]
+06/22/2025 15:42:20 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+{'loss': 2.1665, 'grad_norm': 7.013247489929199, 'learning_rate': 5.999999999999999e-06, 'epoch': 0.0859106529209622}
+{'loss': 2.1136, 'grad_norm': 7.5657877922058105, 'learning_rate': 1.1999999999999999e-05, 'epoch': 0.1718213058419244}
+{'loss': 2.0858, 'grad_norm': 6.2850728034973145, 'learning_rate': 1.7999999999999997e-05, 'epoch': 0.25773195876288657}
+{'loss': 2.0526, 'grad_norm': 6.191005229949951, 'learning_rate': 2.3999999999999997e-05, 'epoch': 0.3436426116838488}
+{'loss': 2.0657, 'grad_norm': 6.761577129364014, 'learning_rate': 2.9999999999999997e-05, 'epoch': 0.42955326460481097}
+{'eval_loss': 0.35138508677482605, 'eval_accuracy': 0.8601, 'eval_auc': 0.9421569007066972, 'eval_f1': 0.8871881244231573, 'eval_mcc': 0.48939736936307604, 'eval_recall': 0.00083994140625, 'eval_runtime': 86.4572, 'eval_samples_per_second': 578.321, 'eval_steps_per_second': 1.515, 'epoch': 0.42955326460481097}
+{'loss': 2.0342, 'grad_norm': 6.221704006195068, 'learning_rate': 3.5999999999999994e-05, 'epoch': 0.5154639175257731}
+{'loss': 2.0037, 'grad_norm': 6.178782939910889, 'learning_rate': 4.2e-05, 'epoch': 0.6013745704467354}
+{'loss': 2.0245, 'grad_norm': 6.317228317260742, 'learning_rate': 4.7999999999999994e-05, 'epoch': 0.6872852233676976}
+{'loss': 1.9744, 'grad_norm': 6.3017778396606445, 'learning_rate': 5.399999999999999e-05, 'epoch': 0.7731958762886598}
+{'loss': 1.9873, 'grad_norm': 5.7890543937683105, 'learning_rate': 5.9999999999999995e-05, 'epoch': 0.8591065292096219}
+{'eval_loss': 0.3820396065711975, 'eval_accuracy': 0.84902, 'eval_auc': 0.9409629650907071, 'eval_f1': 0.8795612357145318, 'eval_mcc': 0.4795143613424764, 'eval_recall': 0.00082912109375, 'eval_runtime': 86.1525, 'eval_samples_per_second': 580.366, 'eval_steps_per_second': 1.521, 'epoch': 0.8591065292096219}
+{'loss': 1.9723, 'grad_norm': 6.361152648925781, 'learning_rate': 6.599999999999999e-05, 'epoch': 0.9450171821305842}
+{'loss': 2.0254, 'grad_norm': 5.979490280151367, 'learning_rate': 7.199999999999999e-05, 'epoch': 1.034364261168385}
+{'loss': 1.913, 'grad_norm': 6.652514457702637, 'learning_rate': 7.8e-05, 'epoch': 1.120274914089347}
+{'loss': 1.9473, 'grad_norm': 6.380738258361816, 'learning_rate': 8.4e-05, 'epoch': 1.2061855670103092}
+{'loss': 1.9235, 'grad_norm': 6.051741123199463, 'learning_rate': 8.999999999999999e-05, 'epoch': 1.2920962199312716}
+{'eval_loss': 0.38693422079086304, 'eval_accuracy': 0.85154, 'eval_auc': 0.9420019848886433, 'eval_f1': 0.8813493927344479, 'eval_mcc': 0.4835150692549799, 'eval_recall': 0.00083158203125, 'eval_runtime': 86.1392, 'eval_samples_per_second': 580.456, 'eval_steps_per_second': 1.521, 'epoch': 1.2920962199312716}
+{'loss': 1.8999, 'grad_norm': 5.888338565826416, 'learning_rate': 9.599999999999999e-05, 'epoch': 1.3780068728522337}
+{'loss': 1.9375, 'grad_norm': 6.351292133331299, 'learning_rate': 0.000102, 'epoch': 1.463917525773196}
+{'loss': 1.9159, 'grad_norm': 6.463929176330566, 'learning_rate': 0.00010799999999999998, 'epoch': 1.5498281786941581}
+{'loss': 1.8991, 'grad_norm': 6.143707275390625, 'learning_rate': 0.00011399999999999999, 'epoch': 1.6357388316151202}
+{'loss': 1.8898, 'grad_norm': 6.277756214141846, 'learning_rate': 0.00011999999999999999, 'epoch': 1.7216494845360826}
+{'eval_loss': 0.39528730511665344, 'eval_accuracy': 0.84904, 'eval_auc': 0.942984938057541, 'eval_f1': 0.8796788721927705, 'eval_mcc': 0.48324059174061806, 'eval_recall': 0.000829140625, 'eval_runtime': 87.4427, 'eval_samples_per_second': 571.803, 'eval_steps_per_second': 1.498, 'epoch': 1.7216494845360826}
+{'loss': 1.8827, 'grad_norm': 6.044500827789307, 'learning_rate': 0.00012599999999999997, 'epoch': 1.8075601374570447}
+{'loss': 1.8866, 'grad_norm': 6.799399375915527, 'learning_rate': 0.00013199999999999998, 'epoch': 1.8934707903780068}
+{'loss': 1.8966, 'grad_norm': 7.005372524261475, 'learning_rate': 0.000138, 'epoch': 1.9793814432989691}
+{'loss': 1.9078, 'grad_norm': 6.776991367340088, 'learning_rate': 0.00014399999999999998, 'epoch': 2.06872852233677}
+{'loss': 1.8702, 'grad_norm': 6.835553169250488, 'learning_rate': 0.00015, 'epoch': 2.154639175257732}
+{'eval_loss': 0.36318886280059814, 'eval_accuracy': 0.86332, 'eval_auc': 0.9405582219271493, 'eval_f1': 0.889466367240961, 'eval_mcc': 0.49449519910177836, 'eval_recall': 0.0008430859375, 'eval_runtime': 86.907, 'eval_samples_per_second': 575.328, 'eval_steps_per_second': 1.507, 'epoch': 2.154639175257732}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500
+
+{'loss': 1.8358, 'grad_norm': 7.065149784088135, 'learning_rate': 0.000156, 'epoch': 2.240549828178694}
+{'loss': 1.8487, 'grad_norm': 6.803844451904297, 'learning_rate': 0.000162, 'epoch': 2.3264604810996565}
+{'loss': 1.847, 'grad_norm': 7.038949966430664, 'learning_rate': 0.000168, 'epoch': 2.4123711340206184}
+{'loss': 1.869, 'grad_norm': 6.573919773101807, 'learning_rate': 0.00017399999999999997, 'epoch': 2.4982817869415808}
+{'loss': 1.8205, 'grad_norm': 6.977608680725098, 'learning_rate': 0.00017999999999999998, 'epoch': 2.584192439862543}
+{'eval_loss': 0.4186852276325226, 'eval_accuracy': 0.84826, 'eval_auc': 0.9401971357030308, 'eval_f1': 0.8790518349083285, 'eval_mcc': 0.4793791330298913, 'eval_recall': 0.00082837890625, 'eval_runtime': 86.0828, 'eval_samples_per_second': 580.836, 'eval_steps_per_second': 1.522, 'epoch': 2.584192439862543}
+{'loss': 1.8238, 'grad_norm': 6.337713241577148, 'learning_rate': 0.000186, 'epoch': 2.670103092783505}
+{'loss': 1.8467, 'grad_norm': 6.429928779602051, 'learning_rate': 0.00019199999999999998, 'epoch': 2.7560137457044673}
+{'loss': 1.8517, 'grad_norm': 6.787225723266602, 'learning_rate': 0.000198, 'epoch': 2.8419243986254297}
+{'loss': 1.8352, 'grad_norm': 6.878119945526123, 'learning_rate': 0.000204, 'epoch': 2.927835051546392}
+{'loss': 1.8596, 'grad_norm': 9.44034481048584, 'learning_rate': 0.00020999999999999998, 'epoch': 3.0171821305841924}
+{'eval_loss': 0.37162336707115173, 'eval_accuracy': 0.86586, 'eval_auc': 0.9420178684642144, 'eval_f1': 0.8912482033127257, 'eval_mcc': 0.4980401820925145, 'eval_recall': 0.00084556640625, 'eval_runtime': 86.7488, 'eval_samples_per_second': 576.377, 'eval_steps_per_second': 1.51, 'epoch': 3.0171821305841924}
+{'loss': 1.8057, 'grad_norm': 6.323629856109619, 'learning_rate': 0.00021599999999999996, 'epoch': 3.1030927835051547}
+{'loss': 1.7513, 'grad_norm': 7.173830032348633, 'learning_rate': 0.00022199999999999998, 'epoch': 3.189003436426117}
+{'loss': 1.8192, 'grad_norm': 7.2533440589904785, 'learning_rate': 0.00022799999999999999, 'epoch': 3.274914089347079}
+{'loss': 1.8467, 'grad_norm': 7.125360488891602, 'learning_rate': 0.000234, 'epoch': 3.3608247422680413}
+{'loss': 1.8165, 'grad_norm': 6.973881244659424, 'learning_rate': 0.00023999999999999998, 'epoch': 3.4467353951890036}
+{'eval_loss': 0.4428498148918152, 'eval_accuracy': 0.83892, 'eval_auc': 0.9373827031767198, 'eval_f1': 0.8724790758569284, 'eval_mcc': 0.46689263538280323, 'eval_recall': 0.0008192578125, 'eval_runtime': 86.1074, 'eval_samples_per_second': 580.671, 'eval_steps_per_second': 1.521, 'epoch': 3.4467353951890036}
+{'loss': 1.797, 'grad_norm': 6.609321117401123, 'learning_rate': 0.00024599999999999996, 'epoch': 3.5326460481099655}
+{'loss': 1.8364, 'grad_norm': 7.914463520050049, 'learning_rate': 0.00025199999999999995, 'epoch': 3.618556701030928}
+{'loss': 1.8103, 'grad_norm': 7.573577880859375, 'learning_rate': 0.000258, 'epoch': 3.70446735395189}
+{'loss': 1.8556, 'grad_norm': 6.37658166885376, 'learning_rate': 0.00026399999999999997, 'epoch': 3.790378006872852}
+{'loss': 1.8558, 'grad_norm': 7.113637447357178, 'learning_rate': 0.00027, 'epoch': 3.8762886597938144}
+{'eval_loss': 0.44971486926078796, 'eval_accuracy': 0.84006, 'eval_auc': 0.9368925425924415, 'eval_f1': 0.8732851993153844, 'eval_mcc': 0.4685306150871869, 'eval_recall': 0.00082037109375, 'eval_runtime': 87.2101, 'eval_samples_per_second': 573.328, 'eval_steps_per_second': 1.502, 'epoch': 3.8762886597938144}
+{'loss': 1.8435, 'grad_norm': 6.188353061676025, 'learning_rate': 0.000276, 'epoch': 3.9621993127147768}
+{'loss': 1.8381, 'grad_norm': 7.178734302520752, 'learning_rate': 0.00028199999999999997, 'epoch': 4.051546391752577}
+{'loss': 1.7915, 'grad_norm': 7.513587951660156, 'learning_rate': 0.00028799999999999995, 'epoch': 4.13745704467354}
+{'loss': 1.811, 'grad_norm': 7.41562557220459, 'learning_rate': 0.000294, 'epoch': 4.223367697594502}
+{'loss': 1.929, 'grad_norm': 7.852336883544922, 'learning_rate': 0.0003, 'epoch': 4.309278350515464}
+{'eval_loss': 0.368298202753067, 'eval_accuracy': 0.85906, 'eval_auc': 0.9410217080298566, 'eval_f1': 0.8865119643812222, 'eval_mcc': 0.4897339716702278, 'eval_recall': 0.00083892578125, 'eval_runtime': 85.4209, 'eval_samples_per_second': 585.337, 'eval_steps_per_second': 1.534, 'epoch': 4.309278350515464}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+
+
+
+{'train_runtime': 15252.1277, 'train_samples_per_second': 251.768, 'train_steps_per_second': 0.066, 'train_loss': 1.9024305953979492, 'epoch': 4.309278350515464}
+***** train metrics *****
+  epoch                    =     4.3093
+  train_loss               =     1.9024
+  train_runtime            = 4:14:12.12
+  train_samples            =     893916
+  train_samples_per_second =    251.768
+  train_steps_per_second   =      0.066
+{'eval_loss': 0.3660746216773987, 'eval_accuracy': 0.85798, 'eval_auc': 0.9415402032350905, 'eval_f1': 0.8858067613517348, 'eval_mcc': 0.4900173026549248, 'eval_recall': 0.00083787109375, 'eval_runtime': 84.3255, 'eval_samples_per_second': 592.941, 'eval_steps_per_second': 1.554, 'epoch': 4.309278350515464}
+***** eval metrics *****
+  epoch                   =     4.3093
+  eval_accuracy           =      0.858
+  eval_auc                =     0.9415
+  eval_f1                 =     0.8858
+  eval_loss               =     0.3661
+  eval_mcc                =       0.49
+  eval_recall             =     0.0008
+  eval_runtime            = 0:01:24.32
+  eval_samples            =      50000
+  eval_samples_per_second =    592.941
+  eval_steps_per_second   =      1.554
+06/22/2025 19:57:58 - INFO - __main__ - circle__1<<<<<<<<<<<<<<<<Done
+06/22/2025 19:57:58 - INFO - __main__ - circle_2>>>>>>>>>>>>>>>>>>>>>>>>start!!!!
+下采样后类别分布: [446958 446958]
+06/22/2025 19:59:09 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+06/22/2025 19:59:09 - WARNING - accelerate.utils.other - Detected kernel version 4.19.90, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+06/22/2025 19:59:09 - INFO - __main__ - >>>>>>>>>>>>>>>>Start finetuning and evaluatoin......
+下采样后类别分布: [446958 446958]
+下采样后类别分布: [446958 446958]
+06/22/2025 19:59:11 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+06/22/2025 19:59:11 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+下采样后类别分布: [446958 446958]
+06/22/2025 19:59:17 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+{'loss': 2.1039, 'grad_norm': 6.376012325286865, 'learning_rate': 5.999999999999999e-06, 'epoch': 0.0859106529209622}
+{'loss': 2.0664, 'grad_norm': 6.127466201782227, 'learning_rate': 1.1999999999999999e-05, 'epoch': 0.1718213058419244}
+{'loss': 2.0516, 'grad_norm': 6.308223247528076, 'learning_rate': 1.7999999999999997e-05, 'epoch': 0.25773195876288657}
+{'loss': 1.9979, 'grad_norm': 7.098679542541504, 'learning_rate': 2.3999999999999997e-05, 'epoch': 0.3436426116838488}
+{'loss': 2.0143, 'grad_norm': 6.558574676513672, 'learning_rate': 2.9999999999999997e-05, 'epoch': 0.42955326460481097}
+{'eval_loss': 0.36277398467063904, 'eval_accuracy': 0.86032, 'eval_auc': 0.9431753312314826, 'eval_f1': 0.8873983597897268, 'eval_mcc': 0.491543380455637, 'eval_recall': 0.00084015625, 'eval_runtime': 86.7287, 'eval_samples_per_second': 576.511, 'eval_steps_per_second': 1.51, 'epoch': 0.42955326460481097}
+{'loss': 1.9782, 'grad_norm': 6.311989784240723, 'learning_rate': 3.5999999999999994e-05, 'epoch': 0.5154639175257731}
+{'loss': 1.9523, 'grad_norm': 6.413071155548096, 'learning_rate': 4.2e-05, 'epoch': 0.6013745704467354}
+{'loss': 1.9344, 'grad_norm': 6.688999652862549, 'learning_rate': 4.7999999999999994e-05, 'epoch': 0.6872852233676976}
+{'loss': 1.9125, 'grad_norm': 6.16767692565918, 'learning_rate': 5.399999999999999e-05, 'epoch': 0.7731958762886598}
+{'loss': 1.9364, 'grad_norm': 6.598448753356934, 'learning_rate': 5.9999999999999995e-05, 'epoch': 0.8591065292096219}
+{'eval_loss': 0.37695175409317017, 'eval_accuracy': 0.85632, 'eval_auc': 0.9417245318785045, 'eval_f1': 0.8846633159846234, 'eval_mcc': 0.48849242807896853, 'eval_recall': 0.00083625, 'eval_runtime': 87.3075, 'eval_samples_per_second': 572.688, 'eval_steps_per_second': 1.5, 'epoch': 0.8591065292096219}
+{'loss': 1.9321, 'grad_norm': 6.266296863555908, 'learning_rate': 6.599999999999999e-05, 'epoch': 0.9450171821305842}
+{'loss': 1.9555, 'grad_norm': 6.706000804901123, 'learning_rate': 7.199999999999999e-05, 'epoch': 1.034364261168385}
+{'loss': 1.8644, 'grad_norm': 6.7193145751953125, 'learning_rate': 7.8e-05, 'epoch': 1.120274914089347}
+{'loss': 1.8885, 'grad_norm': 7.53248929977417, 'learning_rate': 8.4e-05, 'epoch': 1.2061855670103092}
+{'loss': 1.8462, 'grad_norm': 6.043251991271973, 'learning_rate': 8.999999999999999e-05, 'epoch': 1.2920962199312716}
+{'eval_loss': 0.40870070457458496, 'eval_accuracy': 0.84766, 'eval_auc': 0.9416037877551144, 'eval_f1': 0.8786199851637589, 'eval_mcc': 0.47821548068648506, 'eval_recall': 0.00082779296875, 'eval_runtime': 86.836, 'eval_samples_per_second': 575.798, 'eval_steps_per_second': 1.509, 'epoch': 1.2920962199312716}
+{'loss': 1.8466, 'grad_norm': 7.681344032287598, 'learning_rate': 9.599999999999999e-05, 'epoch': 1.3780068728522337}
+{'loss': 1.8624, 'grad_norm': 6.381153583526611, 'learning_rate': 0.000102, 'epoch': 1.463917525773196}
+{'loss': 1.8257, 'grad_norm': 6.673092365264893, 'learning_rate': 0.00010799999999999998, 'epoch': 1.5498281786941581}
+{'loss': 1.8318, 'grad_norm': 6.4714508056640625, 'learning_rate': 0.00011399999999999999, 'epoch': 1.6357388316151202}
+{'loss': 1.843, 'grad_norm': 6.310869216918945, 'learning_rate': 0.00011999999999999999, 'epoch': 1.7216494845360826}
+{'eval_loss': 0.39425450563430786, 'eval_accuracy': 0.85324, 'eval_auc': 0.9428650151418891, 'eval_f1': 0.8825941145875899, 'eval_mcc': 0.4875634012895688, 'eval_recall': 0.0008332421875, 'eval_runtime': 85.638, 'eval_samples_per_second': 583.853, 'eval_steps_per_second': 1.53, 'epoch': 1.7216494845360826}
+{'loss': 1.7724, 'grad_norm': 6.75388240814209, 'learning_rate': 0.00012599999999999997, 'epoch': 1.8075601374570447}
+{'loss': 1.8141, 'grad_norm': 7.155884742736816, 'learning_rate': 0.00013199999999999998, 'epoch': 1.8934707903780068}
+{'loss': 1.793, 'grad_norm': 6.467557907104492, 'learning_rate': 0.000138, 'epoch': 1.9793814432989691}
+{'loss': 1.8594, 'grad_norm': 7.795359134674072, 'learning_rate': 0.00014399999999999998, 'epoch': 2.06872852233677}
+{'loss': 1.7572, 'grad_norm': 7.9352641105651855, 'learning_rate': 0.00015, 'epoch': 2.154639175257732}
+{'eval_loss': 0.37291350960731506, 'eval_accuracy': 0.86494, 'eval_auc': 0.9405065715051928, 'eval_f1': 0.8906058852410619, 'eval_mcc': 0.4968522110981778, 'eval_recall': 0.00084466796875, 'eval_runtime': 86.2963, 'eval_samples_per_second': 579.399, 'eval_steps_per_second': 1.518, 'epoch': 2.154639175257732}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500
+
+06/22/2025 22:06:00 - WARNING - huggingface_hub.repocard - Repo card metadata block was not found. Setting CardData to empty.
+{'loss': 1.7505, 'grad_norm': 6.8829545974731445, 'learning_rate': 0.000156, 'epoch': 2.240549828178694}
+{'loss': 1.7509, 'grad_norm': 7.1914215087890625, 'learning_rate': 0.000162, 'epoch': 2.3264604810996565}
+{'loss': 1.7619, 'grad_norm': 7.7350687980651855, 'learning_rate': 0.000168, 'epoch': 2.4123711340206184}
+{'loss': 1.7786, 'grad_norm': 6.471773147583008, 'learning_rate': 0.00017399999999999997, 'epoch': 2.4982817869415808}
+{'loss': 1.7182, 'grad_norm': 6.650394916534424, 'learning_rate': 0.00017999999999999998, 'epoch': 2.584192439862543}
+{'eval_loss': 0.4403421878814697, 'eval_accuracy': 0.8491, 'eval_auc': 0.9392655227876995, 'eval_f1': 0.8796894014182917, 'eval_mcc': 0.4821860488280187, 'eval_recall': 0.00082919921875, 'eval_runtime': 86.5701, 'eval_samples_per_second': 577.567, 'eval_steps_per_second': 1.513, 'epoch': 2.584192439862543}
+{'loss': 1.7331, 'grad_norm': 6.872341156005859, 'learning_rate': 0.000186, 'epoch': 2.670103092783505}
+{'loss': 1.733, 'grad_norm': 7.294758319854736, 'learning_rate': 0.00019199999999999998, 'epoch': 2.7560137457044673}
+{'loss': 1.7344, 'grad_norm': 7.174205780029297, 'learning_rate': 0.000198, 'epoch': 2.8419243986254297}
+{'loss': 1.6996, 'grad_norm': 8.506093978881836, 'learning_rate': 0.000204, 'epoch': 2.927835051546392}
+{'loss': 1.7428, 'grad_norm': 8.061037063598633, 'learning_rate': 0.00020999999999999998, 'epoch': 3.0171821305841924}
+{'eval_loss': 0.4243291914463043, 'eval_accuracy': 0.85678, 'eval_auc': 0.939616695439265, 'eval_f1': 0.884989530253538, 'eval_mcc': 0.48922944594283013, 'eval_recall': 0.00083669921875, 'eval_runtime': 86.6399, 'eval_samples_per_second': 577.101, 'eval_steps_per_second': 1.512, 'epoch': 3.0171821305841924}
+{'loss': 1.6984, 'grad_norm': 6.7741241455078125, 'learning_rate': 0.00021599999999999996, 'epoch': 3.1030927835051547}
+{'loss': 1.65, 'grad_norm': 7.927544593811035, 'learning_rate': 0.00022199999999999998, 'epoch': 3.189003436426117}
+{'loss': 1.7087, 'grad_norm': 8.251354217529297, 'learning_rate': 0.00022799999999999999, 'epoch': 3.274914089347079}
+{'loss': 1.7176, 'grad_norm': 7.796148777008057, 'learning_rate': 0.000234, 'epoch': 3.3608247422680413}
+{'loss': 1.6873, 'grad_norm': 6.805868625640869, 'learning_rate': 0.00023999999999999998, 'epoch': 3.4467353951890036}
+{'eval_loss': 0.4545661211013794, 'eval_accuracy': 0.84332, 'eval_auc': 0.9365125744983118, 'eval_f1': 0.8756083188889624, 'eval_mcc': 0.47391583121196906, 'eval_recall': 0.0008235546875, 'eval_runtime': 86.2271, 'eval_samples_per_second': 579.864, 'eval_steps_per_second': 1.519, 'epoch': 3.4467353951890036}
+{'loss': 1.6598, 'grad_norm': 7.921712875366211, 'learning_rate': 0.00024599999999999996, 'epoch': 3.5326460481099655}
+{'loss': 1.6855, 'grad_norm': 8.21789836883545, 'learning_rate': 0.00025199999999999995, 'epoch': 3.618556701030928}
+{'loss': 1.7077, 'grad_norm': 7.1806559562683105, 'learning_rate': 0.000258, 'epoch': 3.70446735395189}
+{'loss': 1.7162, 'grad_norm': 6.573431491851807, 'learning_rate': 0.00026399999999999997, 'epoch': 3.790378006872852}
+{'loss': 1.6921, 'grad_norm': 7.125864505767822, 'learning_rate': 0.00027, 'epoch': 3.8762886597938144}
+{'eval_loss': 0.5282307863235474, 'eval_accuracy': 0.82406, 'eval_auc': 0.9360271343815364, 'eval_f1': 0.8621092460505014, 'eval_mcc': 0.4521514818752716, 'eval_recall': 0.00080474609375, 'eval_runtime': 86.4124, 'eval_samples_per_second': 578.62, 'eval_steps_per_second': 1.516, 'epoch': 3.8762886597938144}
+{'loss': 1.7223, 'grad_norm': 7.538550853729248, 'learning_rate': 0.000276, 'epoch': 3.9621993127147768}
+{'loss': 1.6958, 'grad_norm': 7.0580244064331055, 'learning_rate': 0.00028199999999999997, 'epoch': 4.051546391752577}
+{'loss': 1.6523, 'grad_norm': 7.458619594573975, 'learning_rate': 0.00028799999999999995, 'epoch': 4.13745704467354}
+{'loss': 1.6612, 'grad_norm': 8.951608657836914, 'learning_rate': 0.000294, 'epoch': 4.223367697594502}
+{'loss': 1.8237, 'grad_norm': 9.083091735839844, 'learning_rate': 0.0003, 'epoch': 4.309278350515464}
+{'eval_loss': 0.40170764923095703, 'eval_accuracy': 0.85342, 'eval_auc': 0.9398596163686104, 'eval_f1': 0.882685181054575, 'eval_mcc': 0.48657291347026016, 'eval_recall': 0.00083341796875, 'eval_runtime': 86.3101, 'eval_samples_per_second': 579.307, 'eval_steps_per_second': 1.518, 'epoch': 4.309278350515464}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+
+
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+06/23/2025 00:12:54 - WARNING - huggingface_hub.repocard - Repo card metadata block was not found. Setting CardData to empty.
+{'train_runtime': 15215.6748, 'train_samples_per_second': 252.371, 'train_steps_per_second': 0.066, 'train_loss': 1.8104375839233398, 'epoch': 4.309278350515464}
+***** train metrics *****
+  epoch                    =     4.3093
+  train_loss               =     1.8104
+  train_runtime            = 4:13:35.67
+  train_samples            =     893916
+  train_samples_per_second =    252.371
+  train_steps_per_second   =      0.066
+{'eval_loss': 0.40230199694633484, 'eval_accuracy': 0.84998, 'eval_auc': 0.9400091263947179, 'eval_f1': 0.8803020197572337, 'eval_mcc': 0.4831491778444891, 'eval_recall': 0.00083005859375, 'eval_runtime': 86.2219, 'eval_samples_per_second': 579.899, 'eval_steps_per_second': 1.519, 'epoch': 4.309278350515464}
+***** eval metrics *****
+  epoch                   =     4.3093
+  eval_accuracy           =       0.85
+  eval_auc                =       0.94
+  eval_f1                 =     0.8803
+  eval_loss               =     0.4023
+  eval_mcc                =     0.4831
+  eval_recall             =     0.0008
+  eval_runtime            = 0:01:26.22
+  eval_samples            =      50000
+  eval_samples_per_second =    579.899
+  eval_steps_per_second   =      1.519
+06/23/2025 00:14:21 - INFO - __main__ - circle__2<<<<<<<<<<<<<<<<Done
+06/23/2025 00:14:21 - INFO - __main__ - circle_3>>>>>>>>>>>>>>>>>>>>>>>>start!!!!
+下采样后类别分布: [446958 446958]
+下采样后类别分布: [446958 446958]
+06/23/2025 00:15:31 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+06/23/2025 00:15:31 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+06/23/2025 00:15:32 - WARNING - accelerate.utils.other - Detected kernel version 4.19.90, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+06/23/2025 00:15:32 - INFO - __main__ - >>>>>>>>>>>>>>>>Start finetuning and evaluatoin......
+下采样后类别分布: [446958 446958]
+06/23/2025 00:15:34 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+下采样后类别分布: [446958 446958]
+06/23/2025 00:15:42 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+{'loss': 2.1009, 'grad_norm': 6.980374336242676, 'learning_rate': 5.999999999999999e-06, 'epoch': 0.0859106529209622}
+{'loss': 2.0476, 'grad_norm': 7.232255935668945, 'learning_rate': 1.1999999999999999e-05, 'epoch': 0.1718213058419244}
+{'loss': 2.027, 'grad_norm': 6.714958667755127, 'learning_rate': 1.7999999999999997e-05, 'epoch': 0.25773195876288657}
+{'loss': 1.9952, 'grad_norm': 6.75382137298584, 'learning_rate': 2.3999999999999997e-05, 'epoch': 0.3436426116838488}
+{'loss': 2.016, 'grad_norm': 6.823829650878906, 'learning_rate': 2.9999999999999997e-05, 'epoch': 0.42955326460481097}
+{'eval_loss': 0.36054304242134094, 'eval_accuracy': 0.86674, 'eval_auc': 0.9434861051887001, 'eval_f1': 0.8919853338220802, 'eval_mcc': 0.5031041118298267, 'eval_recall': 0.00084642578125, 'eval_runtime': 86.5825, 'eval_samples_per_second': 577.484, 'eval_steps_per_second': 1.513, 'epoch': 0.42955326460481097}
+{'loss': 1.942, 'grad_norm': 6.428252220153809, 'learning_rate': 3.5999999999999994e-05, 'epoch': 0.5154639175257731}
+{'loss': 1.9255, 'grad_norm': 6.548726558685303, 'learning_rate': 4.2e-05, 'epoch': 0.6013745704467354}
+{'loss': 1.8976, 'grad_norm': 7.02126407623291, 'learning_rate': 4.7999999999999994e-05, 'epoch': 0.6872852233676976}
+{'loss': 1.8756, 'grad_norm': 6.629997730255127, 'learning_rate': 5.399999999999999e-05, 'epoch': 0.7731958762886598}
+{'loss': 1.8647, 'grad_norm': 6.607924938201904, 'learning_rate': 5.9999999999999995e-05, 'epoch': 0.8591065292096219}
+{'eval_loss': 0.40235239267349243, 'eval_accuracy': 0.85262, 'eval_auc': 0.9404527823983351, 'eval_f1': 0.8821255139000052, 'eval_mcc': 0.4855762669726881, 'eval_recall': 0.00083263671875, 'eval_runtime': 85.7993, 'eval_samples_per_second': 582.755, 'eval_steps_per_second': 1.527, 'epoch': 0.8591065292096219}
+{'loss': 1.8727, 'grad_norm': 6.590720176696777, 'learning_rate': 6.599999999999999e-05, 'epoch': 0.9450171821305842}
+{'loss': 1.8689, 'grad_norm': 6.484857559204102, 'learning_rate': 7.199999999999999e-05, 'epoch': 1.034364261168385}
+{'loss': 1.7991, 'grad_norm': 6.8615851402282715, 'learning_rate': 7.8e-05, 'epoch': 1.120274914089347}
+{'loss': 1.8393, 'grad_norm': 6.594639778137207, 'learning_rate': 8.4e-05, 'epoch': 1.2061855670103092}
+{'loss': 1.7924, 'grad_norm': 6.655043601989746, 'learning_rate': 8.999999999999999e-05, 'epoch': 1.2920962199312716}
+{'eval_loss': 0.41665536165237427, 'eval_accuracy': 0.84888, 'eval_auc': 0.9410598912357023, 'eval_f1': 0.8794836331140821, 'eval_mcc': 0.48006642907085584, 'eval_recall': 0.000828984375, 'eval_runtime': 85.1033, 'eval_samples_per_second': 587.521, 'eval_steps_per_second': 1.539, 'epoch': 1.2920962199312716}
+{'loss': 1.7828, 'grad_norm': 5.8387885093688965, 'learning_rate': 9.599999999999999e-05, 'epoch': 1.3780068728522337}
+{'loss': 1.8184, 'grad_norm': 6.746290683746338, 'learning_rate': 0.000102, 'epoch': 1.463917525773196}
+{'loss': 1.7632, 'grad_norm': 7.2194318771362305, 'learning_rate': 0.00010799999999999998, 'epoch': 1.5498281786941581}
+{'loss': 1.7642, 'grad_norm': 7.166516304016113, 'learning_rate': 0.00011399999999999999, 'epoch': 1.6357388316151202}
+{'loss': 1.7417, 'grad_norm': 6.9746527671813965, 'learning_rate': 0.00011999999999999999, 'epoch': 1.7216494845360826}
+{'eval_loss': 0.42172616720199585, 'eval_accuracy': 0.85046, 'eval_auc': 0.9413249434181961, 'eval_f1': 0.8806169033283148, 'eval_mcc': 0.4829945998067542, 'eval_recall': 0.00083052734375, 'eval_runtime': 86.803, 'eval_samples_per_second': 576.017, 'eval_steps_per_second': 1.509, 'epoch': 1.7216494845360826}
+{'loss': 1.7506, 'grad_norm': 6.782214641571045, 'learning_rate': 0.00012599999999999997, 'epoch': 1.8075601374570447}
+{'loss': 1.7145, 'grad_norm': 8.259560585021973, 'learning_rate': 0.00013199999999999998, 'epoch': 1.8934707903780068}
+{'loss': 1.7328, 'grad_norm': 7.495781898498535, 'learning_rate': 0.000138, 'epoch': 1.9793814432989691}
+{'loss': 1.7691, 'grad_norm': 7.297631740570068, 'learning_rate': 0.00014399999999999998, 'epoch': 2.06872852233677}
+{'loss': 1.6984, 'grad_norm': 7.998134136199951, 'learning_rate': 0.00015, 'epoch': 2.154639175257732}
+{'eval_loss': 0.42669883370399475, 'eval_accuracy': 0.8527, 'eval_auc': 0.936415769466688, 'eval_f1': 0.8820572416641425, 'eval_mcc': 0.4813655401591331, 'eval_recall': 0.00083271484375, 'eval_runtime': 88.4119, 'eval_samples_per_second': 565.535, 'eval_steps_per_second': 1.482, 'epoch': 2.154639175257732}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500
+
+
+06/23/2025 02:22:58 - WARNING - huggingface_hub.repocard - Repo card metadata block was not found. Setting CardData to empty.
+{'loss': 1.6862, 'grad_norm': 6.986836910247803, 'learning_rate': 0.000156, 'epoch': 2.240549828178694}
+{'loss': 1.6881, 'grad_norm': 7.819794178009033, 'learning_rate': 0.000162, 'epoch': 2.3264604810996565}
+{'loss': 1.6935, 'grad_norm': 7.7422285079956055, 'learning_rate': 0.000168, 'epoch': 2.4123711340206184}
+{'loss': 1.6988, 'grad_norm': 7.045921325683594, 'learning_rate': 0.00017399999999999997, 'epoch': 2.4982817869415808}
+{'loss': 1.6708, 'grad_norm': 7.182717323303223, 'learning_rate': 0.00017999999999999998, 'epoch': 2.584192439862543}
+{'eval_loss': 0.49633851647377014, 'eval_accuracy': 0.83604, 'eval_auc': 0.9364451054884467, 'eval_f1': 0.8705486623635097, 'eval_mcc': 0.4668956620760163, 'eval_recall': 0.0008164453125, 'eval_runtime': 87.1129, 'eval_samples_per_second': 573.968, 'eval_steps_per_second': 1.504, 'epoch': 2.584192439862543}
+{'loss': 1.6376, 'grad_norm': 7.14802885055542, 'learning_rate': 0.000186, 'epoch': 2.670103092783505}
+{'loss': 1.6465, 'grad_norm': 6.591849327087402, 'learning_rate': 0.00019199999999999998, 'epoch': 2.7560137457044673}
+{'loss': 1.6242, 'grad_norm': 7.203598499298096, 'learning_rate': 0.000198, 'epoch': 2.8419243986254297}
+{'loss': 1.6314, 'grad_norm': 8.312529563903809, 'learning_rate': 0.000204, 'epoch': 2.927835051546392}
+{'loss': 1.7078, 'grad_norm': 9.58810806274414, 'learning_rate': 0.00020999999999999998, 'epoch': 3.0171821305841924}
+{'eval_loss': 0.41183558106422424, 'eval_accuracy': 0.86604, 'eval_auc': 0.9397604008854958, 'eval_f1': 0.8914397138937696, 'eval_mcc': 0.5003809520335823, 'eval_recall': 0.0008457421875, 'eval_runtime': 86.1219, 'eval_samples_per_second': 580.573, 'eval_steps_per_second': 1.521, 'epoch': 3.0171821305841924}
+{'loss': 1.6355, 'grad_norm': 8.566089630126953, 'learning_rate': 0.00021599999999999996, 'epoch': 3.1030927835051547}
+{'loss': 1.5725, 'grad_norm': 8.731752395629883, 'learning_rate': 0.00022199999999999998, 'epoch': 3.189003436426117}
+{'loss': 1.6486, 'grad_norm': 9.694992065429688, 'learning_rate': 0.00022799999999999999, 'epoch': 3.274914089347079}
+{'loss': 1.6275, 'grad_norm': 6.993331432342529, 'learning_rate': 0.000234, 'epoch': 3.3608247422680413}
+{'loss': 1.6106, 'grad_norm': 9.534061431884766, 'learning_rate': 0.00023999999999999998, 'epoch': 3.4467353951890036}
+{'eval_loss': 0.4975738525390625, 'eval_accuracy': 0.83956, 'eval_auc': 0.9326595800416886, 'eval_f1': 0.872935018906694, 'eval_mcc': 0.4679387014107843, 'eval_recall': 0.0008198828125, 'eval_runtime': 86.3202, 'eval_samples_per_second': 579.239, 'eval_steps_per_second': 1.518, 'epoch': 3.4467353951890036}
+{'loss': 1.5482, 'grad_norm': 7.735123157501221, 'learning_rate': 0.00024599999999999996, 'epoch': 3.5326460481099655}
+{'loss': 1.5805, 'grad_norm': 7.310666084289551, 'learning_rate': 0.00025199999999999995, 'epoch': 3.618556701030928}
+{'loss': 1.6166, 'grad_norm': 7.840045928955078, 'learning_rate': 0.000258, 'epoch': 3.70446735395189}
+{'loss': 1.6374, 'grad_norm': 7.169013023376465, 'learning_rate': 0.00026399999999999997, 'epoch': 3.790378006872852}
+{'loss': 1.5927, 'grad_norm': 7.704355716705322, 'learning_rate': 0.00027, 'epoch': 3.8762886597938144}
+{'eval_loss': 0.4945348799228668, 'eval_accuracy': 0.84654, 'eval_auc': 0.9354781156527062, 'eval_f1': 0.8778837394342757, 'eval_mcc': 0.47857005493358273, 'eval_recall': 0.00082669921875, 'eval_runtime': 86.6011, 'eval_samples_per_second': 577.36, 'eval_steps_per_second': 1.513, 'epoch': 3.8762886597938144}
+{'loss': 1.5885, 'grad_norm': 8.499388694763184, 'learning_rate': 0.000276, 'epoch': 3.9621993127147768}
+{'loss': 1.6237, 'grad_norm': 7.100680351257324, 'learning_rate': 0.00028199999999999997, 'epoch': 4.051546391752577}
+{'loss': 1.5657, 'grad_norm': 11.067047119140625, 'learning_rate': 0.00028799999999999995, 'epoch': 4.13745704467354}
+{'loss': 1.561, 'grad_norm': 9.174253463745117, 'learning_rate': 0.000294, 'epoch': 4.223367697594502}
+{'loss': 1.7281, 'grad_norm': 8.806757926940918, 'learning_rate': 0.0003, 'epoch': 4.309278350515464}
+{'eval_loss': 0.4176061451435089, 'eval_accuracy': 0.85118, 'eval_auc': 0.9394041237484203, 'eval_f1': 0.8810725945514534, 'eval_mcc': 0.48219300125432457, 'eval_recall': 0.00083123046875, 'eval_runtime': 86.2755, 'eval_samples_per_second': 579.539, 'eval_steps_per_second': 1.518, 'epoch': 4.309278350515464}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+
+
+{'train_runtime': 15278.4388, 'train_samples_per_second': 251.335, 'train_steps_per_second': 0.065, 'train_loss': 1.7444418106079103, 'epoch': 4.309278350515464}
+***** train metrics *****
+  epoch                    =     4.3093
+  train_loss               =     1.7444
+  train_runtime            = 4:14:38.43
+  train_samples            =     893916
+  train_samples_per_second =    251.335
+  train_steps_per_second   =      0.065
+{'eval_loss': 0.4217700660228729, 'eval_accuracy': 0.8503, 'eval_auc': 0.9389936321306945, 'eval_f1': 0.8805179455126033, 'eval_mcc': 0.48325818668695053, 'eval_recall': 0.00083037109375, 'eval_runtime': 86.2792, 'eval_samples_per_second': 579.514, 'eval_steps_per_second': 1.518, 'epoch': 4.309278350515464}
+***** eval metrics *****
+  epoch                   =     4.3093
+  eval_accuracy           =     0.8503
+  eval_auc                =      0.939
+  eval_f1                 =     0.8805
+  eval_loss               =     0.4218
+  eval_mcc                =     0.4833
+  eval_recall             =     0.0008
+  eval_runtime            = 0:01:26.27
+  eval_samples            =      50000
+  eval_samples_per_second =    579.514
+  eval_steps_per_second   =      1.518
+06/23/2025 04:31:48 - INFO - __main__ - circle__3<<<<<<<<<<<<<<<<Done
+06/23/2025 04:31:48 - INFO - __main__ - circle_4>>>>>>>>>>>>>>>>>>>>>>>>start!!!!
+下采样后类别分布: [446958 446958]
+06/23/2025 04:32:58 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+下采样后类别分布: [446958 446958]
+06/23/2025 04:32:59 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+06/23/2025 04:33:00 - WARNING - accelerate.utils.other - Detected kernel version 4.19.90, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+06/23/2025 04:33:00 - INFO - __main__ - >>>>>>>>>>>>>>>>Start finetuning and evaluatoin......
+下采样后类别分布: [446958 446958]
+06/23/2025 04:33:03 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+下采样后类别分布: [446958 446958]
+06/23/2025 04:33:10 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+{'loss': 2.1231, 'grad_norm': 7.563409805297852, 'learning_rate': 5.999999999999999e-06, 'epoch': 0.0859106529209622}
+{'loss': 2.0659, 'grad_norm': 7.4802470207214355, 'learning_rate': 1.1999999999999999e-05, 'epoch': 0.1718213058419244}
+{'loss': 2.0147, 'grad_norm': 7.094940185546875, 'learning_rate': 1.7999999999999997e-05, 'epoch': 0.25773195876288657}
+{'loss': 1.9613, 'grad_norm': 6.460319995880127, 'learning_rate': 2.3999999999999997e-05, 'epoch': 0.3436426116838488}
+{'loss': 1.9735, 'grad_norm': 7.015002727508545, 'learning_rate': 2.9999999999999997e-05, 'epoch': 0.42955326460481097}
+{'eval_loss': 0.36889639496803284, 'eval_accuracy': 0.86554, 'eval_auc': 0.9430128000409492, 'eval_f1': 0.8910721322032592, 'eval_mcc': 0.4991453037768201, 'eval_recall': 0.00084525390625, 'eval_runtime': 87.3744, 'eval_samples_per_second': 572.25, 'eval_steps_per_second': 1.499, 'epoch': 0.42955326460481097}
+{'loss': 1.9063, 'grad_norm': 7.795466899871826, 'learning_rate': 3.5999999999999994e-05, 'epoch': 0.5154639175257731}
+{'loss': 1.896, 'grad_norm': 7.192373752593994, 'learning_rate': 4.2e-05, 'epoch': 0.6013745704467354}
+{'loss': 1.8646, 'grad_norm': 7.219724178314209, 'learning_rate': 4.7999999999999994e-05, 'epoch': 0.6872852233676976}
+{'loss': 1.839, 'grad_norm': 6.753701210021973, 'learning_rate': 5.399999999999999e-05, 'epoch': 0.7731958762886598}
+{'loss': 1.8351, 'grad_norm': 6.719496726989746, 'learning_rate': 5.9999999999999995e-05, 'epoch': 0.8591065292096219}
+{'eval_loss': 0.4014665484428406, 'eval_accuracy': 0.85452, 'eval_auc': 0.9408605829360265, 'eval_f1': 0.8834206890483878, 'eval_mcc': 0.48677659155510483, 'eval_recall': 0.0008344921875, 'eval_runtime': 86.2219, 'eval_samples_per_second': 579.899, 'eval_steps_per_second': 1.519, 'epoch': 0.8591065292096219}
+{'loss': 1.8231, 'grad_norm': 6.589841842651367, 'learning_rate': 6.599999999999999e-05, 'epoch': 0.9450171821305842}
+{'loss': 1.8277, 'grad_norm': 7.074137210845947, 'learning_rate': 7.199999999999999e-05, 'epoch': 1.034364261168385}
+{'loss': 1.7324, 'grad_norm': 7.912683963775635, 'learning_rate': 7.8e-05, 'epoch': 1.120274914089347}
+{'loss': 1.8194, 'grad_norm': 6.711956977844238, 'learning_rate': 8.4e-05, 'epoch': 1.2061855670103092}
+{'loss': 1.7239, 'grad_norm': 6.400507926940918, 'learning_rate': 8.999999999999999e-05, 'epoch': 1.2920962199312716}
+{'eval_loss': 0.42343926429748535, 'eval_accuracy': 0.85194, 'eval_auc': 0.9414535274169008, 'eval_f1': 0.8816763190190265, 'eval_mcc': 0.48566374382678507, 'eval_recall': 0.00083197265625, 'eval_runtime': 87.2827, 'eval_samples_per_second': 572.851, 'eval_steps_per_second': 1.501, 'epoch': 1.2920962199312716}
+{'loss': 1.7469, 'grad_norm': 6.200150012969971, 'learning_rate': 9.599999999999999e-05, 'epoch': 1.3780068728522337}
+{'loss': 1.741, 'grad_norm': 7.00122594833374, 'learning_rate': 0.000102, 'epoch': 1.463917525773196}
+{'loss': 1.717, 'grad_norm': 6.857166290283203, 'learning_rate': 0.00010799999999999998, 'epoch': 1.5498281786941581}
+{'loss': 1.6864, 'grad_norm': 7.2010674476623535, 'learning_rate': 0.00011399999999999999, 'epoch': 1.6357388316151202}
+{'loss': 1.7034, 'grad_norm': 6.8443756103515625, 'learning_rate': 0.00011999999999999999, 'epoch': 1.7216494845360826}
+{'eval_loss': 0.4365153908729553, 'eval_accuracy': 0.84604, 'eval_auc': 0.9402362228281856, 'eval_f1': 0.8774876248982795, 'eval_mcc': 0.47629017729654066, 'eval_recall': 0.0008262109375, 'eval_runtime': 87.2748, 'eval_samples_per_second': 572.903, 'eval_steps_per_second': 1.501, 'epoch': 1.7216494845360826}
+{'loss': 1.6588, 'grad_norm': 7.28236198425293, 'learning_rate': 0.00012599999999999997, 'epoch': 1.8075601374570447}
+{'loss': 1.6885, 'grad_norm': 8.09130859375, 'learning_rate': 0.00013199999999999998, 'epoch': 1.8934707903780068}
+{'loss': 1.6867, 'grad_norm': 7.8170013427734375, 'learning_rate': 0.000138, 'epoch': 1.9793814432989691}
+{'loss': 1.6966, 'grad_norm': 7.723677635192871, 'learning_rate': 0.00014399999999999998, 'epoch': 2.06872852233677}
+{'loss': 1.6333, 'grad_norm': 7.950052738189697, 'learning_rate': 0.00015, 'epoch': 2.154639175257732}
+{'eval_loss': 0.4628921151161194, 'eval_accuracy': 0.84712, 'eval_auc': 0.9360393904639326, 'eval_f1': 0.8781772210027683, 'eval_mcc': 0.4752293218824395, 'eval_recall': 0.000827265625, 'eval_runtime': 86.4816, 'eval_samples_per_second': 578.158, 'eval_steps_per_second': 1.515, 'epoch': 2.154639175257732}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500
+
+
+{'loss': 1.5917, 'grad_norm': 7.868786811828613, 'learning_rate': 0.000156, 'epoch': 2.240549828178694}
+{'loss': 1.606, 'grad_norm': 7.354305267333984, 'learning_rate': 0.000162, 'epoch': 2.3264604810996565}
+{'loss': 1.5962, 'grad_norm': 8.827856063842773, 'learning_rate': 0.000168, 'epoch': 2.4123711340206184}
+{'loss': 1.6204, 'grad_norm': 7.43576717376709, 'learning_rate': 0.00017399999999999997, 'epoch': 2.4982817869415808}
+{'loss': 1.5677, 'grad_norm': 7.438133716583252, 'learning_rate': 0.00017999999999999998, 'epoch': 2.584192439862543}
+{'eval_loss': 0.5054951310157776, 'eval_accuracy': 0.84148, 'eval_auc': 0.934915883750447, 'eval_f1': 0.8743577347991758, 'eval_mcc': 0.47314056719083897, 'eval_recall': 0.0008217578125, 'eval_runtime': 87.0945, 'eval_samples_per_second': 574.089, 'eval_steps_per_second': 1.504, 'epoch': 2.584192439862543}
+{'loss': 1.5715, 'grad_norm': 7.688330173492432, 'learning_rate': 0.000186, 'epoch': 2.670103092783505}
+{'loss': 1.5769, 'grad_norm': 7.899557113647461, 'learning_rate': 0.00019199999999999998, 'epoch': 2.7560137457044673}
+{'loss': 1.5618, 'grad_norm': 7.627543926239014, 'learning_rate': 0.000198, 'epoch': 2.8419243986254297}
+{'loss': 1.5455, 'grad_norm': 7.657148838043213, 'learning_rate': 0.000204, 'epoch': 2.927835051546392}
+{'loss': 1.6233, 'grad_norm': 8.228974342346191, 'learning_rate': 0.00020999999999999998, 'epoch': 3.0171821305841924}
+{'eval_loss': 0.4626781940460205, 'eval_accuracy': 0.85826, 'eval_auc': 0.93763847393938, 'eval_f1': 0.8860053995323491, 'eval_mcc': 0.4904708238519842, 'eval_recall': 0.00083814453125, 'eval_runtime': 87.0074, 'eval_samples_per_second': 574.663, 'eval_steps_per_second': 1.506, 'epoch': 3.0171821305841924}
+{'loss': 1.5653, 'grad_norm': 8.692140579223633, 'learning_rate': 0.00021599999999999996, 'epoch': 3.1030927835051547}
+{'loss': 1.5087, 'grad_norm': 7.85455322265625, 'learning_rate': 0.00022199999999999998, 'epoch': 3.189003436426117}
+{'loss': 1.5436, 'grad_norm': 8.275330543518066, 'learning_rate': 0.00022799999999999999, 'epoch': 3.274914089347079}
+{'loss': 1.5595, 'grad_norm': 9.297684669494629, 'learning_rate': 0.000234, 'epoch': 3.3608247422680413}
+{'loss': 1.5312, 'grad_norm': 8.88644027709961, 'learning_rate': 0.00023999999999999998, 'epoch': 3.4467353951890036}
+{'eval_loss': 0.49206671118736267, 'eval_accuracy': 0.84942, 'eval_auc': 0.9330371583622201, 'eval_f1': 0.8797721222448979, 'eval_mcc': 0.4775713712925746, 'eval_recall': 0.00082951171875, 'eval_runtime': 86.7694, 'eval_samples_per_second': 576.24, 'eval_steps_per_second': 1.51, 'epoch': 3.4467353951890036}
+{'loss': 1.4943, 'grad_norm': 9.677207946777344, 'learning_rate': 0.00024599999999999996, 'epoch': 3.5326460481099655}
+{'loss': 1.5065, 'grad_norm': 7.5153703689575195, 'learning_rate': 0.00025199999999999995, 'epoch': 3.618556701030928}
+{'loss': 1.5186, 'grad_norm': 7.616613388061523, 'learning_rate': 0.000258, 'epoch': 3.70446735395189}
+{'loss': 1.5577, 'grad_norm': 7.628742694854736, 'learning_rate': 0.00026399999999999997, 'epoch': 3.790378006872852}
+{'loss': 1.5055, 'grad_norm': 7.408159255981445, 'learning_rate': 0.00027, 'epoch': 3.8762886597938144}
+{'eval_loss': 0.5412811636924744, 'eval_accuracy': 0.83902, 'eval_auc': 0.9334056531798911, 'eval_f1': 0.8726205208142893, 'eval_mcc': 0.4697196660248461, 'eval_recall': 0.00081935546875, 'eval_runtime': 86.5158, 'eval_samples_per_second': 577.929, 'eval_steps_per_second': 1.514, 'epoch': 3.8762886597938144}
+{'loss': 1.5294, 'grad_norm': 9.591330528259277, 'learning_rate': 0.000276, 'epoch': 3.9621993127147768}
+{'loss': 1.5334, 'grad_norm': 7.969648838043213, 'learning_rate': 0.00028199999999999997, 'epoch': 4.051546391752577}
+{'loss': 1.4743, 'grad_norm': 7.495784282684326, 'learning_rate': 0.00028799999999999995, 'epoch': 4.13745704467354}
+{'loss': 1.4579, 'grad_norm': 7.879782199859619, 'learning_rate': 0.000294, 'epoch': 4.223367697594502}
+{'loss': 1.7222, 'grad_norm': 7.898737907409668, 'learning_rate': 0.0003, 'epoch': 4.309278350515464}
+{'eval_loss': 0.4195203483104706, 'eval_accuracy': 0.85566, 'eval_auc': 0.9402170189738451, 'eval_f1': 0.884236336583798, 'eval_mcc': 0.48883944849747385, 'eval_recall': 0.00083560546875, 'eval_runtime': 87.0956, 'eval_samples_per_second': 574.082, 'eval_steps_per_second': 1.504, 'epoch': 4.309278350515464}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+
+
+{'train_runtime': 15330.7554, 'train_samples_per_second': 250.477, 'train_steps_per_second': 0.065, 'train_loss': 1.6846717624664307, 'epoch': 4.309278350515464}
+***** train metrics *****
+  epoch                    =     4.3093
+  train_loss               =     1.6847
+  train_runtime            = 4:15:30.75
+  train_samples            =     893916
+  train_samples_per_second =    250.477
+  train_steps_per_second   =      0.065
+{'eval_loss': 0.42014506459236145, 'eval_accuracy': 0.85418, 'eval_auc': 0.9407030321636468, 'eval_f1': 0.8832055245130238, 'eval_mcc': 0.48713131273049665, 'eval_recall': 0.00083416015625, 'eval_runtime': 86.5782, 'eval_samples_per_second': 577.513, 'eval_steps_per_second': 1.513, 'epoch': 4.309278350515464}
+***** eval metrics *****
+  epoch                   =     4.3093
+  eval_accuracy           =     0.8542
+  eval_auc                =     0.9407
+  eval_f1                 =     0.8832
+  eval_loss               =     0.4201
+  eval_mcc                =     0.4871
+  eval_recall             =     0.0008
+  eval_runtime            = 0:01:26.57
+  eval_samples            =      50000
+  eval_samples_per_second =    577.513
+  eval_steps_per_second   =      1.513
+06/23/2025 08:50:08 - INFO - __main__ - circle__4<<<<<<<<<<<<<<<<Done
+06/23/2025 08:50:08 - INFO - __main__ - circle_5>>>>>>>>>>>>>>>>>>>>>>>>start!!!!
+下采样后类别分布: [446958 446958]
+06/23/2025 08:51:20 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+下采样后类别分布: [446958 446958]
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+06/23/2025 08:51:20 - WARNING - accelerate.utils.other - Detected kernel version 4.19.90, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+下采样后类别分布: [446958 446958]
+06/23/2025 08:51:20 - INFO - __main__ - >>>>>>>>>>>>>>>>Start finetuning and evaluatoin......
+06/23/2025 08:51:21 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+06/23/2025 08:51:21 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+下采样后类别分布: [446958 446958]
+06/23/2025 08:51:30 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+{'loss': 2.1101, 'grad_norm': 7.819528102874756, 'learning_rate': 5.999999999999999e-06, 'epoch': 0.0859106529209622}
+{'loss': 2.0339, 'grad_norm': 7.581040382385254, 'learning_rate': 1.1999999999999999e-05, 'epoch': 0.1718213058419244}
+{'loss': 2.0089, 'grad_norm': 7.7445268630981445, 'learning_rate': 1.7999999999999997e-05, 'epoch': 0.25773195876288657}
+{'loss': 1.934, 'grad_norm': 6.803703308105469, 'learning_rate': 2.3999999999999997e-05, 'epoch': 0.3436426116838488}
+{'loss': 1.9831, 'grad_norm': 8.095195770263672, 'learning_rate': 2.9999999999999997e-05, 'epoch': 0.42955326460481097}
+{'eval_loss': 0.372594952583313, 'eval_accuracy': 0.86648, 'eval_auc': 0.9434802858389, 'eval_f1': 0.8917726141487541, 'eval_mcc': 0.5017698604105938, 'eval_recall': 0.000846171875, 'eval_runtime': 87.592, 'eval_samples_per_second': 570.829, 'eval_steps_per_second': 1.496, 'epoch': 0.42955326460481097}
+{'loss': 1.9104, 'grad_norm': 6.703605651855469, 'learning_rate': 3.5999999999999994e-05, 'epoch': 0.5154639175257731}
+{'loss': 1.8789, 'grad_norm': 7.059751510620117, 'learning_rate': 4.2e-05, 'epoch': 0.6013745704467354}
+{'loss': 1.8455, 'grad_norm': 7.956079483032227, 'learning_rate': 4.7999999999999994e-05, 'epoch': 0.6872852233676976}
+{'loss': 1.7976, 'grad_norm': 6.903709411621094, 'learning_rate': 5.399999999999999e-05, 'epoch': 0.7731958762886598}
+{'loss': 1.8113, 'grad_norm': 6.773996829986572, 'learning_rate': 5.9999999999999995e-05, 'epoch': 0.8591065292096219}
+{'eval_loss': 0.41428083181381226, 'eval_accuracy': 0.85202, 'eval_auc': 0.9398183551107384, 'eval_f1': 0.8816383093710394, 'eval_mcc': 0.4824751695025217, 'eval_recall': 0.00083205078125, 'eval_runtime': 86.1022, 'eval_samples_per_second': 580.705, 'eval_steps_per_second': 1.521, 'epoch': 0.8591065292096219}
+{'loss': 1.8283, 'grad_norm': 6.437412738800049, 'learning_rate': 6.599999999999999e-05, 'epoch': 0.9450171821305842}
+{'loss': 1.8126, 'grad_norm': 6.612757205963135, 'learning_rate': 7.199999999999999e-05, 'epoch': 1.034364261168385}
+{'loss': 1.7139, 'grad_norm': 7.222027778625488, 'learning_rate': 7.8e-05, 'epoch': 1.120274914089347}
+{'loss': 1.7699, 'grad_norm': 7.178478717803955, 'learning_rate': 8.4e-05, 'epoch': 1.2061855670103092}
+{'loss': 1.696, 'grad_norm': 6.680287837982178, 'learning_rate': 8.999999999999999e-05, 'epoch': 1.2920962199312716}
+{'eval_loss': 0.44818779826164246, 'eval_accuracy': 0.8469, 'eval_auc': 0.941553174181777, 'eval_f1': 0.8781772166708153, 'eval_mcc': 0.480512271702168, 'eval_recall': 0.00082705078125, 'eval_runtime': 87.794, 'eval_samples_per_second': 569.515, 'eval_steps_per_second': 1.492, 'epoch': 1.2920962199312716}
+{'loss': 1.6765, 'grad_norm': 6.84799861907959, 'learning_rate': 9.599999999999999e-05, 'epoch': 1.3780068728522337}
+{'loss': 1.707, 'grad_norm': 6.731109619140625, 'learning_rate': 0.000102, 'epoch': 1.463917525773196}
+{'loss': 1.656, 'grad_norm': 7.6074910163879395, 'learning_rate': 0.00010799999999999998, 'epoch': 1.5498281786941581}
+{'loss': 1.6405, 'grad_norm': 6.954239845275879, 'learning_rate': 0.00011399999999999999, 'epoch': 1.6357388316151202}
+{'loss': 1.6766, 'grad_norm': 7.819253444671631, 'learning_rate': 0.00011999999999999999, 'epoch': 1.7216494845360826}
+{'eval_loss': 0.47549596428871155, 'eval_accuracy': 0.8408, 'eval_auc': 0.9387222909148382, 'eval_f1': 0.8738426191048589, 'eval_mcc': 0.47087765915650814, 'eval_recall': 0.00082109375, 'eval_runtime': 86.4029, 'eval_samples_per_second': 578.684, 'eval_steps_per_second': 1.516, 'epoch': 1.7216494845360826}
+{'loss': 1.611, 'grad_norm': 7.440866470336914, 'learning_rate': 0.00012599999999999997, 'epoch': 1.8075601374570447}
+{'loss': 1.6065, 'grad_norm': 8.204248428344727, 'learning_rate': 0.00013199999999999998, 'epoch': 1.8934707903780068}
+{'loss': 1.6166, 'grad_norm': 7.520368576049805, 'learning_rate': 0.000138, 'epoch': 1.9793814432989691}
+{'loss': 1.6389, 'grad_norm': 9.095409393310547, 'learning_rate': 0.00014399999999999998, 'epoch': 2.06872852233677}
+{'loss': 1.5877, 'grad_norm': 8.197699546813965, 'learning_rate': 0.00015, 'epoch': 2.154639175257732}
+{'eval_loss': 0.458723247051239, 'eval_accuracy': 0.8524, 'eval_auc': 0.9359045174318652, 'eval_f1': 0.8819074584529092, 'eval_mcc': 0.48306680980625477, 'eval_recall': 0.000832421875, 'eval_runtime': 85.9882, 'eval_samples_per_second': 581.475, 'eval_steps_per_second': 1.523, 'epoch': 2.154639175257732}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500
+
+{'loss': 1.5501, 'grad_norm': 7.735745906829834, 'learning_rate': 0.000156, 'epoch': 2.240549828178694}
+{'loss': 1.5419, 'grad_norm': 8.248651504516602, 'learning_rate': 0.000162, 'epoch': 2.3264604810996565}
+{'loss': 1.5633, 'grad_norm': 12.390097618103027, 'learning_rate': 0.000168, 'epoch': 2.4123711340206184}
+{'loss': 1.5825, 'grad_norm': 10.231383323669434, 'learning_rate': 0.00017399999999999997, 'epoch': 2.4982817869415808}
+{'loss': 1.5205, 'grad_norm': 7.514360427856445, 'learning_rate': 0.00017999999999999998, 'epoch': 2.584192439862543}
+{'eval_loss': 0.5494406819343567, 'eval_accuracy': 0.83514, 'eval_auc': 0.9337258030844515, 'eval_f1': 0.8698693475403919, 'eval_mcc': 0.4639717479391409, 'eval_recall': 0.00081556640625, 'eval_runtime': 85.8, 'eval_samples_per_second': 582.751, 'eval_steps_per_second': 1.527, 'epoch': 2.584192439862543}
+{'loss': 1.5229, 'grad_norm': 8.137582778930664, 'learning_rate': 0.000186, 'epoch': 2.670103092783505}
+{'loss': 1.5373, 'grad_norm': 8.423555374145508, 'learning_rate': 0.00019199999999999998, 'epoch': 2.7560137457044673}
+{'loss': 1.5337, 'grad_norm': 8.008525848388672, 'learning_rate': 0.000198, 'epoch': 2.8419243986254297}
+{'loss': 1.5066, 'grad_norm': 8.358466148376465, 'learning_rate': 0.000204, 'epoch': 2.927835051546392}
+{'loss': 1.5205, 'grad_norm': 8.126639366149902, 'learning_rate': 0.00020999999999999998, 'epoch': 3.0171821305841924}
+{'eval_loss': 0.4834410846233368, 'eval_accuracy': 0.85638, 'eval_auc': 0.9374711425237578, 'eval_f1': 0.8846871109496567, 'eval_mcc': 0.4879516128741662, 'eval_recall': 0.00083630859375, 'eval_runtime': 86.7451, 'eval_samples_per_second': 576.401, 'eval_steps_per_second': 1.51, 'epoch': 3.0171821305841924}
+{'loss': 1.525, 'grad_norm': 8.396769523620605, 'learning_rate': 0.00021599999999999996, 'epoch': 3.1030927835051547}
+{'loss': 1.4764, 'grad_norm': 8.909272193908691, 'learning_rate': 0.00022199999999999998, 'epoch': 3.189003436426117}
+{'loss': 1.4984, 'grad_norm': 9.486886024475098, 'learning_rate': 0.00022799999999999999, 'epoch': 3.274914089347079}
+{'loss': 1.4576, 'grad_norm': 8.114415168762207, 'learning_rate': 0.000234, 'epoch': 3.3608247422680413}
+{'loss': 1.4664, 'grad_norm': 8.388131141662598, 'learning_rate': 0.00023999999999999998, 'epoch': 3.4467353951890036}
+{'eval_loss': 0.548774003982544, 'eval_accuracy': 0.83766, 'eval_auc': 0.9306232743412354, 'eval_f1': 0.8715949134491499, 'eval_mcc': 0.46535109476649816, 'eval_recall': 0.00081802734375, 'eval_runtime': 87.9575, 'eval_samples_per_second': 568.456, 'eval_steps_per_second': 1.489, 'epoch': 3.4467353951890036}
+{'loss': 1.4184, 'grad_norm': 7.987841606140137, 'learning_rate': 0.00024599999999999996, 'epoch': 3.5326460481099655}
+{'loss': 1.442, 'grad_norm': 9.382250785827637, 'learning_rate': 0.00025199999999999995, 'epoch': 3.618556701030928}
+{'loss': 1.4368, 'grad_norm': 8.734457015991211, 'learning_rate': 0.000258, 'epoch': 3.70446735395189}
+{'loss': 1.4921, 'grad_norm': 7.388174057006836, 'learning_rate': 0.00026399999999999997, 'epoch': 3.790378006872852}
+{'loss': 1.4426, 'grad_norm': 8.930066108703613, 'learning_rate': 0.00027, 'epoch': 3.8762886597938144}
+{'eval_loss': 0.5815523266792297, 'eval_accuracy': 0.83486, 'eval_auc': 0.934324047013824, 'eval_f1': 0.869733324862763, 'eval_mcc': 0.46600823929876783, 'eval_recall': 0.00081529296875, 'eval_runtime': 87.513, 'eval_samples_per_second': 571.344, 'eval_steps_per_second': 1.497, 'epoch': 3.8762886597938144}
+{'loss': 1.4718, 'grad_norm': 7.203398704528809, 'learning_rate': 0.000276, 'epoch': 3.9621993127147768}
+{'loss': 1.4491, 'grad_norm': 9.052142143249512, 'learning_rate': 0.00028199999999999997, 'epoch': 4.051546391752577}
+{'loss': 1.4147, 'grad_norm': 10.83057975769043, 'learning_rate': 0.00028799999999999995, 'epoch': 4.13745704467354}
+{'loss': 1.3991, 'grad_norm': 10.650696754455566, 'learning_rate': 0.000294, 'epoch': 4.223367697594502}
+{'loss': 1.6211, 'grad_norm': 8.72252082824707, 'learning_rate': 0.0003, 'epoch': 4.309278350515464}
+{'eval_loss': 0.4029279947280884, 'eval_accuracy': 0.86454, 'eval_auc': 0.9374624341769503, 'eval_f1': 0.890357036968401, 'eval_mcc': 0.49731758535834836, 'eval_recall': 0.00084427734375, 'eval_runtime': 87.2924, 'eval_samples_per_second': 572.788, 'eval_steps_per_second': 1.501, 'epoch': 4.309278350515464}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+{'train_runtime': 15335.4799, 'train_samples_per_second': 250.4, 'train_steps_per_second': 0.065, 'train_loss': 1.6388478145599366, 'epoch': 4.309278350515464}
+***** train metrics *****
+  epoch                    =     4.3093
+  train_loss               =     1.6388
+  train_runtime            = 4:15:35.47
+  train_samples            =     893916
+  train_samples_per_second =      250.4
+  train_steps_per_second   =      0.065
+{'eval_loss': 0.4041137993335724, 'eval_accuracy': 0.86018, 'eval_auc': 0.9387418906031243, 'eval_f1': 0.8873565987468711, 'eval_mcc': 0.4932222790302248, 'eval_recall': 0.00084001953125, 'eval_runtime': 86.0297, 'eval_samples_per_second': 581.195, 'eval_steps_per_second': 1.523, 'epoch': 4.309278350515464}
+***** eval metrics *****
+  epoch                   =     4.3093
+  eval_accuracy           =     0.8602
+  eval_auc                =     0.9387
+  eval_f1                 =     0.8874
+  eval_loss               =     0.4041
+  eval_mcc                =     0.4932
+  eval_recall             =     0.0008
+  eval_runtime            = 0:01:26.02
+  eval_samples            =      50000
+  eval_samples_per_second =    581.195
+  eval_steps_per_second   =      1.523
+06/23/2025 13:08:33 - INFO - __main__ - circle__5<<<<<<<<<<<<<<<<Done
+06/23/2025 13:08:33 - INFO - __main__ - circle_6>>>>>>>>>>>>>>>>>>>>>>>>start!!!!
+下采样后类别分布: [446958 446958]
+下采样后类别分布: [446958 446958]
+06/23/2025 13:09:45 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+06/23/2025 13:09:46 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+下采样后类别分布: [446958 446958]
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+06/23/2025 13:09:46 - WARNING - accelerate.utils.other - Detected kernel version 4.19.90, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+06/23/2025 13:09:47 - INFO - __main__ - >>>>>>>>>>>>>>>>Start finetuning and evaluatoin......
+06/23/2025 13:09:47 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+下采样后类别分布: [446958 446958]
+06/23/2025 13:09:53 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+{'loss': 2.1119, 'grad_norm': 8.454751014709473, 'learning_rate': 5.999999999999999e-06, 'epoch': 0.0859106529209622}
+{'loss': 2.062, 'grad_norm': 8.236237525939941, 'learning_rate': 1.1999999999999999e-05, 'epoch': 0.1718213058419244}
+{'loss': 1.9857, 'grad_norm': 7.85745906829834, 'learning_rate': 1.7999999999999997e-05, 'epoch': 0.25773195876288657}
+{'loss': 1.9361, 'grad_norm': 7.582743167877197, 'learning_rate': 2.3999999999999997e-05, 'epoch': 0.3436426116838488}
+{'loss': 1.9308, 'grad_norm': 7.834293842315674, 'learning_rate': 2.9999999999999997e-05, 'epoch': 0.42955326460481097}
+{'eval_loss': 0.37772199511528015, 'eval_accuracy': 0.86688, 'eval_auc': 0.9435467829878086, 'eval_f1': 0.8920415239634188, 'eval_mcc': 0.5019504177391351, 'eval_recall': 0.0008465625, 'eval_runtime': 87.5852, 'eval_samples_per_second': 570.873, 'eval_steps_per_second': 1.496, 'epoch': 0.42955326460481097}
+{'loss': 1.8807, 'grad_norm': 7.181190490722656, 'learning_rate': 3.5999999999999994e-05, 'epoch': 0.5154639175257731}
+{'loss': 1.8477, 'grad_norm': 7.133514881134033, 'learning_rate': 4.2e-05, 'epoch': 0.6013745704467354}
+{'loss': 1.823, 'grad_norm': 7.010026931762695, 'learning_rate': 4.7999999999999994e-05, 'epoch': 0.6872852233676976}
+{'loss': 1.8122, 'grad_norm': 7.154852390289307, 'learning_rate': 5.399999999999999e-05, 'epoch': 0.7731958762886598}
+{'loss': 1.7865, 'grad_norm': 6.373566627502441, 'learning_rate': 5.9999999999999995e-05, 'epoch': 0.8591065292096219}
+{'eval_loss': 0.420531302690506, 'eval_accuracy': 0.85424, 'eval_auc': 0.9397637477501272, 'eval_f1': 0.8832185292329612, 'eval_mcc': 0.4862071207564733, 'eval_recall': 0.00083421875, 'eval_runtime': 87.1534, 'eval_samples_per_second': 573.701, 'eval_steps_per_second': 1.503, 'epoch': 0.8591065292096219}
+{'loss': 1.7628, 'grad_norm': 7.262064456939697, 'learning_rate': 6.599999999999999e-05, 'epoch': 0.9450171821305842}
+{'loss': 1.7536, 'grad_norm': 7.332259178161621, 'learning_rate': 7.199999999999999e-05, 'epoch': 1.034364261168385}
+{'loss': 1.6731, 'grad_norm': 7.227072715759277, 'learning_rate': 7.8e-05, 'epoch': 1.120274914089347}
+{'loss': 1.714, 'grad_norm': 7.174846649169922, 'learning_rate': 8.4e-05, 'epoch': 1.2061855670103092}
+{'loss': 1.6954, 'grad_norm': 6.56737756729126, 'learning_rate': 8.999999999999999e-05, 'epoch': 1.2920962199312716}
+{'eval_loss': 0.4544474482536316, 'eval_accuracy': 0.84756, 'eval_auc': 0.941708527189562, 'eval_f1': 0.878609431130852, 'eval_mcc': 0.4802322909858665, 'eval_recall': 0.0008276953125, 'eval_runtime': 86.7631, 'eval_samples_per_second': 576.282, 'eval_steps_per_second': 1.51, 'epoch': 1.2920962199312716}
+{'loss': 1.6495, 'grad_norm': 7.298186302185059, 'learning_rate': 9.599999999999999e-05, 'epoch': 1.3780068728522337}
+{'loss': 1.6811, 'grad_norm': 7.2736382484436035, 'learning_rate': 0.000102, 'epoch': 1.463917525773196}
+{'loss': 1.6398, 'grad_norm': 7.711477756500244, 'learning_rate': 0.00010799999999999998, 'epoch': 1.5498281786941581}
+{'loss': 1.5994, 'grad_norm': 7.228134632110596, 'learning_rate': 0.00011399999999999999, 'epoch': 1.6357388316151202}
+{'loss': 1.6041, 'grad_norm': 7.937507152557373, 'learning_rate': 0.00011999999999999999, 'epoch': 1.7216494845360826}
+{'eval_loss': 0.43064039945602417, 'eval_accuracy': 0.85726, 'eval_auc': 0.9411563033873651, 'eval_f1': 0.885352515880795, 'eval_mcc': 0.4907643437567263, 'eval_recall': 0.00083716796875, 'eval_runtime': 86.6918, 'eval_samples_per_second': 576.756, 'eval_steps_per_second': 1.511, 'epoch': 1.7216494845360826}
+{'loss': 1.5462, 'grad_norm': 7.436776638031006, 'learning_rate': 0.00012599999999999997, 'epoch': 1.8075601374570447}
+{'loss': 1.5739, 'grad_norm': 8.814562797546387, 'learning_rate': 0.00013199999999999998, 'epoch': 1.8934707903780068}
+{'loss': 1.5664, 'grad_norm': 7.762886047363281, 'learning_rate': 0.000138, 'epoch': 1.9793814432989691}
+{'loss': 1.5927, 'grad_norm': 8.201634407043457, 'learning_rate': 0.00014399999999999998, 'epoch': 2.06872852233677}
+{'loss': 1.5275, 'grad_norm': 8.375442504882812, 'learning_rate': 0.00015, 'epoch': 2.154639175257732}
+{'eval_loss': 0.4876633882522583, 'eval_accuracy': 0.84908, 'eval_auc': 0.9347673130914645, 'eval_f1': 0.8796037115173423, 'eval_mcc': 0.4796058616951558, 'eval_recall': 0.0008291796875, 'eval_runtime': 87.2641, 'eval_samples_per_second': 572.973, 'eval_steps_per_second': 1.501, 'epoch': 2.154639175257732}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500
+
+
+
+06/23/2025 15:18:17 - WARNING - huggingface_hub.repocard - Repo card metadata block was not found. Setting CardData to empty.
+{'loss': 1.5066, 'grad_norm': 7.3840484619140625, 'learning_rate': 0.000156, 'epoch': 2.240549828178694}
+{'loss': 1.4997, 'grad_norm': 7.171472072601318, 'learning_rate': 0.000162, 'epoch': 2.3264604810996565}
+{'loss': 1.4907, 'grad_norm': 7.965139865875244, 'learning_rate': 0.000168, 'epoch': 2.4123711340206184}
+{'loss': 1.5172, 'grad_norm': 9.838714599609375, 'learning_rate': 0.00017399999999999997, 'epoch': 2.4982817869415808}
+{'loss': 1.4609, 'grad_norm': 8.275819778442383, 'learning_rate': 0.00017999999999999998, 'epoch': 2.584192439862543}
+{'eval_loss': 0.5868052840232849, 'eval_accuracy': 0.82806, 'eval_auc': 0.9311027651328855, 'eval_f1': 0.8649808119537346, 'eval_mcc': 0.45912518249776557, 'eval_recall': 0.00080865234375, 'eval_runtime': 88.3089, 'eval_samples_per_second': 566.194, 'eval_steps_per_second': 1.483, 'epoch': 2.584192439862543}
+{'loss': 1.4481, 'grad_norm': 8.275985717773438, 'learning_rate': 0.000186, 'epoch': 2.670103092783505}
+{'loss': 1.4589, 'grad_norm': 8.318355560302734, 'learning_rate': 0.00019199999999999998, 'epoch': 2.7560137457044673}
+{'loss': 1.4744, 'grad_norm': 7.592397212982178, 'learning_rate': 0.000198, 'epoch': 2.8419243986254297}
+{'loss': 1.4293, 'grad_norm': 10.41020393371582, 'learning_rate': 0.000204, 'epoch': 2.927835051546392}
+{'loss': 1.492, 'grad_norm': 7.411369800567627, 'learning_rate': 0.00020999999999999998, 'epoch': 3.0171821305841924}
+{'eval_loss': 0.5046558380126953, 'eval_accuracy': 0.85096, 'eval_auc': 0.9374410798217704, 'eval_f1': 0.8810070968501038, 'eval_mcc': 0.4850380829110522, 'eval_recall': 0.000831015625, 'eval_runtime': 88.6332, 'eval_samples_per_second': 564.123, 'eval_steps_per_second': 1.478, 'epoch': 3.0171821305841924}
+{'loss': 1.4301, 'grad_norm': 8.891709327697754, 'learning_rate': 0.00021599999999999996, 'epoch': 3.1030927835051547}
+{'loss': 1.4018, 'grad_norm': 8.236685752868652, 'learning_rate': 0.00022199999999999998, 'epoch': 3.189003436426117}
+{'loss': 1.4545, 'grad_norm': 9.084787368774414, 'learning_rate': 0.00022799999999999999, 'epoch': 3.274914089347079}
+{'loss': 1.3897, 'grad_norm': 9.510562896728516, 'learning_rate': 0.000234, 'epoch': 3.3608247422680413}
+{'loss': 1.4123, 'grad_norm': 8.235371589660645, 'learning_rate': 0.00023999999999999998, 'epoch': 3.4467353951890036}
+{'eval_loss': 0.6090505719184875, 'eval_accuracy': 0.82696, 'eval_auc': 0.928250128722836, 'eval_f1': 0.8640998811027503, 'eval_mcc': 0.453430618997516, 'eval_recall': 0.000807578125, 'eval_runtime': 89.5178, 'eval_samples_per_second': 558.548, 'eval_steps_per_second': 1.463, 'epoch': 3.4467353951890036}
+{'loss': 1.4109, 'grad_norm': 10.992759704589844, 'learning_rate': 0.00024599999999999996, 'epoch': 3.5326460481099655}
+{'loss': 1.3771, 'grad_norm': 11.709593772888184, 'learning_rate': 0.00025199999999999995, 'epoch': 3.618556701030928}
+{'loss': 1.3901, 'grad_norm': 8.593743324279785, 'learning_rate': 0.000258, 'epoch': 3.70446735395189}
+{'loss': 1.4009, 'grad_norm': 8.043317794799805, 'learning_rate': 0.00026399999999999997, 'epoch': 3.790378006872852}
+{'loss': 1.3622, 'grad_norm': 8.36816692352295, 'learning_rate': 0.00027, 'epoch': 3.8762886597938144}
+{'eval_loss': 0.5735615491867065, 'eval_accuracy': 0.84136, 'eval_auc': 0.9345785150692447, 'eval_f1': 0.8743066978604461, 'eval_mcc': 0.47424169069750355, 'eval_recall': 0.000821640625, 'eval_runtime': 88.3395, 'eval_samples_per_second': 565.998, 'eval_steps_per_second': 1.483, 'epoch': 3.8762886597938144}
+{'loss': 1.39, 'grad_norm': 11.907637596130371, 'learning_rate': 0.000276, 'epoch': 3.9621993127147768}
+{'loss': 1.4074, 'grad_norm': 8.2728910446167, 'learning_rate': 0.00028199999999999997, 'epoch': 4.051546391752577}
+{'loss': 1.3366, 'grad_norm': 10.407207489013672, 'learning_rate': 0.00028799999999999995, 'epoch': 4.13745704467354}
+{'loss': 1.3528, 'grad_norm': 9.290909767150879, 'learning_rate': 0.000294, 'epoch': 4.223367697594502}
+{'loss': 1.5885, 'grad_norm': 8.888239860534668, 'learning_rate': 0.0003, 'epoch': 4.309278350515464}
+{'eval_loss': 0.43583035469055176, 'eval_accuracy': 0.8584, 'eval_auc': 0.9368746798471416, 'eval_f1': 0.8861576739955017, 'eval_mcc': 0.4924788616391798, 'eval_recall': 0.00083828125, 'eval_runtime': 87.7143, 'eval_samples_per_second': 570.032, 'eval_steps_per_second': 1.493, 'epoch': 4.309278350515464}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+
+
+
+06/23/2025 17:26:50 - WARNING - huggingface_hub.repocard - Repo card metadata block was not found. Setting CardData to empty.
+{'train_runtime': 15416.0335, 'train_samples_per_second': 249.091, 'train_steps_per_second': 0.065, 'train_loss': 1.5927718410491942, 'epoch': 4.309278350515464}
+***** train metrics *****
+  epoch                    =     4.3093
+  train_loss               =     1.5928
+  train_runtime            = 4:16:56.03
+  train_samples            =     893916
+  train_samples_per_second =    249.091
+  train_steps_per_second   =      0.065
+{'eval_loss': 0.43866637349128723, 'eval_accuracy': 0.85392, 'eval_auc': 0.9369703387327131, 'eval_f1': 0.8829769580693705, 'eval_mcc': 0.4851931032417366, 'eval_recall': 0.00083390625, 'eval_runtime': 87.1578, 'eval_samples_per_second': 573.672, 'eval_steps_per_second': 1.503, 'epoch': 4.309278350515464}
+***** eval metrics *****
+  epoch                   =     4.3093
+  eval_accuracy           =     0.8539
+  eval_auc                =      0.937
+  eval_f1                 =      0.883
+  eval_loss               =     0.4387
+  eval_mcc                =     0.4852
+  eval_recall             =     0.0008
+  eval_runtime            = 0:01:27.15
+  eval_samples            =      50000
+  eval_samples_per_second =    573.672
+  eval_steps_per_second   =      1.503
+06/23/2025 17:28:18 - INFO - __main__ - circle__6<<<<<<<<<<<<<<<<Done
+06/23/2025 17:28:18 - INFO - __main__ - circle_7>>>>>>>>>>>>>>>>>>>>>>>>start!!!!
+下采样后类别分布: [446958 446958]
+06/23/2025 17:29:29 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+下采样后类别分布: [446958 446958]
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+06/23/2025 17:29:29 - WARNING - accelerate.utils.other - Detected kernel version 4.19.90, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+06/23/2025 17:29:29 - INFO - __main__ - >>>>>>>>>>>>>>>>Start finetuning and evaluatoin......
+下采样后类别分布: [446958 446958]
+06/23/2025 17:29:30 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+06/23/2025 17:29:30 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+下采样后类别分布: [446958 446958]
+06/23/2025 17:29:37 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+{'loss': 2.0924, 'grad_norm': 8.894183158874512, 'learning_rate': 5.999999999999999e-06, 'epoch': 0.0859106529209622}
+{'loss': 2.0384, 'grad_norm': 8.209988594055176, 'learning_rate': 1.1999999999999999e-05, 'epoch': 0.1718213058419244}
+{'loss': 1.9967, 'grad_norm': 8.000510215759277, 'learning_rate': 1.7999999999999997e-05, 'epoch': 0.25773195876288657}
+{'loss': 1.9288, 'grad_norm': 7.155318737030029, 'learning_rate': 2.3999999999999997e-05, 'epoch': 0.3436426116838488}
+{'loss': 1.9305, 'grad_norm': 6.801989555358887, 'learning_rate': 2.9999999999999997e-05, 'epoch': 0.42955326460481097}
+{'eval_loss': 0.3876069188117981, 'eval_accuracy': 0.86676, 'eval_auc': 0.9428290149307146, 'eval_f1': 0.8920310573481415, 'eval_mcc': 0.5041519277380307, 'eval_recall': 0.0008464453125, 'eval_runtime': 87.6116, 'eval_samples_per_second': 570.701, 'eval_steps_per_second': 1.495, 'epoch': 0.42955326460481097}
+{'loss': 1.8668, 'grad_norm': 7.573949813842773, 'learning_rate': 3.5999999999999994e-05, 'epoch': 0.5154639175257731}
+{'loss': 1.8273, 'grad_norm': 7.43748140335083, 'learning_rate': 4.2e-05, 'epoch': 0.6013745704467354}
+{'loss': 1.7745, 'grad_norm': 7.722453594207764, 'learning_rate': 4.7999999999999994e-05, 'epoch': 0.6872852233676976}
+{'loss': 1.7569, 'grad_norm': 7.340243816375732, 'learning_rate': 5.399999999999999e-05, 'epoch': 0.7731958762886598}
+{'loss': 1.7246, 'grad_norm': 6.979032516479492, 'learning_rate': 5.9999999999999995e-05, 'epoch': 0.8591065292096219}
+{'eval_loss': 0.4368838369846344, 'eval_accuracy': 0.85256, 'eval_auc': 0.9386799366826383, 'eval_f1': 0.8820464637943952, 'eval_mcc': 0.4842087606458268, 'eval_recall': 0.000832578125, 'eval_runtime': 86.8198, 'eval_samples_per_second': 575.906, 'eval_steps_per_second': 1.509, 'epoch': 0.8591065292096219}
+{'loss': 1.733, 'grad_norm': 8.026959419250488, 'learning_rate': 6.599999999999999e-05, 'epoch': 0.9450171821305842}
+{'loss': 1.7542, 'grad_norm': 7.6964240074157715, 'learning_rate': 7.199999999999999e-05, 'epoch': 1.034364261168385}
+{'loss': 1.6412, 'grad_norm': 8.25954532623291, 'learning_rate': 7.8e-05, 'epoch': 1.120274914089347}
+{'loss': 1.7145, 'grad_norm': 8.242238998413086, 'learning_rate': 8.4e-05, 'epoch': 1.2061855670103092}
+{'loss': 1.6394, 'grad_norm': 6.820817470550537, 'learning_rate': 8.999999999999999e-05, 'epoch': 1.2920962199312716}
+{'eval_loss': 0.47478950023651123, 'eval_accuracy': 0.84374, 'eval_auc': 0.9403475762343095, 'eval_f1': 0.8759744257308304, 'eval_mcc': 0.47708479257639125, 'eval_recall': 0.00082396484375, 'eval_runtime': 86.0898, 'eval_samples_per_second': 580.789, 'eval_steps_per_second': 1.522, 'epoch': 1.2920962199312716}
+{'loss': 1.599, 'grad_norm': 6.964255332946777, 'learning_rate': 9.599999999999999e-05, 'epoch': 1.3780068728522337}
+{'loss': 1.6335, 'grad_norm': 7.176110744476318, 'learning_rate': 0.000102, 'epoch': 1.463917525773196}
+{'loss': 1.5948, 'grad_norm': 8.175700187683105, 'learning_rate': 0.00010799999999999998, 'epoch': 1.5498281786941581}
+{'loss': 1.5602, 'grad_norm': 9.33228874206543, 'learning_rate': 0.00011399999999999999, 'epoch': 1.6357388316151202}
+{'loss': 1.56, 'grad_norm': 8.213529586791992, 'learning_rate': 0.00011999999999999999, 'epoch': 1.7216494845360826}
+{'eval_loss': 0.4594321846961975, 'eval_accuracy': 0.85216, 'eval_auc': 0.9400810145656493, 'eval_f1': 0.8817813428709245, 'eval_mcc': 0.48422278129012913, 'eval_recall': 0.0008321875, 'eval_runtime': 86.6961, 'eval_samples_per_second': 576.728, 'eval_steps_per_second': 1.511, 'epoch': 1.7216494845360826}
+{'loss': 1.5306, 'grad_norm': 7.794117450714111, 'learning_rate': 0.00012599999999999997, 'epoch': 1.8075601374570447}
+{'loss': 1.5267, 'grad_norm': 10.099370956420898, 'learning_rate': 0.00013199999999999998, 'epoch': 1.8934707903780068}
+{'loss': 1.5177, 'grad_norm': 7.517324447631836, 'learning_rate': 0.000138, 'epoch': 1.9793814432989691}
+{'loss': 1.5445, 'grad_norm': 8.224822998046875, 'learning_rate': 0.00014399999999999998, 'epoch': 2.06872852233677}
+{'loss': 1.4635, 'grad_norm': 8.977228164672852, 'learning_rate': 0.00015, 'epoch': 2.154639175257732}
+{'eval_loss': 0.5318601131439209, 'eval_accuracy': 0.841, 'eval_auc': 0.9322158944982248, 'eval_f1': 0.8739362753841712, 'eval_mcc': 0.4693783491064274, 'eval_recall': 0.0008212890625, 'eval_runtime': 86.8588, 'eval_samples_per_second': 575.647, 'eval_steps_per_second': 1.508, 'epoch': 2.154639175257732}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500
+
+
+06/23/2025 19:36:52 - WARNING - huggingface_hub.repocard - Repo card metadata block was not found. Setting CardData to empty.
+{'loss': 1.4636, 'grad_norm': 7.477837562561035, 'learning_rate': 0.000156, 'epoch': 2.240549828178694}
+{'loss': 1.4461, 'grad_norm': 8.53902530670166, 'learning_rate': 0.000162, 'epoch': 2.3264604810996565}
+{'loss': 1.4592, 'grad_norm': 9.778120040893555, 'learning_rate': 0.000168, 'epoch': 2.4123711340206184}
+{'loss': 1.4624, 'grad_norm': 7.905782699584961, 'learning_rate': 0.00017399999999999997, 'epoch': 2.4982817869415808}
+{'loss': 1.4413, 'grad_norm': 8.243619918823242, 'learning_rate': 0.00017999999999999998, 'epoch': 2.584192439862543}
+{'eval_loss': 0.5839004516601562, 'eval_accuracy': 0.83256, 'eval_auc': 0.933072582546384, 'eval_f1': 0.8681058939383229, 'eval_mcc': 0.46281776876539255, 'eval_recall': 0.000813046875, 'eval_runtime': 86.799, 'eval_samples_per_second': 576.043, 'eval_steps_per_second': 1.509, 'epoch': 2.584192439862543}
+{'loss': 1.4088, 'grad_norm': 7.18373966217041, 'learning_rate': 0.000186, 'epoch': 2.670103092783505}
+{'loss': 1.4057, 'grad_norm': 8.61099624633789, 'learning_rate': 0.00019199999999999998, 'epoch': 2.7560137457044673}
+{'loss': 1.3959, 'grad_norm': 9.512743949890137, 'learning_rate': 0.000198, 'epoch': 2.8419243986254297}
+{'loss': 1.3653, 'grad_norm': 8.395822525024414, 'learning_rate': 0.000204, 'epoch': 2.927835051546392}
+{'loss': 1.4346, 'grad_norm': 8.364836692810059, 'learning_rate': 0.00020999999999999998, 'epoch': 3.0171821305841924}
+{'eval_loss': 0.6111529469490051, 'eval_accuracy': 0.83406, 'eval_auc': 0.934334415500016, 'eval_f1': 0.8692155903934055, 'eval_mcc': 0.4668085015689598, 'eval_recall': 0.00081451171875, 'eval_runtime': 86.864, 'eval_samples_per_second': 575.613, 'eval_steps_per_second': 1.508, 'epoch': 3.0171821305841924}
+{'loss': 1.4403, 'grad_norm': 10.559449195861816, 'learning_rate': 0.00021599999999999996, 'epoch': 3.1030927835051547}
+{'loss': 1.3269, 'grad_norm': 10.580843925476074, 'learning_rate': 0.00022199999999999998, 'epoch': 3.189003436426117}
+{'loss': 1.3852, 'grad_norm': 8.574325561523438, 'learning_rate': 0.00022799999999999999, 'epoch': 3.274914089347079}
+{'loss': 1.334, 'grad_norm': 7.420145034790039, 'learning_rate': 0.000234, 'epoch': 3.3608247422680413}
+{'loss': 1.336, 'grad_norm': 8.933116912841797, 'learning_rate': 0.00023999999999999998, 'epoch': 3.4467353951890036}
+{'eval_loss': 0.586958646774292, 'eval_accuracy': 0.83824, 'eval_auc': 0.9300168419663575, 'eval_f1': 0.8719373475486801, 'eval_mcc': 0.463616313497173, 'eval_recall': 0.00081859375, 'eval_runtime': 87.4365, 'eval_samples_per_second': 571.844, 'eval_steps_per_second': 1.498, 'epoch': 3.4467353951890036}
+{'loss': 1.3141, 'grad_norm': 9.428022384643555, 'learning_rate': 0.00024599999999999996, 'epoch': 3.5326460481099655}
+{'loss': 1.3665, 'grad_norm': 8.616958618164062, 'learning_rate': 0.00025199999999999995, 'epoch': 3.618556701030928}
+{'loss': 1.3348, 'grad_norm': 8.363139152526855, 'learning_rate': 0.000258, 'epoch': 3.70446735395189}
+{'loss': 1.3357, 'grad_norm': 7.8823137283325195, 'learning_rate': 0.00026399999999999997, 'epoch': 3.790378006872852}
+{'loss': 1.3316, 'grad_norm': 7.169768810272217, 'learning_rate': 0.00027, 'epoch': 3.8762886597938144}
+{'eval_loss': 0.6017742156982422, 'eval_accuracy': 0.83786, 'eval_auc': 0.932638999630492, 'eval_f1': 0.8717965574225203, 'eval_mcc': 0.4679366868718364, 'eval_recall': 0.00081822265625, 'eval_runtime': 86.1994, 'eval_samples_per_second': 580.05, 'eval_steps_per_second': 1.52, 'epoch': 3.8762886597938144}
+{'loss': 1.3317, 'grad_norm': 9.677650451660156, 'learning_rate': 0.000276, 'epoch': 3.9621993127147768}
+{'loss': 1.3301, 'grad_norm': 9.070904731750488, 'learning_rate': 0.00028199999999999997, 'epoch': 4.051546391752577}
+{'loss': 1.3134, 'grad_norm': 11.774748802185059, 'learning_rate': 0.00028799999999999995, 'epoch': 4.13745704467354}
+{'loss': 1.315, 'grad_norm': 8.440956115722656, 'learning_rate': 0.000294, 'epoch': 4.223367697594502}
+{'loss': 1.56, 'grad_norm': 10.289820671081543, 'learning_rate': 0.0003, 'epoch': 4.309278350515464}
+{'eval_loss': 0.41111814975738525, 'eval_accuracy': 0.86618, 'eval_auc': 0.9361470543432034, 'eval_f1': 0.8914798084971799, 'eval_mcc': 0.49871562471514447, 'eval_recall': 0.00084587890625, 'eval_runtime': 87.0286, 'eval_samples_per_second': 574.524, 'eval_steps_per_second': 1.505, 'epoch': 4.309278350515464}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+
+
+{'train_runtime': 15280.1669, 'train_samples_per_second': 251.306, 'train_steps_per_second': 0.065, 'train_loss': 1.551756212234497, 'epoch': 4.309278350515464}
+***** train metrics *****
+  epoch                    =     4.3093
+  train_loss               =     1.5518
+  train_runtime            = 4:14:40.16
+  train_samples            =     893916
+  train_samples_per_second =    251.306
+  train_steps_per_second   =      0.065
+{'eval_loss': 0.41310039162635803, 'eval_accuracy': 0.8629, 'eval_auc': 0.9367505504573194, 'eval_f1': 0.8891365610187556, 'eval_mcc': 0.49277121327894496, 'eval_recall': 0.00084267578125, 'eval_runtime': 85.7914, 'eval_samples_per_second': 582.809, 'eval_steps_per_second': 1.527, 'epoch': 4.309278350515464}
+***** eval metrics *****
+  epoch                   =     4.3093
+  eval_accuracy           =     0.8629
+  eval_auc                =     0.9368
+  eval_f1                 =     0.8891
+  eval_loss               =     0.4131
+  eval_mcc                =     0.4928
+  eval_recall             =     0.0008
+  eval_runtime            = 0:01:25.79
+  eval_samples            =      50000
+  eval_samples_per_second =    582.809
+  eval_steps_per_second   =      1.527
+06/23/2025 21:45:44 - INFO - __main__ - circle__7<<<<<<<<<<<<<<<<Done
+06/23/2025 21:45:44 - INFO - __main__ - circle_8>>>>>>>>>>>>>>>>>>>>>>>>start!!!!
+下采样后类别分布: [446958 446958]
+下采样后类别分布: [446958 446958]
+06/23/2025 21:46:57 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+06/23/2025 21:46:58 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+06/23/2025 21:46:58 - WARNING - accelerate.utils.other - Detected kernel version 4.19.90, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+06/23/2025 21:46:58 - INFO - __main__ - >>>>>>>>>>>>>>>>Start finetuning and evaluatoin......
+下采样后类别分布: [446958 446958]
+06/23/2025 21:47:00 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+下采样后类别分布: [446958 446958]
+06/23/2025 21:47:05 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+{'loss': 2.1218, 'grad_norm': 9.388374328613281, 'learning_rate': 5.999999999999999e-06, 'epoch': 0.0859106529209622}
+{'loss': 2.052, 'grad_norm': 8.514134407043457, 'learning_rate': 1.1999999999999999e-05, 'epoch': 0.1718213058419244}
+{'loss': 1.9827, 'grad_norm': 9.026312828063965, 'learning_rate': 1.7999999999999997e-05, 'epoch': 0.25773195876288657}
+{'loss': 1.9223, 'grad_norm': 7.396886348724365, 'learning_rate': 2.3999999999999997e-05, 'epoch': 0.3436426116838488}
+{'loss': 1.8984, 'grad_norm': 7.96805477142334, 'learning_rate': 2.9999999999999997e-05, 'epoch': 0.42955326460481097}
+{'eval_loss': 0.38393402099609375, 'eval_accuracy': 0.86804, 'eval_auc': 0.9433392714727036, 'eval_f1': 0.8928874588553212, 'eval_mcc': 0.5045901681338018, 'eval_recall': 0.0008476953125, 'eval_runtime': 87.1751, 'eval_samples_per_second': 573.559, 'eval_steps_per_second': 1.503, 'epoch': 0.42955326460481097}
+{'loss': 1.8173, 'grad_norm': 7.533690929412842, 'learning_rate': 3.5999999999999994e-05, 'epoch': 0.5154639175257731}
+{'loss': 1.8058, 'grad_norm': 7.335573673248291, 'learning_rate': 4.2e-05, 'epoch': 0.6013745704467354}
+{'loss': 1.7801, 'grad_norm': 6.667966842651367, 'learning_rate': 4.7999999999999994e-05, 'epoch': 0.6872852233676976}
+{'loss': 1.7352, 'grad_norm': 8.39992904663086, 'learning_rate': 5.399999999999999e-05, 'epoch': 0.7731958762886598}
+{'loss': 1.735, 'grad_norm': 6.555695056915283, 'learning_rate': 5.9999999999999995e-05, 'epoch': 0.8591065292096219}
+{'eval_loss': 0.4352295696735382, 'eval_accuracy': 0.85294, 'eval_auc': 0.9392220194554629, 'eval_f1': 0.8823193659343671, 'eval_mcc': 0.48492971960111686, 'eval_recall': 0.00083294921875, 'eval_runtime': 86.9295, 'eval_samples_per_second': 575.179, 'eval_steps_per_second': 1.507, 'epoch': 0.8591065292096219}
+{'loss': 1.7084, 'grad_norm': 6.871387004852295, 'learning_rate': 6.599999999999999e-05, 'epoch': 0.9450171821305842}
+{'loss': 1.7214, 'grad_norm': 6.81712532043457, 'learning_rate': 7.199999999999999e-05, 'epoch': 1.034364261168385}
+{'loss': 1.5937, 'grad_norm': 7.4795823097229, 'learning_rate': 7.8e-05, 'epoch': 1.120274914089347}
+{'loss': 1.6563, 'grad_norm': 7.690070152282715, 'learning_rate': 8.4e-05, 'epoch': 1.2061855670103092}
+{'loss': 1.6151, 'grad_norm': 7.719462871551514, 'learning_rate': 8.999999999999999e-05, 'epoch': 1.2920962199312716}
+{'eval_loss': 0.48406097292900085, 'eval_accuracy': 0.8438, 'eval_auc': 0.9387302696274321, 'eval_f1': 0.8759340923681608, 'eval_mcc': 0.4741120150757911, 'eval_recall': 0.0008240234375, 'eval_runtime': 87.0537, 'eval_samples_per_second': 574.358, 'eval_steps_per_second': 1.505, 'epoch': 1.2920962199312716}
+{'loss': 1.5844, 'grad_norm': 7.646550178527832, 'learning_rate': 9.599999999999999e-05, 'epoch': 1.3780068728522337}
+{'loss': 1.5951, 'grad_norm': 7.403079986572266, 'learning_rate': 0.000102, 'epoch': 1.463917525773196}
+{'loss': 1.5386, 'grad_norm': 7.687809944152832, 'learning_rate': 0.00010799999999999998, 'epoch': 1.5498281786941581}
+{'loss': 1.5019, 'grad_norm': 7.991333961486816, 'learning_rate': 0.00011399999999999999, 'epoch': 1.6357388316151202}
+{'loss': 1.5336, 'grad_norm': 7.694704532623291, 'learning_rate': 0.00011999999999999999, 'epoch': 1.7216494845360826}
+{'eval_loss': 0.493693470954895, 'eval_accuracy': 0.84514, 'eval_auc': 0.9383748934556808, 'eval_f1': 0.8768613066346194, 'eval_mcc': 0.47533068142428736, 'eval_recall': 0.00082533203125, 'eval_runtime': 86.906, 'eval_samples_per_second': 575.334, 'eval_steps_per_second': 1.507, 'epoch': 1.7216494845360826}
+{'loss': 1.4721, 'grad_norm': 8.209609985351562, 'learning_rate': 0.00012599999999999997, 'epoch': 1.8075601374570447}
+{'loss': 1.4613, 'grad_norm': 8.50447940826416, 'learning_rate': 0.00013199999999999998, 'epoch': 1.8934707903780068}
+{'loss': 1.467, 'grad_norm': 7.3030571937561035, 'learning_rate': 0.000138, 'epoch': 1.9793814432989691}
+{'loss': 1.4938, 'grad_norm': 8.733321189880371, 'learning_rate': 0.00014399999999999998, 'epoch': 2.06872852233677}
+{'loss': 1.4288, 'grad_norm': 9.005171775817871, 'learning_rate': 0.00015, 'epoch': 2.154639175257732}
+{'eval_loss': 0.5484169721603394, 'eval_accuracy': 0.84308, 'eval_auc': 0.9323716610638636, 'eval_f1': 0.8754316046788776, 'eval_mcc': 0.47330785320557583, 'eval_recall': 0.0008233203125, 'eval_runtime': 87.7002, 'eval_samples_per_second': 570.124, 'eval_steps_per_second': 1.494, 'epoch': 2.154639175257732}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500
+
+
+{'loss': 1.3804, 'grad_norm': 8.828933715820312, 'learning_rate': 0.000156, 'epoch': 2.240549828178694}
+{'loss': 1.3828, 'grad_norm': 7.630536079406738, 'learning_rate': 0.000162, 'epoch': 2.3264604810996565}
+{'loss': 1.3824, 'grad_norm': 11.27059268951416, 'learning_rate': 0.000168, 'epoch': 2.4123711340206184}
+{'loss': 1.4168, 'grad_norm': 8.385622024536133, 'learning_rate': 0.00017399999999999997, 'epoch': 2.4982817869415808}
+{'loss': 1.3878, 'grad_norm': 8.342894554138184, 'learning_rate': 0.00017999999999999998, 'epoch': 2.584192439862543}
+{'eval_loss': 0.6300919055938721, 'eval_accuracy': 0.82636, 'eval_auc': 0.9321671951069537, 'eval_f1': 0.8637955162785006, 'eval_mcc': 0.45762051879100213, 'eval_recall': 0.0008069921875, 'eval_runtime': 87.5692, 'eval_samples_per_second': 570.977, 'eval_steps_per_second': 1.496, 'epoch': 2.584192439862543}
+{'loss': 1.3471, 'grad_norm': 8.098642349243164, 'learning_rate': 0.000186, 'epoch': 2.670103092783505}
+{'loss': 1.3505, 'grad_norm': 7.740479946136475, 'learning_rate': 0.00019199999999999998, 'epoch': 2.7560137457044673}
+{'loss': 1.3836, 'grad_norm': 11.332803726196289, 'learning_rate': 0.000198, 'epoch': 2.8419243986254297}
+{'loss': 1.3577, 'grad_norm': 7.890913009643555, 'learning_rate': 0.000204, 'epoch': 2.927835051546392}
+{'loss': 1.3884, 'grad_norm': 9.138195037841797, 'learning_rate': 0.00020999999999999998, 'epoch': 3.0171821305841924}
+{'eval_loss': 0.6046362519264221, 'eval_accuracy': 0.8353, 'eval_auc': 0.9335480086551278, 'eval_f1': 0.8700316312849562, 'eval_mcc': 0.4661126680437105, 'eval_recall': 0.00081572265625, 'eval_runtime': 86.9266, 'eval_samples_per_second': 575.198, 'eval_steps_per_second': 1.507, 'epoch': 3.0171821305841924}
+{'loss': 1.3527, 'grad_norm': 8.235618591308594, 'learning_rate': 0.00021599999999999996, 'epoch': 3.1030927835051547}
+{'loss': 1.3119, 'grad_norm': 8.274250984191895, 'learning_rate': 0.00022199999999999998, 'epoch': 3.189003436426117}
+{'loss': 1.3355, 'grad_norm': 8.163387298583984, 'learning_rate': 0.00022799999999999999, 'epoch': 3.274914089347079}
+{'loss': 1.2924, 'grad_norm': 8.76081371307373, 'learning_rate': 0.000234, 'epoch': 3.3608247422680413}
+{'loss': 1.3068, 'grad_norm': 9.886194229125977, 'learning_rate': 0.00023999999999999998, 'epoch': 3.4467353951890036}
+{'eval_loss': 0.6874882578849792, 'eval_accuracy': 0.8196, 'eval_auc': 0.9250435547315697, 'eval_f1': 0.8589335335847651, 'eval_mcc': 0.445596067710407, 'eval_recall': 0.000800390625, 'eval_runtime': 86.4524, 'eval_samples_per_second': 578.353, 'eval_steps_per_second': 1.515, 'epoch': 3.4467353951890036}
+{'loss': 1.274, 'grad_norm': 9.570045471191406, 'learning_rate': 0.00024599999999999996, 'epoch': 3.5326460481099655}
+{'loss': 1.2852, 'grad_norm': 8.983708381652832, 'learning_rate': 0.00025199999999999995, 'epoch': 3.618556701030928}
+{'loss': 1.2815, 'grad_norm': 8.634588241577148, 'learning_rate': 0.000258, 'epoch': 3.70446735395189}
+{'loss': 1.3043, 'grad_norm': 8.007238388061523, 'learning_rate': 0.00026399999999999997, 'epoch': 3.790378006872852}
+{'loss': 1.2735, 'grad_norm': 8.651637077331543, 'learning_rate': 0.00027, 'epoch': 3.8762886597938144}
+{'eval_loss': 0.6429855227470398, 'eval_accuracy': 0.83396, 'eval_auc': 0.9326520916905497, 'eval_f1': 0.8690867898073062, 'eval_mcc': 0.46437148538983086, 'eval_recall': 0.0008144140625, 'eval_runtime': 86.519, 'eval_samples_per_second': 577.908, 'eval_steps_per_second': 1.514, 'epoch': 3.8762886597938144}
+{'loss': 1.3049, 'grad_norm': 9.402113914489746, 'learning_rate': 0.000276, 'epoch': 3.9621993127147768}
+{'loss': 1.28, 'grad_norm': 8.82583236694336, 'learning_rate': 0.00028199999999999997, 'epoch': 4.051546391752577}
+{'loss': 1.2579, 'grad_norm': 9.787676811218262, 'learning_rate': 0.00028799999999999995, 'epoch': 4.13745704467354}
+{'loss': 1.2379, 'grad_norm': 8.93185806274414, 'learning_rate': 0.000294, 'epoch': 4.223367697594502}
+{'loss': 1.513, 'grad_norm': 10.16135311126709, 'learning_rate': 0.0003, 'epoch': 4.309278350515464}
+{'eval_loss': 0.42115485668182373, 'eval_accuracy': 0.86784, 'eval_auc': 0.938010912326586, 'eval_f1': 0.8927052073213938, 'eval_mcc': 0.502975662375552, 'eval_recall': 0.0008475, 'eval_runtime': 86.4237, 'eval_samples_per_second': 578.545, 'eval_steps_per_second': 1.516, 'epoch': 4.309278350515464}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+
+
+
+{'train_runtime': 15273.2589, 'train_samples_per_second': 251.42, 'train_steps_per_second': 0.065, 'train_loss': 1.5122264080047607, 'epoch': 4.309278350515464}
+***** train metrics *****
+  epoch                    =     4.3093
+  train_loss               =     1.5122
+  train_runtime            = 4:14:33.25
+  train_samples            =     893916
+  train_samples_per_second =     251.42
+  train_steps_per_second   =      0.065
+{'eval_loss': 0.4197399914264679, 'eval_accuracy': 0.86554, 'eval_auc': 0.9384590022611925, 'eval_f1': 0.891048394022761, 'eval_mcc': 0.4983829914518826, 'eval_recall': 0.00084525390625, 'eval_runtime': 87.0714, 'eval_samples_per_second': 574.242, 'eval_steps_per_second': 1.505, 'epoch': 4.309278350515464}
+***** eval metrics *****
+  epoch                   =     4.3093
+  eval_accuracy           =     0.8655
+  eval_auc                =     0.9385
+  eval_f1                 =      0.891
+  eval_loss               =     0.4197
+  eval_mcc                =     0.4984
+  eval_recall             =     0.0008
+  eval_runtime            = 0:01:27.07
+  eval_samples            =      50000
+  eval_samples_per_second =    574.242
+  eval_steps_per_second   =      1.505
+06/24/2025 02:03:08 - INFO - __main__ - circle__8<<<<<<<<<<<<<<<<Done
+06/24/2025 02:03:08 - INFO - __main__ - circle_9>>>>>>>>>>>>>>>>>>>>>>>>start!!!!
+下采样后类别分布: [446958 446958]
+06/24/2025 02:04:18 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+下采样后类别分布: [446958 446958]
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+下采样后类别分布: [446958 446958]
+06/24/2025 02:04:19 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+06/24/2025 02:04:19 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+06/24/2025 02:04:19 - WARNING - accelerate.utils.other - Detected kernel version 4.19.90, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+06/24/2025 02:04:19 - INFO - __main__ - >>>>>>>>>>>>>>>>Start finetuning and evaluatoin......
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+下采样后类别分布: [446958 446958]
+06/24/2025 02:04:27 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+{'loss': 2.1123, 'grad_norm': 9.61120891571045, 'learning_rate': 5.999999999999999e-06, 'epoch': 0.0859106529209622}
+{'loss': 2.0306, 'grad_norm': 9.244572639465332, 'learning_rate': 1.1999999999999999e-05, 'epoch': 0.1718213058419244}
+{'loss': 1.9707, 'grad_norm': 8.471087455749512, 'learning_rate': 1.7999999999999997e-05, 'epoch': 0.25773195876288657}
+{'loss': 1.9033, 'grad_norm': 6.964705467224121, 'learning_rate': 2.3999999999999997e-05, 'epoch': 0.3436426116838488}
+{'loss': 1.8933, 'grad_norm': 7.833820343017578, 'learning_rate': 2.9999999999999997e-05, 'epoch': 0.42955326460481097}
+{'eval_loss': 0.3958371579647064, 'eval_accuracy': 0.868, 'eval_auc': 0.9436609190474917, 'eval_f1': 0.8929537579409972, 'eval_mcc': 0.5075575492004543, 'eval_recall': 0.00084765625, 'eval_runtime': 86.906, 'eval_samples_per_second': 575.334, 'eval_steps_per_second': 1.507, 'epoch': 0.42955326460481097}
+{'loss': 1.8298, 'grad_norm': 7.5776753425598145, 'learning_rate': 3.5999999999999994e-05, 'epoch': 0.5154639175257731}
+{'loss': 1.7893, 'grad_norm': 7.468664169311523, 'learning_rate': 4.2e-05, 'epoch': 0.6013745704467354}
+{'loss': 1.7618, 'grad_norm': 7.462300777435303, 'learning_rate': 4.7999999999999994e-05, 'epoch': 0.6872852233676976}
+{'loss': 1.7015, 'grad_norm': 7.703929901123047, 'learning_rate': 5.399999999999999e-05, 'epoch': 0.7731958762886598}
+{'loss': 1.7101, 'grad_norm': 7.3809494972229, 'learning_rate': 5.9999999999999995e-05, 'epoch': 0.8591065292096219}
+{'eval_loss': 0.45195555686950684, 'eval_accuracy': 0.85176, 'eval_auc': 0.9398677250565297, 'eval_f1': 0.8815668243107252, 'eval_mcc': 0.48602075159184294, 'eval_recall': 0.000831796875, 'eval_runtime': 85.6658, 'eval_samples_per_second': 583.664, 'eval_steps_per_second': 1.529, 'epoch': 0.8591065292096219}
+{'loss': 1.6849, 'grad_norm': 7.331131935119629, 'learning_rate': 6.599999999999999e-05, 'epoch': 0.9450171821305842}
+{'loss': 1.6875, 'grad_norm': 7.299590587615967, 'learning_rate': 7.199999999999999e-05, 'epoch': 1.034364261168385}
+{'loss': 1.5702, 'grad_norm': 8.388696670532227, 'learning_rate': 7.8e-05, 'epoch': 1.120274914089347}
+{'loss': 1.6469, 'grad_norm': 7.737396717071533, 'learning_rate': 8.4e-05, 'epoch': 1.2061855670103092}
+{'loss': 1.5899, 'grad_norm': 6.441387176513672, 'learning_rate': 8.999999999999999e-05, 'epoch': 1.2920962199312716}
+{'eval_loss': 0.47291773557662964, 'eval_accuracy': 0.8501, 'eval_auc': 0.9403394380065434, 'eval_f1': 0.8804120613073405, 'eval_mcc': 0.4842243912832519, 'eval_recall': 0.00083017578125, 'eval_runtime': 86.4617, 'eval_samples_per_second': 578.291, 'eval_steps_per_second': 1.515, 'epoch': 1.2920962199312716}
+{'loss': 1.5245, 'grad_norm': 7.034195423126221, 'learning_rate': 9.599999999999999e-05, 'epoch': 1.3780068728522337}
+{'loss': 1.5513, 'grad_norm': 7.511909008026123, 'learning_rate': 0.000102, 'epoch': 1.463917525773196}
+{'loss': 1.5362, 'grad_norm': 7.932262420654297, 'learning_rate': 0.00010799999999999998, 'epoch': 1.5498281786941581}
+{'loss': 1.4939, 'grad_norm': 8.457709312438965, 'learning_rate': 0.00011399999999999999, 'epoch': 1.6357388316151202}
+{'loss': 1.5047, 'grad_norm': 7.697806358337402, 'learning_rate': 0.00011999999999999999, 'epoch': 1.7216494845360826}
+{'eval_loss': 0.4956054985523224, 'eval_accuracy': 0.84848, 'eval_auc': 0.9392136537708773, 'eval_f1': 0.8792892466090934, 'eval_mcc': 0.48264370502164894, 'eval_recall': 0.00082859375, 'eval_runtime': 86.1363, 'eval_samples_per_second': 580.475, 'eval_steps_per_second': 1.521, 'epoch': 1.7216494845360826}
+{'loss': 1.4549, 'grad_norm': 8.665493965148926, 'learning_rate': 0.00012599999999999997, 'epoch': 1.8075601374570447}
+{'loss': 1.4484, 'grad_norm': 8.976828575134277, 'learning_rate': 0.00013199999999999998, 'epoch': 1.8934707903780068}
+{'loss': 1.4461, 'grad_norm': 7.385019779205322, 'learning_rate': 0.000138, 'epoch': 1.9793814432989691}
+{'loss': 1.4782, 'grad_norm': 9.189556121826172, 'learning_rate': 0.00014399999999999998, 'epoch': 2.06872852233677}
+{'loss': 1.3937, 'grad_norm': 9.231005668640137, 'learning_rate': 0.00015, 'epoch': 2.154639175257732}
+{'eval_loss': 0.5632431507110596, 'eval_accuracy': 0.84134, 'eval_auc': 0.9327362182199694, 'eval_f1': 0.8742280419965717, 'eval_mcc': 0.47178841116685244, 'eval_recall': 0.00082162109375, 'eval_runtime': 87.8365, 'eval_samples_per_second': 569.239, 'eval_steps_per_second': 1.491, 'epoch': 2.154639175257732}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500
+
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500
+
+{'loss': 1.3878, 'grad_norm': 8.791756629943848, 'learning_rate': 0.000156, 'epoch': 2.240549828178694}
+{'loss': 1.3794, 'grad_norm': 7.386776447296143, 'learning_rate': 0.000162, 'epoch': 2.3264604810996565}
+{'loss': 1.353, 'grad_norm': 9.954270362854004, 'learning_rate': 0.000168, 'epoch': 2.4123711340206184}
+{'loss': 1.3934, 'grad_norm': 7.333175182342529, 'learning_rate': 0.00017399999999999997, 'epoch': 2.4982817869415808}
+{'loss': 1.3503, 'grad_norm': 8.075868606567383, 'learning_rate': 0.00017999999999999998, 'epoch': 2.584192439862543}
+{'eval_loss': 0.640697717666626, 'eval_accuracy': 0.82884, 'eval_auc': 0.9327772579289911, 'eval_f1': 0.8655454426607976, 'eval_mcc': 0.4606854741562931, 'eval_recall': 0.0008094140625, 'eval_runtime': 87.5607, 'eval_samples_per_second': 571.032, 'eval_steps_per_second': 1.496, 'epoch': 2.584192439862543}
+{'loss': 1.3141, 'grad_norm': 9.28794002532959, 'learning_rate': 0.000186, 'epoch': 2.670103092783505}
+{'loss': 1.32, 'grad_norm': 7.9224677085876465, 'learning_rate': 0.00019199999999999998, 'epoch': 2.7560137457044673}
+{'loss': 1.3301, 'grad_norm': 11.779048919677734, 'learning_rate': 0.000198, 'epoch': 2.8419243986254297}
+{'loss': 1.3287, 'grad_norm': 8.346152305603027, 'learning_rate': 0.000204, 'epoch': 2.927835051546392}
+{'loss': 1.3217, 'grad_norm': 7.879942893981934, 'learning_rate': 0.00020999999999999998, 'epoch': 3.0171821305841924}
+{'eval_loss': 0.5981047749519348, 'eval_accuracy': 0.84176, 'eval_auc': 0.9340957335386723, 'eval_f1': 0.8745694784915478, 'eval_mcc': 0.47405804372538035, 'eval_recall': 0.00082203125, 'eval_runtime': 86.4131, 'eval_samples_per_second': 578.616, 'eval_steps_per_second': 1.516, 'epoch': 3.0171821305841924}
+{'loss': 1.323, 'grad_norm': 9.009936332702637, 'learning_rate': 0.00021599999999999996, 'epoch': 3.1030927835051547}
+{'loss': 1.2645, 'grad_norm': 8.379465103149414, 'learning_rate': 0.00022199999999999998, 'epoch': 3.189003436426117}
+{'loss': 1.2769, 'grad_norm': 10.268939018249512, 'learning_rate': 0.00022799999999999999, 'epoch': 3.274914089347079}
+{'loss': 1.2371, 'grad_norm': 8.558996200561523, 'learning_rate': 0.000234, 'epoch': 3.3608247422680413}
+{'loss': 1.2526, 'grad_norm': 9.30958080291748, 'learning_rate': 0.00023999999999999998, 'epoch': 3.4467353951890036}
+{'eval_loss': 0.6914861798286438, 'eval_accuracy': 0.82502, 'eval_auc': 0.9253215010571483, 'eval_f1': 0.8627058776758147, 'eval_mcc': 0.44995682751861754, 'eval_recall': 0.00080568359375, 'eval_runtime': 87.2202, 'eval_samples_per_second': 573.261, 'eval_steps_per_second': 1.502, 'epoch': 3.4467353951890036}
+{'loss': 1.2566, 'grad_norm': 11.987177848815918, 'learning_rate': 0.00024599999999999996, 'epoch': 3.5326460481099655}
+{'loss': 1.2707, 'grad_norm': 8.922425270080566, 'learning_rate': 0.00025199999999999995, 'epoch': 3.618556701030928}
+{'loss': 1.2368, 'grad_norm': 9.295561790466309, 'learning_rate': 0.000258, 'epoch': 3.70446735395189}
+{'loss': 1.2197, 'grad_norm': 9.471668243408203, 'learning_rate': 0.00026399999999999997, 'epoch': 3.790378006872852}
+{'loss': 1.2145, 'grad_norm': 8.620824813842773, 'learning_rate': 0.00027, 'epoch': 3.8762886597938144}
+{'eval_loss': 0.7358878254890442, 'eval_accuracy': 0.8204, 'eval_auc': 0.9285009958709438, 'eval_f1': 0.8595737864013213, 'eval_mcc': 0.4498249033170904, 'eval_recall': 0.000801171875, 'eval_runtime': 87.1215, 'eval_samples_per_second': 573.911, 'eval_steps_per_second': 1.504, 'epoch': 3.8762886597938144}
+{'loss': 1.2523, 'grad_norm': 9.702141761779785, 'learning_rate': 0.000276, 'epoch': 3.9621993127147768}
+{'loss': 1.2197, 'grad_norm': 10.522924423217773, 'learning_rate': 0.00028199999999999997, 'epoch': 4.051546391752577}
+{'loss': 1.1858, 'grad_norm': 11.216222763061523, 'learning_rate': 0.00028799999999999995, 'epoch': 4.13745704467354}
+{'loss': 1.1873, 'grad_norm': 10.09040641784668, 'learning_rate': 0.000294, 'epoch': 4.223367697594502}
+{'loss': 1.4495, 'grad_norm': 11.428193092346191, 'learning_rate': 0.0003, 'epoch': 4.309278350515464}
+{'eval_loss': 0.4404192864894867, 'eval_accuracy': 0.86372, 'eval_auc': 0.9368933283523637, 'eval_f1': 0.8897505769452608, 'eval_mcc': 0.49516850623745234, 'eval_recall': 0.0008434765625, 'eval_runtime': 87.2047, 'eval_samples_per_second': 573.363, 'eval_steps_per_second': 1.502, 'epoch': 4.309278350515464}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+
+
+{'train_runtime': 15307.3828, 'train_samples_per_second': 250.859, 'train_steps_per_second': 0.065, 'train_loss': 1.4807839756011962, 'epoch': 4.309278350515464}
+***** train metrics *****
+  epoch                    =     4.3093
+  train_loss               =     1.4808
+  train_runtime            = 4:15:07.38
+  train_samples            =     893916
+  train_samples_per_second =    250.859
+  train_steps_per_second   =      0.065
+{'eval_loss': 0.4428336024284363, 'eval_accuracy': 0.86052, 'eval_auc': 0.9368562322128767, 'eval_f1': 0.8875171352024791, 'eval_mcc': 0.49110844541470516, 'eval_recall': 0.0008403515625, 'eval_runtime': 86.9163, 'eval_samples_per_second': 575.266, 'eval_steps_per_second': 1.507, 'epoch': 4.309278350515464}
+***** eval metrics *****
+  epoch                   =     4.3093
+  eval_accuracy           =     0.8605
+  eval_auc                =     0.9369
+  eval_f1                 =     0.8875
+  eval_loss               =     0.4428
+  eval_mcc                =     0.4911
+  eval_recall             =     0.0008
+  eval_runtime            = 0:01:26.91
+  eval_samples            =      50000
+  eval_samples_per_second =    575.266
+  eval_steps_per_second   =      1.507
+06/24/2025 06:21:03 - INFO - __main__ - circle__9<<<<<<<<<<<<<<<<Done
+06/24/2025 06:21:03 - INFO - __main__ - circle_10>>>>>>>>>>>>>>>>>>>>>>>>start!!!!
+下采样后类别分布: [446958 446958]
+下采样后类别分布: [446958 446958]
+06/24/2025 06:22:13 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+06/24/2025 06:22:14 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+下采样后类别分布: [446958 446958]
+06/24/2025 06:22:15 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+06/24/2025 06:22:15 - WARNING - accelerate.utils.other - Detected kernel version 4.19.90, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+06/24/2025 06:22:15 - INFO - __main__ - >>>>>>>>>>>>>>>>Start finetuning and evaluatoin......
+下采样后类别分布: [446958 446958]
+06/24/2025 06:22:22 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+{'loss': 2.1248, 'grad_norm': 10.398795127868652, 'learning_rate': 5.999999999999999e-06, 'epoch': 0.0859106529209622}
+{'loss': 2.0832, 'grad_norm': 9.15162467956543, 'learning_rate': 1.1999999999999999e-05, 'epoch': 0.1718213058419244}
+{'loss': 1.9657, 'grad_norm': 8.680174827575684, 'learning_rate': 1.7999999999999997e-05, 'epoch': 0.25773195876288657}
+{'loss': 1.871, 'grad_norm': 7.149383544921875, 'learning_rate': 2.3999999999999997e-05, 'epoch': 0.3436426116838488}
+{'loss': 1.8741, 'grad_norm': 7.686724662780762, 'learning_rate': 2.9999999999999997e-05, 'epoch': 0.42955326460481097}
+{'eval_loss': 0.4058053493499756, 'eval_accuracy': 0.86558, 'eval_auc': 0.943028456159701, 'eval_f1': 0.8912417033399388, 'eval_mcc': 0.5037783722366622, 'eval_recall': 0.00084529296875, 'eval_runtime': 86.8671, 'eval_samples_per_second': 575.592, 'eval_steps_per_second': 1.508, 'epoch': 0.42955326460481097}
+{'loss': 1.8143, 'grad_norm': 8.566262245178223, 'learning_rate': 3.5999999999999994e-05, 'epoch': 0.5154639175257731}
+{'loss': 1.7783, 'grad_norm': 7.251307010650635, 'learning_rate': 4.2e-05, 'epoch': 0.6013745704467354}
+{'loss': 1.7528, 'grad_norm': 7.635329723358154, 'learning_rate': 4.7999999999999994e-05, 'epoch': 0.6872852233676976}
+{'loss': 1.6956, 'grad_norm': 7.688081741333008, 'learning_rate': 5.399999999999999e-05, 'epoch': 0.7731958762886598}
+{'loss': 1.6806, 'grad_norm': 7.233878135681152, 'learning_rate': 5.9999999999999995e-05, 'epoch': 0.8591065292096219}
+{'eval_loss': 0.4555324912071228, 'eval_accuracy': 0.8509, 'eval_auc': 0.9398087487525913, 'eval_f1': 0.880924983859122, 'eval_mcc': 0.4835449523649131, 'eval_recall': 0.00083095703125, 'eval_runtime': 87.0412, 'eval_samples_per_second': 574.441, 'eval_steps_per_second': 1.505, 'epoch': 0.8591065292096219}
+{'loss': 1.6611, 'grad_norm': 7.151459217071533, 'learning_rate': 6.599999999999999e-05, 'epoch': 0.9450171821305842}
+{'loss': 1.6489, 'grad_norm': 7.708467483520508, 'learning_rate': 7.199999999999999e-05, 'epoch': 1.034364261168385}
+{'loss': 1.5901, 'grad_norm': 9.40520191192627, 'learning_rate': 7.8e-05, 'epoch': 1.120274914089347}
+{'loss': 1.6133, 'grad_norm': 8.577169418334961, 'learning_rate': 8.4e-05, 'epoch': 1.2061855670103092}
+{'loss': 1.5188, 'grad_norm': 7.251949787139893, 'learning_rate': 8.999999999999999e-05, 'epoch': 1.2920962199312716}
+{'eval_loss': 0.4761529266834259, 'eval_accuracy': 0.85164, 'eval_auc': 0.9401530947455845, 'eval_f1': 0.8814925913744102, 'eval_mcc': 0.4862164454768022, 'eval_recall': 0.0008316796875, 'eval_runtime': 87.6979, 'eval_samples_per_second': 570.139, 'eval_steps_per_second': 1.494, 'epoch': 1.2920962199312716}
+{'loss': 1.5177, 'grad_norm': 7.732306957244873, 'learning_rate': 9.599999999999999e-05, 'epoch': 1.3780068728522337}
+{'loss': 1.52, 'grad_norm': 7.40831184387207, 'learning_rate': 0.000102, 'epoch': 1.463917525773196}
+{'loss': 1.4862, 'grad_norm': 7.668342590332031, 'learning_rate': 0.00010799999999999998, 'epoch': 1.5498281786941581}
+{'loss': 1.4462, 'grad_norm': 7.67602014541626, 'learning_rate': 0.00011399999999999999, 'epoch': 1.6357388316151202}
+{'loss': 1.4315, 'grad_norm': 8.055341720581055, 'learning_rate': 0.00011999999999999999, 'epoch': 1.7216494845360826}
+{'eval_loss': 0.5160225629806519, 'eval_accuracy': 0.84546, 'eval_auc': 0.9376329499880469, 'eval_f1': 0.8771122618090217, 'eval_mcc': 0.47670043445423466, 'eval_recall': 0.00082564453125, 'eval_runtime': 87.429, 'eval_samples_per_second': 571.893, 'eval_steps_per_second': 1.498, 'epoch': 1.7216494845360826}
+{'loss': 1.4122, 'grad_norm': 9.20889949798584, 'learning_rate': 0.00012599999999999997, 'epoch': 1.8075601374570447}
+{'loss': 1.4094, 'grad_norm': 11.47065258026123, 'learning_rate': 0.00013199999999999998, 'epoch': 1.8934707903780068}
+{'loss': 1.4279, 'grad_norm': 8.831939697265625, 'learning_rate': 0.000138, 'epoch': 1.9793814432989691}
+{'loss': 1.3986, 'grad_norm': 9.22217082977295, 'learning_rate': 0.00014399999999999998, 'epoch': 2.06872852233677}
+{'loss': 1.3368, 'grad_norm': 9.531554222106934, 'learning_rate': 0.00015, 'epoch': 2.154639175257732}
+{'eval_loss': 0.6120398044586182, 'eval_accuracy': 0.8337, 'eval_auc': 0.9300712041462412, 'eval_f1': 0.8688671907131629, 'eval_mcc': 0.462604467239918, 'eval_recall': 0.00081416015625, 'eval_runtime': 86.5514, 'eval_samples_per_second': 577.691, 'eval_steps_per_second': 1.514, 'epoch': 2.154639175257732}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-500
+
+
+{'loss': 1.3142, 'grad_norm': 7.557616710662842, 'learning_rate': 0.000156, 'epoch': 2.240549828178694}
+{'loss': 1.3374, 'grad_norm': 8.05500602722168, 'learning_rate': 0.000162, 'epoch': 2.3264604810996565}
+{'loss': 1.3177, 'grad_norm': 11.559670448303223, 'learning_rate': 0.000168, 'epoch': 2.4123711340206184}
+{'loss': 1.3641, 'grad_norm': 7.695828437805176, 'learning_rate': 0.00017399999999999997, 'epoch': 2.4982817869415808}
+{'loss': 1.3215, 'grad_norm': 7.941586017608643, 'learning_rate': 0.00017999999999999998, 'epoch': 2.584192439862543}
+{'eval_loss': 0.6769264340400696, 'eval_accuracy': 0.82188, 'eval_auc': 0.9305411358434986, 'eval_f1': 0.8606312533853987, 'eval_mcc': 0.45212070545918154, 'eval_recall': 0.0008026171875, 'eval_runtime': 87.6977, 'eval_samples_per_second': 570.141, 'eval_steps_per_second': 1.494, 'epoch': 2.584192439862543}
+{'loss': 1.2901, 'grad_norm': 8.456310272216797, 'learning_rate': 0.000186, 'epoch': 2.670103092783505}
+{'loss': 1.2906, 'grad_norm': 8.174185752868652, 'learning_rate': 0.00019199999999999998, 'epoch': 2.7560137457044673}
+{'loss': 1.296, 'grad_norm': 8.08062744140625, 'learning_rate': 0.000198, 'epoch': 2.8419243986254297}
+{'loss': 1.2668, 'grad_norm': 8.534171104431152, 'learning_rate': 0.000204, 'epoch': 2.927835051546392}
+{'loss': 1.3155, 'grad_norm': 8.555103302001953, 'learning_rate': 0.00020999999999999998, 'epoch': 3.0171821305841924}
+{'eval_loss': 0.6635966300964355, 'eval_accuracy': 0.83236, 'eval_auc': 0.9319310210785948, 'eval_f1': 0.8679739808007934, 'eval_mcc': 0.4629256689237316, 'eval_recall': 0.0008128515625, 'eval_runtime': 86.8248, 'eval_samples_per_second': 575.872, 'eval_steps_per_second': 1.509, 'epoch': 3.0171821305841924}
+{'loss': 1.2826, 'grad_norm': 8.25059986114502, 'learning_rate': 0.00021599999999999996, 'epoch': 3.1030927835051547}
+{'loss': 1.2199, 'grad_norm': 8.491832733154297, 'learning_rate': 0.00022199999999999998, 'epoch': 3.189003436426117}
+{'loss': 1.2698, 'grad_norm': 9.632577896118164, 'learning_rate': 0.00022799999999999999, 'epoch': 3.274914089347079}
+{'loss': 1.2133, 'grad_norm': 8.969276428222656, 'learning_rate': 0.000234, 'epoch': 3.3608247422680413}
+{'loss': 1.2153, 'grad_norm': 11.472444534301758, 'learning_rate': 0.00023999999999999998, 'epoch': 3.4467353951890036}
+{'eval_loss': 0.6175981163978577, 'eval_accuracy': 0.84296, 'eval_auc': 0.931613659735563, 'eval_f1': 0.875298229653309, 'eval_mcc': 0.47134296827914784, 'eval_recall': 0.000823203125, 'eval_runtime': 86.2852, 'eval_samples_per_second': 579.474, 'eval_steps_per_second': 1.518, 'epoch': 3.4467353951890036}
+{'loss': 1.2088, 'grad_norm': 10.02103042602539, 'learning_rate': 0.00024599999999999996, 'epoch': 3.5326460481099655}
+{'loss': 1.1753, 'grad_norm': 10.226266860961914, 'learning_rate': 0.00025199999999999995, 'epoch': 3.618556701030928}
+{'loss': 1.1661, 'grad_norm': 8.471489906311035, 'learning_rate': 0.000258, 'epoch': 3.70446735395189}
+{'loss': 1.1926, 'grad_norm': 8.903374671936035, 'learning_rate': 0.00026399999999999997, 'epoch': 3.790378006872852}
+{'loss': 1.1881, 'grad_norm': 11.375909805297852, 'learning_rate': 0.00027, 'epoch': 3.8762886597938144}
+{'eval_loss': 0.6932932734489441, 'eval_accuracy': 0.83436, 'eval_auc': 0.9317750802278604, 'eval_f1': 0.8693860034829218, 'eval_mcc': 0.46556644610766995, 'eval_recall': 0.0008148046875, 'eval_runtime': 87.4699, 'eval_samples_per_second': 571.625, 'eval_steps_per_second': 1.498, 'epoch': 3.8762886597938144}
+{'loss': 1.1839, 'grad_norm': 8.732378959655762, 'learning_rate': 0.000276, 'epoch': 3.9621993127147768}
+{'loss': 1.2102, 'grad_norm': 9.770605087280273, 'learning_rate': 0.00028199999999999997, 'epoch': 4.051546391752577}
+{'loss': 1.1604, 'grad_norm': 12.531246185302734, 'learning_rate': 0.00028799999999999995, 'epoch': 4.13745704467354}
+{'loss': 1.1161, 'grad_norm': 11.797965049743652, 'learning_rate': 0.000294, 'epoch': 4.223367697594502}
+{'loss': 1.4255, 'grad_norm': 11.241219520568848, 'learning_rate': 0.0003, 'epoch': 4.309278350515464}
+{'eval_loss': 0.4415685534477234, 'eval_accuracy': 0.8669, 'eval_auc': 0.9342838107886325, 'eval_f1': 0.8918472142075687, 'eval_mcc': 0.49537277677699865, 'eval_recall': 0.00084658203125, 'eval_runtime': 86.9998, 'eval_samples_per_second': 574.714, 'eval_steps_per_second': 1.506, 'epoch': 4.309278350515464}
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000save_directory:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+
+
+06/24/2025 10:37:47 - WARNING - huggingface_hub.repocard - Repo card metadata block was not found. Setting CardData to empty.
+{'train_runtime': 15324.8212, 'train_samples_per_second': 250.574, 'train_steps_per_second': 0.065, 'train_loss': 1.4480155563354493, 'epoch': 4.309278350515464}
+***** train metrics *****
+  epoch                    =     4.3093
+  train_loss               =      1.448
+  train_runtime            = 4:15:24.82
+  train_samples            =     893916
+  train_samples_per_second =    250.574
+  train_steps_per_second   =      0.065
+{'eval_loss': 0.4450032114982605, 'eval_accuracy': 0.8626, 'eval_auc': 0.9337286152778574, 'eval_f1': 0.8887567703357854, 'eval_mcc': 0.486905220952434, 'eval_recall': 0.0008423828125, 'eval_runtime': 86.5542, 'eval_samples_per_second': 577.673, 'eval_steps_per_second': 1.514, 'epoch': 4.309278350515464}
+***** eval metrics *****
+  epoch                   =     4.3093
+  eval_accuracy           =     0.8626
+  eval_auc                =     0.9337
+  eval_f1                 =     0.8888
+  eval_loss               =      0.445
+  eval_mcc                =     0.4869
+  eval_recall             =     0.0008
+  eval_runtime            = 0:01:26.55
+  eval_samples            =      50000
+  eval_samples_per_second =    577.673
+  eval_steps_per_second   =      1.514
+06/24/2025 10:39:16 - INFO - __main__ - circle__10<<<<<<<<<<<<<<<<Done
+06/24/2025 10:39:16 - INFO - __main__ - circle_11>>>>>>>>>>>>>>>>>>>>>>>>start!!!!
+下采样后类别分布: [446958 446958]
+06/24/2025 10:40:27 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+下采样后类别分布: [446958 446958]
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+下采样后类别分布: [446958 446958]
+06/24/2025 10:40:28 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+06/24/2025 10:40:28 - WARNING - accelerate.utils.other - Detected kernel version 4.19.90, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+06/24/2025 10:40:28 - INFO - __main__ - >>>>>>>>>>>>>>>>Start finetuning and evaluatoin......
+06/24/2025 10:40:29 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+下采样后类别分布: [446958 446958]
+06/24/2025 10:40:35 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+loading model from checkpoint:/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/Variant_AF_Class_focal/human/genomix-masked_lm-1024/checkpoint-1000
+{'loss': 2.1868, 'grad_norm': 10.751005172729492, 'learning_rate': 5.999999999999999e-06, 'epoch': 0.0859106529209622}
+{'loss': 2.0704, 'grad_norm': 8.499197959899902, 'learning_rate': 1.1999999999999999e-05, 'epoch': 0.1718213058419244}
+{'loss': 1.9409, 'grad_norm': 9.077550888061523, 'learning_rate': 1.7999999999999997e-05, 'epoch': 0.25773195876288657}
+{'loss': 1.8899, 'grad_norm': 7.597687244415283, 'learning_rate': 2.3999999999999997e-05, 'epoch': 0.3436426116838488}
+{'loss': 1.8649, 'grad_norm': 6.895114898681641, 'learning_rate': 2.9999999999999997e-05, 'epoch': 0.42955326460481097}
+{'eval_loss': 0.40168750286102295, 'eval_accuracy': 0.86958, 'eval_auc': 0.9423597626499313, 'eval_f1': 0.8940129610092887, 'eval_mcc': 0.5081639635544355, 'eval_recall': 0.00084919921875, 'eval_runtime': 86.7283, 'eval_samples_per_second': 576.513, 'eval_steps_per_second': 1.51, 'epoch': 0.42955326460481097}
+{'loss': 1.8085, 'grad_norm': 7.693068981170654, 'learning_rate': 3.5999999999999994e-05, 'epoch': 0.5154639175257731}
+{'loss': 1.7419, 'grad_norm': 7.671806335449219, 'learning_rate': 4.2e-05, 'epoch': 0.6013745704467354}

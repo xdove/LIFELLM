@@ -1,0 +1,6 @@
+01/10/2025 16:37:39 - INFO - dstool.extract_seqence - extracted the compressed input file and cached at: /home/share/huadjyin/home/baiyong01/.cache/huggingface/datasets/downloads/extracted/8a1b1af77a010307b101a95f5b2467941e04164852367efb358231b01698c4dc
+01/10/2025 16:37:39 - INFO - dstool.extract_seqence - >>>start extracting sequences from the fasta file: /home/share/huadjyin/home/baiyong01/.cache/huggingface/datasets/downloads/extracted/8a1b1af77a010307b101a95f5b2467941e04164852367efb358231b01698c4dc
+01/10/2025 16:38:57 - INFO - dstool.extract_seqence - remove the cached extracted file: /home/share/huadjyin/home/baiyong01/.cache/huggingface/datasets/downloads/extracted/8a1b1af77a010307b101a95f5b2467941e04164852367efb358231b01698c4dc
+01/10/2025 16:38:57 - INFO - dstool.extract_seqence - extracted 25 sequences and saved at: /home/share/huadjyin/home/baiyong01/.genomix/data/crgd-t2t
+01/10/2025 16:38:57 - INFO - __main__ - Memory usage: 180.56 MB
+01/10/2025 16:38:57 - INFO - __main__ - Time cost: 91.17 s

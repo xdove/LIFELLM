@@ -1,0 +1,299 @@
+cyclone001-agent-28
+--nproc_per_node 4 --nnodes 1 --node_rank 0 --master_addr cyclone001-agent-28 --master_port 30342
+
+torchrun.sh ---------------
+NNODES=1, 
+HOST=cyclone001-agent-28,
+HOSTFILE=/home/share/huadjyin/home/xiaodefu/project/genomix/downstream/log3/236672.nodefile, 
+MASTER_IP=cyclone001-agent-28, 
+HOST_RANK=1, 
+NODE_RANK=0
+---------------------------
+06/25/2025 18:24:09 - WARNING - __main__ - Process rank: 0, device: cuda:0, n_gpu: 1, distributed training: True, 16-bits training: False
+06/25/2025 18:24:09 - INFO - __main__ - loading last pretrain model from:/home/share/huadjyin/home/xiaodefu/project/genomix/model_output/combine_T2T/genomix-masked_lm-1024-sr2-ks2-downsample
+06/25/2025 18:24:09 - INFO - __main__ - Start generate dataset for /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427
+06/25/2025 18:24:09 - WARNING - __main__ - Process rank: 2, device: cuda:2, n_gpu: 1, distributed training: True, 16-bits training: False
+06/25/2025 18:24:09 - WARNING - __main__ - Process rank: 3, device: cuda:3, n_gpu: 1, distributed training: True, 16-bits training: False
+06/25/2025 18:24:09 - WARNING - __main__ - Process rank: 1, device: cuda:1, n_gpu: 1, distributed training: True, 16-bits training: False
+06/25/2025 18:24:24 - INFO - __main__ - generate finetune  dataset is DatasetDict({
+    train: Dataset({
+        features: ['input_ids', 'input_ner', 'variant_type', 'gene_name', 'CLNSIG', 'CLNSIG_id', 'AF', 'chr', 'pos', 'ref', 'alt', 'location'],
+        num_rows: 11975248
+    })
+    val: Dataset({
+        features: ['input_ids', 'input_ner', 'variant_type', 'gene_name', 'CLNSIG', 'CLNSIG_id', 'AF', 'chr', 'pos', 'ref', 'alt', 'location'],
+        num_rows: 1496906
+    })
+    test: Dataset({
+        features: ['input_ids', 'input_ner', 'variant_type', 'gene_name', 'CLNSIG', 'CLNSIG_id', 'AF', 'chr', 'pos', 'ref', 'alt', 'location'],
+        num_rows: 1496906
+    })
+})
+06/25/2025 18:24:25 - INFO - __main__ - train dataset is: Dataset({
+    features: ['input_ids', 'input_ner', 'location'],
+    num_rows: 11975248
+})
+06/25/2025 18:24:25 - INFO - __main__ - train dataset is: Dataset({
+    features: ['input_ids', 'input_ner', 'location'],
+    num_rows: 5000
+})
+06/25/2025 18:24:25 - INFO - __main__ - vocab size load by tokenizer: 10
+06/25/2025 18:24:25 - INFO - __main__ - number of layers: 35
+06/25/2025 18:24:25 - INFO - __main__ - backbone_blocks_idx (end inclusive): ((0, 3), (5, 8), (10, 13), (15, 18), (20, 23), (25, 28), (30, 33))
+06/25/2025 18:24:25 - INFO - __main__ - attn_layer_idx: [4, 9, 14, 19, 24, 29, 34]
+06/25/2025 18:24:25 - INFO - __main__ - ffn_layer_idx: [0, 1, 2, 4, 5, 6, 7, 9, 10, 11, 12, 14, 15, 16, 17, 19, 20, 21, 22, 24, 25, 26, 27, 29, 30, 31, 32, 34]
+06/25/2025 18:24:25 - INFO - __main__ - moe_layer_idx: [3, 8, 13, 18, 23, 28, 33]
+06/25/2025 18:24:25 - INFO - __main__ - use HF pretrained model: /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/finetune_output/NER_CON_POSTTRAIN/human/genomix-masked_lm-1024/checkpoint-2000/pytorch_model.bin
+06/25/2025 18:24:25 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+06/25/2025 18:24:25 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+06/25/2025 18:24:25 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+06/25/2025 18:24:26 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+06/25/2025 18:24:27 - INFO - __main__ - device: cpu
+06/25/2025 18:24:27 - INFO - __main__ - num params: 118093952
+06/25/2025 18:24:27 - INFO - __main__ - num trainable params: 118093952
+06/25/2025 18:24:27 - INFO - __main__ - ^^^^^^^^tf32 is set: False
+06/25/2025 18:24:27 - INFO - __main__ - ^^^^^^^^fp16 = False
+06/25/2025 18:24:27 - INFO - __main__ - ^^^^^^^^Learning rate: 0.0006
+06/25/2025 18:24:27 - INFO - __main__ - ^^^^^^^^LR scheduler type : cosine
+06/25/2025 18:24:27 - WARNING - bitsandbytes.cextension - Could not find the bitsandbytes CUDA binary at PosixPath('/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cuda118.so')
+06/25/2025 18:24:27 - WARNING - bitsandbytes.cextension - Could not find the bitsandbytes CUDA binary at PosixPath('/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cuda118.so')
+06/25/2025 18:24:27 - ERROR - bitsandbytes.cextension - Could not load bitsandbytes native library: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+06/25/2025 18:24:27 - WARNING - bitsandbytes.cextension - 
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+06/25/2025 18:24:27 - ERROR - bitsandbytes.cextension - Could not load bitsandbytes native library: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+06/25/2025 18:24:27 - WARNING - bitsandbytes.cextension - 
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+06/25/2025 18:24:27 - WARNING - bitsandbytes.cextension - Could not find the bitsandbytes CUDA binary at PosixPath('/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cuda118.so')
+06/25/2025 18:24:27 - ERROR - bitsandbytes.cextension - Could not load bitsandbytes native library: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+06/25/2025 18:24:27 - WARNING - bitsandbytes.cextension - 
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+06/25/2025 18:24:27 - WARNING - bitsandbytes.cextension - Could not find the bitsandbytes CUDA binary at PosixPath('/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cuda118.so')
+06/25/2025 18:24:27 - ERROR - bitsandbytes.cextension - Could not load bitsandbytes native library: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+06/25/2025 18:24:27 - WARNING - bitsandbytes.cextension - 
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+ddp_find_unused_parameters is :True
+ddp_find_unused_parameters is :True
+06/25/2025 18:24:28 - INFO - __main__ - finetuning model size: 120.1M parameters
+ddp_find_unused_parameters is :True
+06/25/2025 18:24:28 - WARNING - accelerate.utils.other - Detected kernel version 4.19.90, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+ddp_find_unused_parameters is :True
+[2025-06-25 18:24:29,675] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-06-25 18:24:29,675] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-06-25 18:24:29,675] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+[2025-06-25 18:24:29,675] [INFO] [real_accelerator.py:219:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+06/25/2025 18:24:35 - INFO - __main__ - >>>>>>>>>>>>>>>>Start finetuning and evaluatoin......
+cyclone001-agent-28:1272660:1272660 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-28:1272660:1272660 [0] NCCL INFO Bootstrap : Using eth0:172.16.6.70<0>
+cyclone001-agent-28:1272660:1272660 [0] NCCL INFO NET/Plugin : dlerror=libnccl-net.so: cannot open shared object file: No such file or directory No plugin found (libnccl-net.so), using internal implementation
+cyclone001-agent-28:1272660:1272660 [0] NCCL INFO cudaDriverVersion 12020
+NCCL version 2.20.5+cuda11.8
+cyclone001-agent-28:1272662:1272662 [2] NCCL INFO cudaDriverVersion 12020
+cyclone001-agent-28:1272662:1272662 [2] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-28:1272662:1272662 [2] NCCL INFO Bootstrap : Using eth0:172.16.6.70<0>
+cyclone001-agent-28:1272663:1272663 [3] NCCL INFO cudaDriverVersion 12020
+cyclone001-agent-28:1272663:1272663 [3] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-28:1272663:1272663 [3] NCCL INFO Bootstrap : Using eth0:172.16.6.70<0>
+cyclone001-agent-28:1272662:1272662 [2] NCCL INFO NET/Plugin : dlerror=libnccl-net.so: cannot open shared object file: No such file or directory No plugin found (libnccl-net.so), using internal implementation
+cyclone001-agent-28:1272663:1272663 [3] NCCL INFO NET/Plugin : dlerror=libnccl-net.so: cannot open shared object file: No such file or directory No plugin found (libnccl-net.so), using internal implementation
+cyclone001-agent-28:1272661:1272661 [1] NCCL INFO cudaDriverVersion 12020
+cyclone001-agent-28:1272661:1272661 [1] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-28:1272661:1272661 [1] NCCL INFO Bootstrap : Using eth0:172.16.6.70<0>
+cyclone001-agent-28:1272661:1272661 [1] NCCL INFO NET/Plugin : dlerror=libnccl-net.so: cannot open shared object file: No such file or directory No plugin found (libnccl-net.so), using internal implementation
+cyclone001-agent-28:1272662:1275111 [2] NCCL INFO NCCL_IB_DISABLE set by environment to 0.
+cyclone001-agent-28:1272663:1275112 [3] NCCL INFO NCCL_IB_DISABLE set by environment to 0.
+cyclone001-agent-28:1272660:1275110 [0] NCCL INFO NCCL_IB_DISABLE set by environment to 0.
+cyclone001-agent-28:1272662:1275111 [2] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-28:1272663:1275112 [3] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-28:1272660:1275110 [0] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-28:1272662:1275111 [2] NCCL INFO NCCL_IB_HCA set to mlx5_0:1,mlx5_1:1,mlx5_2:1,mlx5_3:1
+cyclone001-agent-28:1272660:1275110 [0] NCCL INFO NCCL_IB_HCA set to mlx5_0:1,mlx5_1:1,mlx5_2:1,mlx5_3:1
+cyclone001-agent-28:1272663:1275112 [3] NCCL INFO NCCL_IB_HCA set to mlx5_0:1,mlx5_1:1,mlx5_2:1,mlx5_3:1
+cyclone001-agent-28:1272661:1275113 [1] NCCL INFO NCCL_IB_DISABLE set by environment to 0.
+cyclone001-agent-28:1272662:1275111 [2] NCCL INFO NET/IB : Using [0]={[0] mlx5_0:1/RoCE, [1] mlx5_1:1/RoCE} [1]={[2] mlx5_2:1/RoCE, [3] mlx5_3:1/RoCE} [RO]; OOB eth0:172.16.6.70<0>
+cyclone001-agent-28:1272663:1275112 [3] NCCL INFO NET/IB : Using [0]={[0] mlx5_0:1/RoCE, [1] mlx5_1:1/RoCE} [1]={[2] mlx5_2:1/RoCE, [3] mlx5_3:1/RoCE} [RO]; OOB eth0:172.16.6.70<0>
+cyclone001-agent-28:1272660:1275110 [0] NCCL INFO NET/IB : Using [0]={[0] mlx5_0:1/RoCE, [1] mlx5_1:1/RoCE} [1]={[2] mlx5_2:1/RoCE, [3] mlx5_3:1/RoCE} [RO]; OOB eth0:172.16.6.70<0>
+cyclone001-agent-28:1272662:1275111 [2] NCCL INFO Using non-device net plugin version 0
+cyclone001-agent-28:1272662:1275111 [2] NCCL INFO Using network IB
+cyclone001-agent-28:1272663:1275112 [3] NCCL INFO Using non-device net plugin version 0
+cyclone001-agent-28:1272663:1275112 [3] NCCL INFO Using network IB
+cyclone001-agent-28:1272660:1275110 [0] NCCL INFO Using non-device net plugin version 0
+cyclone001-agent-28:1272660:1275110 [0] NCCL INFO Using network IB
+cyclone001-agent-28:1272661:1275113 [1] NCCL INFO NCCL_SOCKET_IFNAME set by environment to eth0
+cyclone001-agent-28:1272661:1275113 [1] NCCL INFO NCCL_IB_HCA set to mlx5_0:1,mlx5_1:1,mlx5_2:1,mlx5_3:1
+cyclone001-agent-28:1272661:1275113 [1] NCCL INFO NET/IB : Using [0]={[0] mlx5_0:1/RoCE, [1] mlx5_1:1/RoCE} [1]={[2] mlx5_2:1/RoCE, [3] mlx5_3:1/RoCE} [RO]; OOB eth0:172.16.6.70<0>
+cyclone001-agent-28:1272661:1275113 [1] NCCL INFO Using non-device net plugin version 0
+cyclone001-agent-28:1272661:1275113 [1] NCCL INFO Using network IB
+cyclone001-agent-28:1272663:1275112 [3] NCCL INFO comm 0x5f4a0b60 rank 3 nranks 4 cudaDev 3 nvmlDev 3 busId 82000 commId 0x361a435807286142 - Init START
+cyclone001-agent-28:1272662:1275111 [2] NCCL INFO comm 0x4901d3e0 rank 2 nranks 4 cudaDev 2 nvmlDev 2 busId 81000 commId 0x361a435807286142 - Init START
+cyclone001-agent-28:1272661:1275113 [1] NCCL INFO comm 0x25f93ce0 rank 1 nranks 4 cudaDev 1 nvmlDev 1 busId 2000 commId 0x361a435807286142 - Init START
+cyclone001-agent-28:1272660:1275110 [0] NCCL INFO comm 0x38255b10 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 1000 commId 0x361a435807286142 - Init START
+cyclone001-agent-28:1272661:1275113 [1] NCCL INFO Setting affinity for GPU 1 to ffffffff
+cyclone001-agent-28:1272662:1275111 [2] NCCL INFO Setting affinity for GPU 2 to ffffffff,00000000,00000000
+cyclone001-agent-28:1272663:1275112 [3] NCCL INFO Setting affinity for GPU 3 to ffffffff,00000000,00000000
+cyclone001-agent-28:1272660:1275110 [0] NCCL INFO Setting affinity for GPU 0 to ffffffff
+cyclone001-agent-28:1272660:1275110 [0] NCCL INFO comm 0x38255b10 rank 0 nRanks 4 nNodes 1 localRanks 4 localRank 0 MNNVL 0
+cyclone001-agent-28:1272660:1275110 [0] NCCL INFO Channel 00/02 :    0   1   2   3
+cyclone001-agent-28:1272660:1275110 [0] NCCL INFO Channel 01/02 :    0   1   2   3
+cyclone001-agent-28:1272660:1275110 [0] NCCL INFO Trees [0] 1/-1/-1->0->-1 [1] 1/-1/-1->0->-1
+cyclone001-agent-28:1272660:1275110 [0] NCCL INFO P2P Chunksize set to 131072
+cyclone001-agent-28:1272663:1275112 [3] NCCL INFO comm 0x5f4a0b60 rank 3 nRanks 4 nNodes 1 localRanks 4 localRank 3 MNNVL 0
+cyclone001-agent-28:1272662:1275111 [2] NCCL INFO comm 0x4901d3e0 rank 2 nRanks 4 nNodes 1 localRanks 4 localRank 2 MNNVL 0
+cyclone001-agent-28:1272661:1275113 [1] NCCL INFO comm 0x25f93ce0 rank 1 nRanks 4 nNodes 1 localRanks 4 localRank 1 MNNVL 0
+cyclone001-agent-28:1272663:1275112 [3] NCCL INFO Trees [0] -1/-1/-1->3->2 [1] -1/-1/-1->3->2
+cyclone001-agent-28:1272662:1275111 [2] NCCL INFO Trees [0] 3/-1/-1->2->1 [1] 3/-1/-1->2->1
+cyclone001-agent-28:1272661:1275113 [1] NCCL INFO Trees [0] 2/-1/-1->1->0 [1] 2/-1/-1->1->0
+cyclone001-agent-28:1272663:1275112 [3] NCCL INFO P2P Chunksize set to 131072
+cyclone001-agent-28:1272662:1275111 [2] NCCL INFO P2P Chunksize set to 131072
+cyclone001-agent-28:1272661:1275113 [1] NCCL INFO P2P Chunksize set to 131072
+cyclone001-agent-28:1272660:1275110 [0] NCCL INFO Channel 00 : 0[0] -> 1[1] via SHM/direct/direct
+cyclone001-agent-28:1272660:1275110 [0] NCCL INFO Channel 01 : 0[0] -> 1[1] via SHM/direct/direct
+cyclone001-agent-28:1272661:1275113 [1] NCCL INFO Channel 00 : 1[1] -> 2[2] via SHM/direct/direct
+cyclone001-agent-28:1272663:1275112 [3] NCCL INFO Channel 00 : 3[3] -> 0[0] via SHM/direct/direct
+cyclone001-agent-28:1272662:1275111 [2] NCCL INFO Channel 00 : 2[2] -> 3[3] via SHM/direct/direct
+cyclone001-agent-28:1272661:1275113 [1] NCCL INFO Channel 01 : 1[1] -> 2[2] via SHM/direct/direct
+cyclone001-agent-28:1272663:1275112 [3] NCCL INFO Channel 01 : 3[3] -> 0[0] via SHM/direct/direct
+cyclone001-agent-28:1272662:1275111 [2] NCCL INFO Channel 01 : 2[2] -> 3[3] via SHM/direct/direct
+cyclone001-agent-28:1272660:1275110 [0] NCCL INFO Connected all rings
+cyclone001-agent-28:1272663:1275112 [3] NCCL INFO Connected all rings
+cyclone001-agent-28:1272661:1275113 [1] NCCL INFO Connected all rings
+cyclone001-agent-28:1272662:1275111 [2] NCCL INFO Connected all rings
+cyclone001-agent-28:1272663:1275112 [3] NCCL INFO Channel 00 : 3[3] -> 2[2] via SHM/direct/direct
+cyclone001-agent-28:1272663:1275112 [3] NCCL INFO Channel 01 : 3[3] -> 2[2] via SHM/direct/direct
+cyclone001-agent-28:1272661:1275113 [1] NCCL INFO Channel 00 : 1[1] -> 0[0] via SHM/direct/direct
+cyclone001-agent-28:1272662:1275111 [2] NCCL INFO Channel 00 : 2[2] -> 1[1] via SHM/direct/direct
+cyclone001-agent-28:1272661:1275113 [1] NCCL INFO Channel 01 : 1[1] -> 0[0] via SHM/direct/direct
+cyclone001-agent-28:1272662:1275111 [2] NCCL INFO Channel 01 : 2[2] -> 1[1] via SHM/direct/direct
+cyclone001-agent-28:1272660:1275110 [0] NCCL INFO Connected all trees
+cyclone001-agent-28:1272660:1275110 [0] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+cyclone001-agent-28:1272660:1275110 [0] NCCL INFO 2 coll channels, 0 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+cyclone001-agent-28:1272661:1275113 [1] NCCL INFO Connected all trees
+cyclone001-agent-28:1272661:1275113 [1] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+cyclone001-agent-28:1272661:1275113 [1] NCCL INFO 2 coll channels, 0 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+cyclone001-agent-28:1272663:1275112 [3] NCCL INFO Connected all trees
+cyclone001-agent-28:1272663:1275112 [3] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+cyclone001-agent-28:1272662:1275111 [2] NCCL INFO Connected all trees
+cyclone001-agent-28:1272663:1275112 [3] NCCL INFO 2 coll channels, 0 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+cyclone001-agent-28:1272662:1275111 [2] NCCL INFO threadThresholds 8/8/64 | 32/8/64 | 512 | 512
+cyclone001-agent-28:1272662:1275111 [2] NCCL INFO 2 coll channels, 0 collnet channels, 0 nvls channels, 2 p2p channels, 2 p2p channels per peer
+cyclone001-agent-28:1272661:1275113 [1] NCCL INFO comm 0x25f93ce0 rank 1 nranks 4 cudaDev 1 nvmlDev 1 busId 2000 commId 0x361a435807286142 - Init COMPLETE
+cyclone001-agent-28:1272662:1275111 [2] NCCL INFO comm 0x4901d3e0 rank 2 nranks 4 cudaDev 2 nvmlDev 2 busId 81000 commId 0x361a435807286142 - Init COMPLETE
+cyclone001-agent-28:1272663:1275112 [3] NCCL INFO comm 0x5f4a0b60 rank 3 nranks 4 cudaDev 3 nvmlDev 3 busId 82000 commId 0x361a435807286142 - Init COMPLETE
+cyclone001-agent-28:1272660:1275110 [0] NCCL INFO comm 0x38255b10 rank 0 nranks 4 cudaDev 0 nvmlDev 0 busId 1000 commId 0x361a435807286142 - Init COMPLETE
+{'loss': 428.4124, 'grad_norm': 166.1179656982422, 'learning_rate': 1.1999999999999999e-05, 'epoch': 0.0002672178480145046}
+{'loss': 438.1218, 'grad_norm': 194.5937957763672, 'learning_rate': 2.3999999999999997e-05, 'epoch': 0.0005344356960290092}
+{'loss': 420.3499, 'grad_norm': 152.2128448486328, 'learning_rate': 3.5999999999999994e-05, 'epoch': 0.0008016535440435137}
+{'loss': 406.1316, 'grad_norm': 173.27760314941406, 'learning_rate': 4.7999999999999994e-05, 'epoch': 0.0010688713920580183}
+{'loss': 390.6941, 'grad_norm': 171.07754516601562, 'learning_rate': 5.9999999999999995e-05, 'epoch': 0.001336089240072523}
+compute_metrics lable shape is :torch.Size([5120000])compute_metrics lable shape is :torch.Size([5120000])
+
+compute_metrics lable shape is :torch.Size([5120000])
+compute_metrics lable shape is :torch.Size([5120000])
+{'eval_loss': 38.022186279296875, 'eval_accuracy': 0.441984765625, 'eval_auc': 0.6011366568914956, 'eval_f1': 0.612028043613893, 'eval_mcc': 0.012723365491047365, 'eval_recall': 0.7606, 'eval_runtime': 734.692, 'eval_samples_per_second': 6.806, 'eval_steps_per_second': 0.072, 'epoch': 0.001336089240072523}
+{'loss': 371.3114, 'grad_norm': 183.33389282226562, 'learning_rate': 7.199999999999999e-05, 'epoch': 0.0016033070880870275}
+{'loss': 331.5648, 'grad_norm': 227.11058044433594, 'learning_rate': 8.4e-05, 'epoch': 0.0018705249361015322}
+{'loss': 273.1249, 'grad_norm': 206.0609893798828, 'learning_rate': 9.599999999999999e-05, 'epoch': 0.0021377427841160366}
+{'loss': 187.7423, 'grad_norm': 391.40740966796875, 'learning_rate': 0.00010799999999999998, 'epoch': 0.0024049606321305413}
+{'loss': 25.8141, 'grad_norm': 20.830230712890625, 'learning_rate': 0.00011999999999999999, 'epoch': 0.002672178480145046}
+compute_metrics lable shape is :torch.Size([5120000])
+compute_metrics lable shape is :torch.Size([5120000])
+compute_metrics lable shape is :torch.Size([5120000])
+compute_metrics lable shape is :torch.Size([5120000])
+{'eval_loss': 0.8405741453170776, 'eval_accuracy': 0.4002767578125, 'eval_auc': 0.5317097751710654, 'eval_f1': 0.5707584315848331, 'eval_mcc': 0.004043552339922318, 'eval_recall': 0.6634, 'eval_runtime': 733.2998, 'eval_samples_per_second': 6.818, 'eval_steps_per_second': 0.072, 'epoch': 0.002672178480145046}
+{'loss': 3.8118, 'grad_norm': 11.624425888061523, 'learning_rate': 0.00013199999999999998, 'epoch': 0.0029393963281595503}
+{'loss': 1.7633, 'grad_norm': 31.924169540405273, 'learning_rate': 0.00014399999999999998, 'epoch': 0.003206614176174055}
+{'loss': 2.4238, 'grad_norm': 11.752897262573242, 'learning_rate': 0.000156, 'epoch': 0.0034738320241885596}
+{'loss': 1.1828, 'grad_norm': 5.196262359619141, 'learning_rate': 0.000168, 'epoch': 0.0037410498722030643}
+{'loss': 1.0803, 'grad_norm': 7.979264736175537, 'learning_rate': 0.00017999999999999998, 'epoch': 0.004008267720217569}
+compute_metrics lable shape is :torch.Size([5120000])compute_metrics lable shape is :torch.Size([5120000])
+compute_metrics lable shape is :torch.Size([5120000])compute_metrics lable shape is :torch.Size([5120000])
+
+
+{'eval_loss': 0.08453787118196487, 'eval_accuracy': 0.3531408203125, 'eval_auc': 0.5462814271749756, 'eval_f1': 0.5209391731299495, 'eval_mcc': 0.006050994842348689, 'eval_recall': 0.7398, 'eval_runtime': 735.0414, 'eval_samples_per_second': 6.802, 'eval_steps_per_second': 0.072, 'epoch': 0.004008267720217569}
+{'loss': 0.854, 'grad_norm': 3.740107297897339, 'learning_rate': 0.00019199999999999998, 'epoch': 0.004275485568232073}
+{'loss': 1.1701, 'grad_norm': 4.569699287414551, 'learning_rate': 0.000204, 'epoch': 0.004542703416246578}
+{'loss': 0.8788, 'grad_norm': 4.790811061859131, 'learning_rate': 0.00021599999999999996, 'epoch': 0.004809921264261083}
+{'loss': 0.8591, 'grad_norm': 5.946753025054932, 'learning_rate': 0.00022799999999999999, 'epoch': 0.005077139112275587}
+{'loss': 0.8049, 'grad_norm': 11.75888442993164, 'learning_rate': 0.00023999999999999998, 'epoch': 0.005344356960290092}
+compute_metrics lable shape is :torch.Size([5120000])
+compute_metrics lable shape is :torch.Size([5120000])
+compute_metrics lable shape is :torch.Size([5120000])
+compute_metrics lable shape is :torch.Size([5120000])
+{'eval_loss': 0.07651054859161377, 'eval_accuracy': 0.407047265625, 'eval_auc': 0.5593745845552297, 'eval_f1': 0.5776044009978244, 'eval_mcc': 0.007551016175749991, 'eval_recall': 0.712, 'eval_runtime': 731.3471, 'eval_samples_per_second': 6.837, 'eval_steps_per_second': 0.072, 'epoch': 0.005344356960290092}
+{'loss': 0.9545, 'grad_norm': 4.069053649902344, 'learning_rate': 0.00025199999999999995, 'epoch': 0.005611574808304596}
+{'loss': 0.7669, 'grad_norm': 2.5333876609802246, 'learning_rate': 0.00026399999999999997, 'epoch': 0.0058787926563191005}
+{'loss': 0.7536, 'grad_norm': 5.174108505249023, 'learning_rate': 0.000276, 'epoch': 0.006146010504333606}
+{'loss': 0.816, 'grad_norm': 3.8755040168762207, 'learning_rate': 0.00028799999999999995, 'epoch': 0.00641322835234811}
+{'loss': 0.8024, 'grad_norm': 9.722338676452637, 'learning_rate': 0.0003, 'epoch': 0.006680446200362615}
+compute_metrics lable shape is :torch.Size([5120000])
+compute_metrics lable shape is :torch.Size([5120000])
+compute_metrics lable shape is :torch.Size([5120000])
+compute_metrics lable shape is :torch.Size([5120000])
+{'eval_loss': 0.07470972836017609, 'eval_accuracy': 0.2817619140625, 'eval_auc': 0.5429254154447702, 'eval_f1': 0.43853342326626626, 'eval_mcc': 0.005964666826307287, 'eval_recall': 0.8046, 'eval_runtime': 734.7321, 'eval_samples_per_second': 6.805, 'eval_steps_per_second': 0.072, 'epoch': 0.006680446200362615}

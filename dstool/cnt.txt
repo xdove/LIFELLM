@@ -1,0 +1,64 @@
+'/home/share/huadjyin/home/baiyong01/repo/genomix/combine_T2T/1024/combine_T2T_token_TRAIN-input_ids.txt': 12122820
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/combine_T2T/1024/combine_T2T_token_TEST-input_ids.txt': 201588
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/combine_T2T/1048576/combine_T2T_token_TRAIN-input_ids.txt': 11608
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/combine_T2T/1048576/combine_T2T_token_TEST-input_ids.txt': 190
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/combine_T2T/131072/combine_T2T_token_TRAIN-input_ids.txt': 93206
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/combine_T2T/131072/combine_T2T_token_TEST-input_ids.txt': 1548
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/combine_T2T/8192/combine_T2T_token_TRAIN-input_ids.txt': 1494558
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/combine_T2T/8192/combine_T2T_token_TEST-input_ids.txt': 24852
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/combine_T2T/524288/combine_T2T_token_TRAIN-attention_mask.txt': 23264
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/combine_T2T/524288/combine_T2T_token_TRAIN-input_ids.txt': 23264
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/combine_T2T/524288/combine_T2T_token_TEST-input_ids.txt': 384
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/1000g/1024/253516152.1000g_1024_TRAIN-input_ids.txt.merged': 253516152
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/1000g/1024/5611446.1000g_1024_TEST-input_ids.txt.merged': 5611446
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/1000g/1048576/4842.1000g_1048576_TEST-input_ids.txt.merged': 4842
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/1000g/1048576/434530.1000g_1048576_TRAIN-input_ids.txt.merged': 434530
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/1000g/131072/3699762.1000g_131072_TRAIN-input_ids.txt.merged': 3699762
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/1000g/131072/41892.1000g_131072_TEST-input_ids.txt.merged': 41892
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/1000g/8192/689478.1000g_8192_TEST-input_ids.txt.merged': 689478
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/1000g/8192/61722630.1000g_8192_TRAIN-input_ids.txt.merged': 61722630
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/1000g/524288/1000g_524288_TEST-input_ids.txt': 10086
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/1000g/524288/1000g_524288_TRAIN-input_ids.txt': 503654
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/multi_species/1024/multi_species_1024_TRAIN-input_ids.txt': 276507307
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/multi_species/1024/multi_species_1024_TEST-input_ids.txt': 1331840
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/multi_species/1048576/multi_species_1048576_TRAIN-input_ids.txt': 209510
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/multi_species/1048576/multi_species_1048576_TEST-input_ids.txt': 672
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/multi_species/131072/multi_species_131072_TEST-input_ids.txt': 9032
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/multi_species/131072/multi_species_131072_TRAIN-input_ids.txt': 1929821
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/multi_species/8192/multi_species_8192_TEST-input_ids.txt': 162276
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/multi_species/8192/multi_species_8192_TRAIN-input_ids.txt': 33618335
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/multi_species/524288/multi_species_TRAIN-input_ids_backup.txt': 317496
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/multi_species/524288/multi_species_524288_TRAIN-input_ids.txt': 85301
+----------------------------------------
+'/home/share/huadjyin/home/baiyong01/repo/genomix/multi_species/524288/multi_species_524288_TEST-input_ids.txt': 1758
+----------------------------------------

@@ -1,0 +1,15 @@
+
+08/05/2025 20:54:26 - INFO - __main__ - start Traverse the clinvar variation data by every variation!!!
+08/05/2025 22:10:52 - INFO - __main__ - Generated HF datasets: 
+Dataset({
+    features: ['input_ids', 'input_ner', 'variant_type', 'variant_id', 'gene_name', 'CLNSIG_id', 'CLNSIG', 'AF', 'AF_id', 'MC', 'chr', 'pos', 'ref', 'alt', 'location'],
+    num_rows: 200390
+})
+08/05/2025 22:10:55 - INFO - __main__ - Generated HF datasets: 
+DatasetDict({
+    test: Dataset({
+        features: ['input_ids', 'input_ner', 'variant_type', 'variant_id', 'gene_name', 'CLNSIG_id', 'CLNSIG', 'AF', 'AF_id', 'MC', 'chr', 'pos', 'ref', 'alt', 'location'],
+        num_rows: 200390
+    })
+})
+08/05/2025 22:10:55 - INFO - __main__ - 序列提取完成。

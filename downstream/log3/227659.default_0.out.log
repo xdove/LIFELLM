@@ -1,0 +1,335 @@
+cyclone001-agent-25
+06/12/2025 14:40:12 - WARNING - __main__ - Process rank: 1, device: cuda:1, n_gpu: 1, distributed training: True, 16-bits training: False
+06/12/2025 14:40:12 - WARNING - __main__ - Process rank: 0, device: cuda:0, n_gpu: 1, distributed training: True, 16-bits training: False
+06/12/2025 14:40:12 - INFO - __main__ - loading last pretrain model from:/home/share/huadjyin/home/xiaodefu/project/genomix/model_output/combine_T2T/genomix-masked_lm-1024-sr2-ks2-downsample
+06/12/2025 14:40:12 - INFO - __main__ - vocab size load by tokenizer: 10
+06/12/2025 14:40:12 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+06/12/2025 14:40:12 - INFO - __main__ - number of layers: 35
+06/12/2025 14:40:12 - INFO - __main__ - backbone_blocks_idx (end inclusive): ((0, 3), (5, 8), (10, 13), (15, 18), (20, 23), (25, 28), (30, 33))
+06/12/2025 14:40:12 - INFO - __main__ - attn_layer_idx: [4, 9, 14, 19, 24, 29, 34]
+06/12/2025 14:40:12 - INFO - __main__ - ffn_layer_idx: [0, 1, 2, 4, 5, 6, 7, 9, 10, 11, 12, 14, 15, 16, 17, 19, 20, 21, 22, 24, 25, 26, 27, 29, 30, 31, 32, 34]
+06/12/2025 14:40:12 - INFO - __main__ - moe_layer_idx: [3, 8, 13, 18, 23, 28, 33]
+06/12/2025 14:40:12 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+06/12/2025 14:40:12 - WARNING - __main__ - Process rank: 3, device: cuda:3, n_gpu: 1, distributed training: True, 16-bits training: False
+06/12/2025 14:40:12 - WARNING - __main__ - Process rank: 2, device: cuda:2, n_gpu: 1, distributed training: True, 16-bits training: False
+06/12/2025 14:40:12 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+06/12/2025 14:40:12 - WARNING - genomix.models.genomix_modeling - Vocab size is not a multiple of 8. Changing vocab size to 16.
+06/12/2025 14:40:13 - INFO - __main__ - Start generate dataset for /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427
+06/12/2025 14:40:30 - INFO - __main__ - generate finetune  dataset is DatasetDict({
+    train: Dataset({
+        features: ['input_ids', 'input_ner', 'variant_type', 'gene_name', 'CLNSIG', 'CLNSIG_id', 'AF', 'chr', 'pos', 'ref', 'alt', 'location'],
+        num_rows: 11975248
+    })
+    val: Dataset({
+        features: ['input_ids', 'input_ner', 'variant_type', 'gene_name', 'CLNSIG', 'CLNSIG_id', 'AF', 'chr', 'pos', 'ref', 'alt', 'location'],
+        num_rows: 1496906
+    })
+    test: Dataset({
+        features: ['input_ids', 'input_ner', 'variant_type', 'gene_name', 'CLNSIG', 'CLNSIG_id', 'AF', 'chr', 'pos', 'ref', 'alt', 'location'],
+        num_rows: 1496906
+    })
+})
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #0 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00000_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #1 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00001_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #2 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00002_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #3 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00003_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #4 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00004_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #5 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00005_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #6 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00006_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #7 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00007_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #8 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00008_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #9 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00009_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #10 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00010_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #11 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00011_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #12 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00012_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #13 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00013_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #14 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00014_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #15 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00015_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #16 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00016_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #17 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00017_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #18 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00018_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #19 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00019_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #20 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00020_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #21 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00021_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #22 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00022_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #23 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00023_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #24 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00024_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #25 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00025_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #26 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00026_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #27 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00027_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #28 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00028_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #29 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00029_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #30 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00030_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #31 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00031_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #32 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00032_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #33 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00033_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #34 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00034_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #35 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00035_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #36 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00036_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #37 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00037_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #38 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00038_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Process #39 will write at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_00039_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Loading cached processed dataset at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-102720d4682f4061_*_of_00040.arrow
+06/12/2025 14:40:30 - INFO - datasets.arrow_dataset - Concatenating 40 shards
+06/12/2025 14:40:36 - INFO - datasets.arrow_dataset - Loading cached processed dataset at /home/share/huadjyin/home/xiaodefu/project/genomix/downstream/dataset/Clinvar/clinver_SNV_1024_CV_427/test/cache-bb32a6143ab0fce9.arrow
+06/12/2025 14:40:36 - INFO - __main__ - after filter dataset is DatasetDict({
+    train: Dataset({
+        features: ['input_ids', 'input_ner', 'variant_type', 'gene_name', 'CLNSIG', 'CLNSIG_id', 'AF', 'chr', 'pos', 'ref', 'alt', 'location'],
+        num_rows: 11975248
+    })
+    val: Dataset({
+        features: ['input_ids', 'input_ner', 'variant_type', 'gene_name', 'CLNSIG', 'CLNSIG_id', 'AF', 'chr', 'pos', 'ref', 'alt', 'location'],
+        num_rows: 1496906
+    })
+    test: Dataset({
+        features: ['input_ids', 'input_ner', 'variant_type', 'gene_name', 'CLNSIG', 'CLNSIG_id', 'AF', 'chr', 'pos', 'ref', 'alt', 'location'],
+        num_rows: 1496906
+    })
+})
+06/12/2025 14:40:38 - WARNING - bitsandbytes.cextension - Could not find the bitsandbytes CUDA binary at PosixPath('/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cuda118.so')
+06/12/2025 14:40:38 - ERROR - bitsandbytes.cextension - Could not load bitsandbytes native library: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+06/12/2025 14:40:38 - WARNING - bitsandbytes.cextension - 
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+06/12/2025 14:40:38 - WARNING - bitsandbytes.cextension - Could not find the bitsandbytes CUDA binary at PosixPath('/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cuda118.so')
+06/12/2025 14:40:38 - ERROR - bitsandbytes.cextension - Could not load bitsandbytes native library: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+06/12/2025 14:40:38 - WARNING - bitsandbytes.cextension - 
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+06/12/2025 14:40:38 - WARNING - bitsandbytes.cextension - Could not find the bitsandbytes CUDA binary at PosixPath('/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cuda118.so')
+06/12/2025 14:40:38 - ERROR - bitsandbytes.cextension - Could not load bitsandbytes native library: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+06/12/2025 14:40:38 - WARNING - bitsandbytes.cextension - 
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+06/12/2025 14:40:38 - WARNING - bitsandbytes.cextension - Could not find the bitsandbytes CUDA binary at PosixPath('/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cuda118.so')
+06/12/2025 14:40:38 - ERROR - bitsandbytes.cextension - Could not load bitsandbytes native library: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+Traceback (most recent call last):
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 85, in <module>
+    lib = get_native_library()
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/cextension.py", line 72, in get_native_library
+    dll = ct.cdll.LoadLibrary(str(binary_path))
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 452, in LoadLibrary
+    return self._dlltype(name)
+  File "/home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/ctypes/__init__.py", line 374, in __init__
+    self._handle = _dlopen(self._name, mode)
+OSError: /home/share/huadjyin/home/xiaodefu/.conda/envs/genomix/lib/python3.10/site-packages/bitsandbytes-0.45.0-py3.10-linux-aarch64.egg/bitsandbytes/libbitsandbytes_cpu.so: cannot open shared object file: No such file or directory
+06/12/2025 14:40:38 - WARNING - bitsandbytes.cextension - 
+CUDA Setup failed despite CUDA being available. Please run the following command to get more information:
+
+python -m bitsandbytes
+
+Inspect the output of the command and see if you can locate CUDA libraries. You might need to add them
+to your LD_LIBRARY_PATH. If you suspect a bug, please take the information from python -m bitsandbytes
+and open an issue at: https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+06/12/2025 14:40:39 - INFO - __main__ - length of state_dict of GenomixPeftCLNSIGTwo: 3598
+06/12/2025 14:40:40 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+06/12/2025 14:40:40 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+06/12/2025 14:40:40 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+06/12/2025 14:40:40 - INFO - downstream.finetune_tools.Model_from_Genomix - The lenghth of state_dict of the currently loading model is:3598
+06/12/2025 14:40:41 - INFO - __main__ - finetuning model size: 120.1M parameters
+06/12/2025 14:41:15 - INFO - __main__ - accuracy: 0.9475 , auc: 0.906725860639644 , f1:0.9430690246564359 ,mcc:  0.5295548243659328, recall_score:0.9475
+06/12/2025 14:41:33 - INFO - __main__ - accuracy: 0.9408333333333333 , auc: 0.9320894782835882 , f1:0.9346892414073623 ,mcc:  0.5558723416559126, recall_score:0.9408333333333333
+06/12/2025 14:41:51 - INFO - __main__ - accuracy: 0.94 , auc: 0.9073539839341046 , f1:0.9332799999999999 ,mcc:  0.5067127169602593, recall_score:0.94
+06/12/2025 14:42:09 - INFO - __main__ - accuracy: 0.9475 , auc: 0.9249794635522697 , f1:0.9421190847145833 ,mcc:  0.6135426806134885, recall_score:0.9475
+06/12/2025 14:42:26 - INFO - __main__ - accuracy: 0.94 , auc: 0.8667519525989766 , f1:0.9329066666666667 ,mcc:  0.5089512141698532, recall_score:0.94
+06/12/2025 14:42:44 - INFO - __main__ - accuracy: 0.9433333333333334 , auc: 0.8556494282300735 , f1:0.9375496866951142 ,mcc:  0.4918732626327302, recall_score:0.9433333333333334
+06/12/2025 14:43:02 - INFO - __main__ - accuracy: 0.9341666666666667 , auc: 0.8893832191492742 , f1:0.9254224001444842 ,mcc:  0.4665371937884153, recall_score:0.9341666666666667
+06/12/2025 14:43:20 - INFO - __main__ - accuracy: 0.9383333333333334 , auc: 0.873729851388475 , f1:0.9327928185408438 ,mcc:  0.43341441747692183, recall_score:0.9383333333333334
+06/12/2025 14:43:38 - INFO - __main__ - accuracy: 0.9408333333333333 , auc: 0.8692538933656214 , f1:0.9337330890566858 ,mcc:  0.469978982261487, recall_score:0.9408333333333333
+06/12/2025 14:43:55 - INFO - __main__ - accuracy: 0.9558333333333333 , auc: 0.91430653051312 , f1:0.9505682666181076 ,mcc:  0.5676356119620511, recall_score:0.9558333333333333
+06/12/2025 14:44:13 - INFO - __main__ - accuracy: 0.9275 , auc: 0.871151165872887 , f1:0.9195763371756505 ,mcc:  0.4760474531963218, recall_score:0.9275
+06/12/2025 14:44:31 - INFO - __main__ - accuracy: 0.9391666666666667 , auc: 0.8761036625245258 , f1:0.9310321010909662 ,mcc:  0.45885143016253804, recall_score:0.9391666666666667
+06/12/2025 14:44:49 - INFO - __main__ - accuracy: 0.9475 , auc: 0.8971704699157904 , f1:0.9426398327909145 ,mcc:  0.524991316671514, recall_score:0.9475
+06/12/2025 14:45:07 - INFO - __main__ - accuracy: 0.9366666666666666 , auc: 0.8681547537133368 , f1:0.9314375320020482 ,mcc:  0.5244450662184266, recall_score:0.9366666666666666
+06/12/2025 14:45:25 - INFO - __main__ - accuracy: 0.9416666666666667 , auc: 0.8922856280193238 , f1:0.9335653593202439 ,mcc:  0.5256136356543271, recall_score:0.9416666666666667
+06/12/2025 14:45:42 - INFO - __main__ - accuracy: 0.9441666666666667 , auc: 0.897462410973358 , f1:0.9378493064672029 ,mcc:  0.4996170645168308, recall_score:0.9441666666666667
+06/12/2025 14:46:00 - INFO - __main__ - accuracy: 0.9458333333333333 , auc: 0.9013946338454071 , f1:0.9409109995358762 ,mcc:  0.5479123678494681, recall_score:0.9458333333333333
+06/12/2025 14:46:18 - INFO - __main__ - accuracy: 0.9475 , auc: 0.9020871415145976 , f1:0.9408397708616235 ,mcc:  0.5367368209965825, recall_score:0.9475
+06/12/2025 14:46:36 - INFO - __main__ - accuracy: 0.9441666666666667 , auc: 0.902384484488852 , f1:0.9411488536826182 ,mcc:  0.5188480702539551, recall_score:0.9441666666666667
+06/12/2025 14:46:53 - INFO - __main__ - accuracy: 0.9475 , auc: 0.9131528591271576 , f1:0.9437170126415132 ,mcc:  0.5894782273994226, recall_score:0.9475
+06/12/2025 14:47:11 - INFO - __main__ - accuracy: 0.9408333333333333 , auc: 0.8977918719988468 , f1:0.937680981345603 ,mcc:  0.5807844971606225, recall_score:0.9408333333333333
+06/12/2025 14:47:29 - INFO - __main__ - accuracy: 0.9366666666666666 , auc: 0.842081273100209 , f1:0.9265992863576528 ,mcc:  0.4405295350225256, recall_score:0.9366666666666666
+06/12/2025 14:47:47 - INFO - __main__ - accuracy: 0.945 , auc: 0.9124099409050432 , f1:0.9397287632042253 ,mcc:  0.4674246557981942, recall_score:0.945
+06/12/2025 14:48:04 - INFO - __main__ - accuracy: 0.9433333333333334 , auc: 0.881528954949689 , f1:0.9394548148148149 ,mcc:  0.5235651236258226, recall_score:0.9433333333333334
+06/12/2025 14:48:22 - INFO - __main__ - accuracy: 0.945 , auc: 0.8910387960519888 , f1:0.9394461940498524 ,mcc:  0.3465233926142432, recall_score:0.945
+06/12/2025 14:48:40 - INFO - __main__ - accuracy: 0.9475 , auc: 0.9000163505559189 , f1:0.9409421564915251 ,mcc:  0.5429124145341147, recall_score:0.9475
+06/12/2025 14:48:58 - INFO - __main__ - accuracy: 0.9433333333333334 , auc: 0.9222161913907562 , f1:0.9381757289204097 ,mcc:  0.5098184024347262, recall_score:0.9433333333333334
+06/12/2025 14:49:15 - INFO - __main__ - accuracy: 0.9433333333333334 , auc: 0.878014272288833 , f1:0.9348428731762065 ,mcc:  0.48610016987639904, recall_score:0.9433333333333334
+06/12/2025 14:49:33 - INFO - __main__ - accuracy: 0.9425 , auc: 0.890228350718814 , f1:0.9363679576341479 ,mcc:  0.5594573908443736, recall_score:0.9425
+06/12/2025 14:49:51 - INFO - __main__ - accuracy: 0.9458333333333333 , auc: 0.873682525610717 , f1:0.9409585906534329 ,mcc:  0.4443301802495551, recall_score:0.9458333333333333
+06/12/2025 14:50:09 - INFO - __main__ - accuracy: 0.9458333333333333 , auc: 0.8968819538914765 , f1:0.938187968484326 ,mcc:  0.5857397934468415, recall_score:0.9458333333333333
+06/12/2025 14:50:27 - INFO - __main__ - accuracy: 0.9366666666666666 , auc: 0.8802083333333333 , f1:0.9298669957493488 ,mcc:  0.4961074004272748, recall_score:0.9366666666666666
+06/12/2025 14:50:44 - INFO - __main__ - accuracy: 0.9533333333333334 , auc: 0.8818779775183869 , f1:0.9489612450724415 ,mcc:  0.436813440284158, recall_score:0.9533333333333334
+06/12/2025 14:51:02 - INFO - __main__ - accuracy: 0.9341666666666667 , auc: 0.9058332079546159 , f1:0.9261158586808765 ,mcc:  0.5030008989805522, recall_score:0.9341666666666667
+06/12/2025 14:51:20 - INFO - __main__ - accuracy: 0.945 , auc: 0.8818263205013429 , f1:0.940209228824273 ,mcc:  0.5104169368479211, recall_score:0.945
+06/12/2025 14:51:38 - INFO - __main__ - accuracy: 0.9391666666666667 , auc: 0.9131683035391559 , f1:0.9309033603139564 ,mcc:  0.45131067785881446, recall_score:0.9391666666666667
+06/12/2025 14:51:56 - INFO - __main__ - accuracy: 0.9533333333333334 , auc: 0.9206207861595217 , f1:0.9518163908589442 ,mcc:  0.5880215897518317, recall_score:0.9533333333333334
+06/12/2025 14:52:13 - INFO - __main__ - accuracy: 0.9433333333333334 , auc: 0.8844482246170239 , f1:0.9364786267457684 ,mcc:  0.5518149629770057, recall_score:0.9433333333333334
+06/12/2025 14:52:31 - INFO - __main__ - accuracy: 0.9408333333333333 , auc: 0.9134316525374102 , f1:0.9342708701856579 ,mcc:  0.5529930940498899, recall_score:0.9408333333333333
+06/12/2025 14:52:49 - INFO - __main__ - accuracy: 0.9341666666666667 , auc: 0.8573614817140167 , f1:0.9279514007056613 ,mcc:  0.46090011185663193, recall_score:0.9341666666666667
+06/12/2025 14:53:07 - INFO - __main__ - accuracy: 0.9483333333333334 , auc: 0.9050892857142857 , f1:0.9436173062314203 ,mcc:  0.5221353085922112, recall_score:0.9483333333333334
+06/12/2025 14:53:25 - INFO - __main__ - accuracy: 0.945 , auc: 0.8839247439866635 , f1:0.9385898576512455 ,mcc:  0.5584669327014692, recall_score:0.945
+06/12/2025 14:53:43 - INFO - __main__ - accuracy: 0.935 , auc: 0.8748332286925129 , f1:0.9235902570115003 ,mcc:  0.4223182305072222, recall_score:0.935
+06/12/2025 14:54:00 - INFO - __main__ - accuracy: 0.9425 , auc: 0.8855121434021344 , f1:0.9351558786804689 ,mcc:  0.5110709779337725, recall_score:0.9425
+06/12/2025 14:54:18 - INFO - __main__ - accuracy: 0.945 , auc: 0.9080747926554961 , f1:0.9399393613036148 ,mcc:  0.5499294207920125, recall_score:0.945
+06/12/2025 14:54:36 - INFO - __main__ - accuracy: 0.9366666666666666 , auc: 0.9025070179017203 , f1:0.9342881299319443 ,mcc:  0.5262963483083614, recall_score:0.9366666666666666
+06/12/2025 14:54:54 - INFO - __main__ - accuracy: 0.9383333333333334 , auc: 0.876036036036036 , f1:0.9311170212765958 ,mcc:  0.4723565767807275, recall_score:0.9383333333333334
+06/12/2025 14:55:12 - INFO - __main__ - accuracy: 0.9466666666666667 , auc: 0.8945614904177717 , f1:0.9430020189984445 ,mcc:  0.5844121474694366, recall_score:0.9466666666666667
+06/12/2025 14:55:29 - INFO - __main__ - accuracy: 0.9475 , auc: 0.9327585487036032 , f1:0.9429263705176235 ,mcc:  0.5494572542731913, recall_score:0.9475
+06/12/2025 14:55:47 - INFO - __main__ - accuracy: 0.9483333333333334 , auc: 0.9139210654088923 , f1:0.9446858215050608 ,mcc:  0.5884285030771127, recall_score:0.9483333333333334
+06/12/2025 14:56:05 - INFO - __main__ - accuracy: 0.9466666666666667 , auc: 0.9039514639936692 , f1:0.9408603390612386 ,mcc:  0.52559585199226, recall_score:0.9466666666666667
+06/12/2025 14:56:23 - INFO - __main__ - accuracy: 0.9483333333333334 , auc: 0.9064310208388288 , f1:0.94396670606777 ,mcc:  0.5531706568747705, recall_score:0.9483333333333334
+06/12/2025 14:56:41 - INFO - __main__ - accuracy: 0.9408333333333333 , auc: 0.8751250011261362 , f1:0.9346892414073623 ,mcc:  0.5558723416559126, recall_score:0.9408333333333333
+06/12/2025 14:56:58 - INFO - __main__ - accuracy: 0.9441666666666667 , auc: 0.8788418167659461 , f1:0.9386635959310489 ,mcc:  0.5293343834825762, recall_score:0.9441666666666667
+06/12/2025 14:57:16 - INFO - __main__ - accuracy: 0.9333333333333333 , auc: 0.8710264348654441 , f1:0.9250370370370369 ,mcc:  0.4522990251052067, recall_score:0.9333333333333333
+06/12/2025 14:57:34 - INFO - __main__ - accuracy: 0.9483333333333334 , auc: 0.9059185591391187 , f1:0.9444755555555556 ,mcc:  0.5681694030728824, recall_score:0.9483333333333334
+06/12/2025 14:57:52 - INFO - __main__ - accuracy: 0.95 , auc: 0.9208949789825572 , f1:0.9437334947183098 ,mcc:  0.5278352830099352, recall_score:0.95
+06/12/2025 14:58:10 - INFO - __main__ - accuracy: 0.9466666666666667 , auc: 0.905576365075178 , f1:0.941739126818781 ,mcc:  0.5339201186777726, recall_score:0.9466666666666667
+06/12/2025 14:58:28 - INFO - __main__ - accuracy: 0.9433333333333334 , auc: 0.9118666651610791 , f1:0.9375802552806958 ,mcc:  0.4604655141889991, recall_score:0.9433333333333334
+06/12/2025 14:58:46 - INFO - __main__ - accuracy: 0.9333333333333333 , auc: 0.8800779813768159 , f1:0.9253635804097424 ,mcc:  0.5163355777448256, recall_score:0.9333333333333333
+06/12/2025 14:59:03 - INFO - __main__ - accuracy: 0.9483333333333334 , auc: 0.8962761608894702 , f1:0.9452516111339642 ,mcc:  0.5808941279246079, recall_score:0.9483333333333334
+06/12/2025 14:59:21 - INFO - __main__ - accuracy: 0.95 , auc: 0.8361948601596928 , f1:0.9455772113943027 ,mcc:  0.5507568662373397, recall_score:0.95
+06/12/2025 14:59:39 - INFO - __main__ - accuracy: 0.9475 , auc: 0.8729848912021976 , f1:0.9417398491141815 ,mcc:  0.543884058605674, recall_score:0.9475
+06/12/2025 14:59:57 - INFO - __main__ - accuracy: 0.9541666666666667 , auc: 0.8734567901234567 , f1:0.9495611066839128 ,mcc:  0.4844560795574134, recall_score:0.9541666666666667
+06/12/2025 15:00:15 - INFO - __main__ - accuracy: 0.9391666666666667 , auc: 0.8947273160276257 , f1:0.93231185516782 ,mcc:  0.5095616564253198, recall_score:0.9391666666666667
+06/12/2025 15:00:32 - INFO - __main__ - accuracy: 0.9491666666666667 , auc: 0.9401695127552085 , f1:0.9447382317710323 ,mcc:  0.5643996624934657, recall_score:0.9491666666666667
+06/12/2025 15:00:50 - INFO - __main__ - accuracy: 0.9441666666666667 , auc: 0.8463938022761552 , f1:0.9353380055482552 ,mcc:  0.42824817984554153, recall_score:0.9441666666666667
+06/12/2025 15:01:08 - INFO - __main__ - accuracy: 0.9416666666666667 , auc: 0.9069480348193089 , f1:0.9384462602235125 ,mcc:  0.5129085281542322, recall_score:0.9416666666666667
+06/12/2025 15:01:26 - INFO - __main__ - accuracy: 0.9516666666666667 , auc: 0.9144221762209296 , f1:0.9493997050147494 ,mcc:  0.5635054021338282, recall_score:0.9516666666666667
+06/12/2025 15:01:44 - INFO - __main__ - accuracy: 0.9383333333333334 , auc: 0.8929649758454107 , f1:0.9317126011243658 ,mcc:  0.510201360666686, recall_score:0.9383333333333334
+06/12/2025 15:02:02 - INFO - __main__ - accuracy: 0.9516666666666667 , auc: 0.9237404201999009 , f1:0.9462533333333333 ,mcc:  0.6092787263211157, recall_score:0.9516666666666667
+06/12/2025 15:02:19 - INFO - __main__ - accuracy: 0.9458333333333333 , auc: 0.8873314558798431 , f1:0.9405302295094484 ,mcc:  0.5177366989723211, recall_score:0.9458333333333333
+06/12/2025 15:02:37 - INFO - __main__ - accuracy: 0.9458333333333333 , auc: 0.9145905144203499 , f1:0.9425126793587686 ,mcc:  0.5285794774937651, recall_score:0.9458333333333333
+06/12/2025 15:02:55 - INFO - __main__ - accuracy: 0.9425 , auc: 0.8540437879187549 , f1:0.9369559586712253 ,mcc:  0.49332083363201296, recall_score:0.9425
+06/12/2025 15:03:13 - INFO - __main__ - accuracy: 0.9483333333333334 , auc: 0.9025059351094699 , f1:0.9435597791056942 ,mcc:  0.5491913412355923, recall_score:0.9483333333333334
+06/12/2025 15:03:31 - INFO - __main__ - accuracy: 0.9475 , auc: 0.8935508554387067 , f1:0.9417420445499239 ,mcc:  0.5688288530859403, recall_score:0.9475
+06/12/2025 15:03:48 - INFO - __main__ - accuracy: 0.9383333333333334 , auc: 0.8933998100664767 , f1:0.9306262199947243 ,mcc:  0.5580353838645776, recall_score:0.9383333333333334
+06/12/2025 15:04:06 - INFO - __main__ - accuracy: 0.9525 , auc: 0.8965480457415941 , f1:0.9482359922014071 ,mcc:  0.583642396813979, recall_score:0.9525
+06/12/2025 15:04:24 - INFO - __main__ - accuracy: 0.94 , auc: 0.9171287198203256 , f1:0.9342056699093982 ,mcc:  0.5650486830197549, recall_score:0.94
+06/12/2025 15:04:42 - INFO - __main__ - accuracy: 0.9541666666666667 , auc: 0.9267968750000001 , f1:0.9501757828468644 ,mcc:  0.5804280555989881, recall_score:0.9541666666666667
+06/12/2025 15:05:00 - INFO - __main__ - accuracy: 0.9441666666666667 , auc: 0.9166294642857143 , f1:0.9367794871794873 ,mcc:  0.45719696649466446, recall_score:0.9441666666666667
+06/12/2025 15:05:17 - INFO - __main__ - accuracy: 0.9425 , auc: 0.8897497497497499 , f1:0.9369143915157766 ,mcc:  0.5205645415649465, recall_score:0.9425
+06/12/2025 15:05:35 - INFO - __main__ - accuracy: 0.9458333333333333 , auc: 0.8959272727272728 , f1:0.9380801126265665 ,mcc:  0.5808682292859365, recall_score:0.9458333333333333
+06/12/2025 15:05:53 - INFO - __main__ - accuracy: 0.9391666666666667 , auc: 0.9177708978328173 , f1:0.9327725890269896 ,mcc:  0.5133555533129753, recall_score:0.9391666666666667
+06/12/2025 15:06:11 - INFO - __main__ - accuracy: 0.9483333333333334 , auc: 0.9236714512025347 , f1:0.9445242811032863 ,mcc:  0.495820579393659, recall_score:0.9483333333333334
+06/12/2025 15:06:29 - INFO - __main__ - accuracy: 0.9416666666666667 , auc: 0.9063443538647342 , f1:0.9349631668420625 ,mcc:  0.5350827022452906, recall_score:0.9416666666666667
+06/12/2025 15:06:47 - INFO - __main__ - accuracy: 0.9433333333333334 , auc: 0.9029567927359471 , f1:0.937506832733903 ,mcc:  0.5450175396357979, recall_score:0.9433333333333334
+06/12/2025 15:07:04 - INFO - __main__ - accuracy: 0.9475 , auc: 0.885985985985986 , f1:0.9402332004365548 ,mcc:  0.548748499877758, recall_score:0.9475
+06/12/2025 15:07:22 - INFO - __main__ - accuracy: 0.945 , auc: 0.896352520338093 , f1:0.9377406779026685 ,mcc:  0.532620371665863, recall_score:0.945
+06/12/2025 15:07:40 - INFO - __main__ - accuracy: 0.9425 , auc: 0.8788979715410233 , f1:0.9375623003880283 ,mcc:  0.5684365168642026, recall_score:0.9425
+06/12/2025 15:07:58 - INFO - __main__ - accuracy: 0.9425 , auc: 0.909863029510215 , f1:0.9350044838174951 ,mcc:  0.5260198392841177, recall_score:0.9425
+06/12/2025 15:08:16 - INFO - __main__ - accuracy: 0.9491666666666667 , auc: 0.9017063598938094 , f1:0.9441289843619035 ,mcc:  0.5961401176572234, recall_score:0.9491666666666667
+06/12/2025 15:08:34 - INFO - __main__ - accuracy: 0.945 , auc: 0.8883482827480443 , f1:0.9386184344290072 ,mcc:  0.48156662648245946, recall_score:0.945
+06/12/2025 15:08:51 - INFO - __main__ - accuracy: 0.9391666666666667 , auc: 0.8772363636363636 , f1:0.9344040151222981 ,mcc:  0.5505769874862556, recall_score:0.9391666666666667
+06/12/2025 15:09:09 - INFO - __main__ - accuracy: 0.9433333333333334 , auc: 0.907011145112298 , f1:0.9348333333333333 ,mcc:  0.43102523888097244, recall_score:0.9433333333333334
+06/12/2025 15:09:27 - INFO - __main__ - accuracy: 0.94 , auc: 0.8983883883883884 , f1:0.9348473496909535 ,mcc:  0.5052670113632336, recall_score:0.94
+06/12/2025 15:09:45 - INFO - __main__ - accuracy: 0.9541666666666667 , auc: 0.9112613278171787 , f1:0.9496034099742485 ,mcc:  0.5278155161003385, recall_score:0.9541666666666667
+06/12/2025 15:10:03 - INFO - __main__ - accuracy: 0.9475 , auc: 0.9241129823413996 , f1:0.9434457698638689 ,mcc:  0.564433420961966, recall_score:0.9475
+06/12/2025 15:10:20 - INFO - __main__ - accuracy: 0.9458333333333333 , auc: 0.8484283021045746 , f1:0.9400596583389326 ,mcc:  0.5648436602566602, recall_score:0.9458333333333333
+06/12/2025 15:10:38 - INFO - __main__ - accuracy: 0.9441666666666667 , auc: 0.9183083083083083 , f1:0.9395756433414487 ,mcc:  0.5429541966123483, recall_score:0.9441666666666667
+06/12/2025 15:10:56 - INFO - __main__ - accuracy: 0.94 , auc: 0.8905943427076521 , f1:0.9342349065891993 ,mcc:  0.48809860529055366, recall_score:0.94
+06/12/2025 15:11:14 - INFO - __main__ - accuracy: 0.95 , auc: 0.871242200794101 , f1:0.944292127625461 ,mcc:  0.5385363308462536, recall_score:0.95
+06/12/2025 15:11:32 - INFO - __main__ - accuracy: 0.9408333333333333 , auc: 0.8833827093994076 , f1:0.9340711348777037 ,mcc:  0.5181261746718996, recall_score:0.9408333333333333
+06/12/2025 15:11:50 - INFO - __main__ - accuracy: 0.95 , auc: 0.8569428548070634 , f1:0.9451957554909992 ,mcc:  0.577530353002585, recall_score:0.95
+06/12/2025 15:12:07 - INFO - __main__ - accuracy: 0.9416666666666667 , auc: 0.9070691414220687 , f1:0.9367955573837927 ,mcc:  0.530991142310075, recall_score:0.9416666666666667
+06/12/2025 15:12:25 - INFO - __main__ - accuracy: 0.9533333333333334 , auc: 0.9341825673328946 , f1:0.9492684365781711 ,mcc:  0.5876183188108525, recall_score:0.9533333333333334
+06/12/2025 15:12:43 - INFO - __main__ - accuracy: 0.9391666666666667 , auc: 0.9071801635452387 , f1:0.93516351668709 ,mcc:  0.4838019950304193, recall_score:0.9391666666666667
+06/12/2025 15:13:01 - INFO - __main__ - accuracy: 0.94 , auc: 0.880733017121937 , f1:0.9333687943262411 ,mcc:  0.4854218776381198, recall_score:0.94
+06/12/2025 15:13:19 - INFO - __main__ - accuracy: 0.9416666666666667 , auc: 0.855679449673337 , f1:0.9346103510618204 ,mcc:  0.537441974425153, recall_score:0.9416666666666667
+06/12/2025 15:13:36 - INFO - __main__ - accuracy: 0.945 , auc: 0.9022033432742113 , f1:0.9425780849974399 ,mcc:  0.5809110514065353, recall_score:0.945
+06/12/2025 15:13:54 - INFO - __main__ - accuracy: 0.9391666666666667 , auc: 0.844608620169082 , f1:0.9294045254700992 ,mcc:  0.49466198443559145, recall_score:0.9391666666666667
+06/12/2025 15:14:12 - INFO - __main__ - accuracy: 0.9358333333333333 , auc: 0.9084595900589769 , f1:0.9314467955127541 ,mcc:  0.5172455429296914, recall_score:0.9358333333333333
+06/12/2025 15:14:30 - INFO - __main__ - accuracy: 0.9583333333333334 , auc: 0.9087481146304676 , f1:0.9547659130992465 ,mcc:  0.6113131920976805, recall_score:0.9583333333333334
+06/12/2025 15:14:48 - INFO - __main__ - accuracy: 0.9516666666666667 , auc: 0.9189595423990647 , f1:0.9447696542140986 ,mcc:  0.5671271783655405, recall_score:0.9516666666666667
+06/12/2025 15:15:05 - INFO - __main__ - accuracy: 0.9383333333333334 , auc: 0.9286323727740622 , f1:0.9319774600337604 ,mcc:  0.5269618677968654, recall_score:0.9383333333333334
+06/12/2025 15:15:23 - INFO - __main__ - accuracy: 0.9441666666666667 , auc: 0.8948626045400239 , f1:0.9376932101765361 ,mcc:  0.5416907208871512, recall_score:0.9441666666666667
+06/12/2025 15:15:41 - INFO - __main__ - accuracy: 0.9425 , auc: 0.8947751843109829 , f1:0.9362835137912657 ,mcc:  0.530482748898003, recall_score:0.9425
+06/12/2025 15:15:59 - INFO - __main__ - accuracy: 0.9466666666666667 , auc: 0.8886354927049939 , f1:0.9406225147401618 ,mcc:  0.5829897340316227, recall_score:0.9466666666666667
+06/12/2025 15:16:17 - INFO - __main__ - accuracy: 0.9491666666666667 , auc: 0.9152218045477946 , f1:0.9440579160012915 ,mcc:  0.5913075501597447, recall_score:0.9491666666666667
+06/12/2025 15:16:35 - INFO - __main__ - accuracy: 0.945 , auc: 0.8704464285714286 , f1:0.9421394799054373 ,mcc:  0.5164098920646596, recall_score:0.945
+06/12/2025 15:16:52 - INFO - __main__ - accuracy: 0.9341666666666667 , auc: 0.8978794886338844 , f1:0.9296390199668889 ,mcc:  0.4184714683478409, recall_score:0.9341666666666667
+06/12/2025 15:17:10 - INFO - __main__ - accuracy: 0.9416666666666667 , auc: 0.905902920608803 , f1:0.9345498611032371 ,mcc:  0.42271519179563805, recall_score:0.9416666666666667
+06/12/2025 15:17:28 - INFO - __main__ - accuracy: 0.9508333333333333 , auc: 0.9093326299129518 , f1:0.9456877752994421 ,mcc:  0.5668311393439136, recall_score:0.9508333333333333
+06/12/2025 15:17:46 - INFO - __main__ - accuracy: 0.9525 , auc: 0.9164653125824321 , f1:0.9479201397718818 ,mcc:  0.5857222384746377, recall_score:0.9525
+06/12/2025 15:18:04 - INFO - __main__ - accuracy: 0.9533333333333334 , auc: 0.9092112666732863 , f1:0.9483389450056118 ,mcc:  0.5690113216248681, recall_score:0.9533333333333334
+06/12/2025 15:18:22 - INFO - __main__ - accuracy: 0.9466666666666667 , auc: 0.9244431643625192 , f1:0.9412232345365779 ,mcc:  0.5233834011742248, recall_score:0.9466666666666667
+06/12/2025 15:18:40 - INFO - __main__ - accuracy: 0.9425 , auc: 0.8757965098125383 , f1:0.9356454791820645 ,mcc:  0.4259407272869331, recall_score:0.9425
+06/12/2025 15:18:58 - INFO - __main__ - accuracy: 0.9566666666666667 , auc: 0.8723643115185884 , f1:0.9530865272938442 ,mcc:  0.48605895405961946, recall_score:0.9566666666666667
+06/12/2025 15:19:15 - INFO - __main__ - accuracy: 0.9383333333333334 , auc: 0.8659107104129877 , f1:0.9318219413914844 ,mcc:  0.4612029988867564, recall_score:0.9383333333333334
+06/12/2025 15:19:33 - INFO - __main__ - accuracy: 0.9425 , auc: 0.8837578392520488 , f1:0.9363710219290208 ,mcc:  0.5361556172419739, recall_score:0.9425
+06/12/2025 15:19:51 - INFO - __main__ - accuracy: 0.9491666666666667 , auc: 0.8764224309952432 , f1:0.944112207058864 ,mcc:  0.5428466483272983, recall_score:0.9491666666666667
+06/12/2025 15:20:09 - INFO - __main__ - accuracy: 0.9291666666666667 , auc: 0.8921427568781582 , f1:0.921121840510649 ,mcc:  0.47198284712532385, recall_score:0.9291666666666667
+06/12/2025 15:20:27 - INFO - __main__ - accuracy: 0.9366666666666666 , auc: 0.8705440900562851 , f1:0.931064467766117 ,mcc:  0.4254899520059508, recall_score:0.9366666666666666
+06/12/2025 15:20:44 - INFO - __main__ - accuracy: 0.9475 , auc: 0.8684714087284242 , f1:0.9422237493128093 ,mcc:  0.5770074884871995, recall_score:0.9475
+06/12/2025 15:21:02 - INFO - __main__ - accuracy: 0.93 , auc: 0.8777188471016822 , f1:0.9215827623870518 ,mcc:  0.46478450109559166, recall_score:0.93
+06/12/2025 15:21:20 - INFO - __main__ - accuracy: 0.9541666666666667 , auc: 0.8923881254305039 , f1:0.9501117427445986 ,mcc:  0.5745537797887159, recall_score:0.9541666666666667
+06/12/2025 15:21:38 - INFO - __main__ - accuracy: 0.9375 , auc: 0.8941100298226338 , f1:0.9296352932181361 ,mcc:  0.47159731778985414, recall_score:0.9375
+06/12/2025 15:21:56 - INFO - __main__ - accuracy: 0.9383333333333334 , auc: 0.910154381387258 , f1:0.9336111111111111 ,mcc:  0.5657720321093739, recall_score:0.9383333333333334
+06/12/2025 15:22:14 - INFO - __main__ - accuracy: 0.9425 , auc: 0.9105108255383628 , f1:0.9375612024387264 ,mcc:  0.5414977016680956, recall_score:0.9425
+06/12/2025 15:22:31 - INFO - __main__ - accuracy: 0.9458333333333333 , auc: 0.9097949981211639 , f1:0.9419294134250052 ,mcc:  0.5429957533970939, recall_score:0.9458333333333333
+06/12/2025 15:22:49 - INFO - __main__ - accuracy: 0.9383333333333334 , auc: 0.8882148965800861 , f1:0.9318031105440064 ,mcc:  0.5159334266236053, recall_score:0.9383333333333334
+06/12/2025 15:23:07 - INFO - __main__ - accuracy: 0.9358333333333333 , auc: 0.8727783457776953 , f1:0.9308065468292989 ,mcc:  0.4573898740686769, recall_score:0.9358333333333333
+06/12/2025 15:23:25 - INFO - __main__ - accuracy: 0.9466666666666667 , auc: 0.8775688293555565 , f1:0.9419490254872566 ,mcc:  0.5194401376794924, recall_score:0.9466666666666667
+06/12/2025 15:23:43 - INFO - __main__ - accuracy: 0.9325 , auc: 0.8934863680122627 , f1:0.9240717034477344 ,mcc:  0.45618745519350307, recall_score:0.9325
+06/12/2025 15:24:00 - INFO - __main__ - accuracy: 0.96 , auc: 0.9333442592245739 , f1:0.9571460638127305 ,mcc:  0.6237610628367869, recall_score:0.96
+06/12/2025 15:24:18 - INFO - __main__ - accuracy: 0.9458333333333333 , auc: 0.8756295101757674 , f1:0.9402084604433598 ,mcc:  0.5959464451075565, recall_score:0.9458333333333333
+06/12/2025 15:24:36 - INFO - __main__ - accuracy: 0.9516666666666667 , auc: 0.8660714285714286 , f1:0.9459653755868545 ,mcc:  0.5421350710550435, recall_score:0.9516666666666667
+06/12/2025 15:24:54 - INFO - __main__ - accuracy: 0.9425 , auc: 0.8755751979692351 , f1:0.9349293621272818 ,mcc:  0.49799385774131644, recall_score:0.9425
+06/12/2025 15:25:12 - INFO - __main__ - accuracy: 0.945 , auc: 0.8630583210190809 , f1:0.9397606965747897 ,mcc:  0.5056280931672438, recall_score:0.945
+06/12/2025 15:25:30 - INFO - __main__ - accuracy: 0.9483333333333334 , auc: 0.9228369475107989 , f1:0.9437631184407795 ,mcc:  0.535098501958416, recall_score:0.9483333333333334
+06/12/2025 15:25:47 - INFO - __main__ - accuracy: 0.9475 , auc: 0.8914005431728789 , f1:0.9406003558810636 ,mcc:  0.4652755040602865, recall_score:0.9475
+06/12/2025 15:26:05 - INFO - __main__ - accuracy: 0.9308333333333333 , auc: 0.890757574483472 , f1:0.9230040663456396 ,mcc:  0.5088519011863277, recall_score:0.9308333333333333
+06/12/2025 15:26:23 - INFO - __main__ - accuracy: 0.9425 , auc: 0.9133868309527547 , f1:0.9357357536889589 ,mcc:  0.5209602206009066, recall_score:0.9425
+06/12/2025 15:26:41 - INFO - __main__ - accuracy: 0.935 , auc: 0.8598562047101449 , f1:0.927530385909727 ,mcc:  0.47779333369654436, recall_score:0.935
+06/12/2025 15:26:59 - INFO - __main__ - accuracy: 0.9566666666666667 , auc: 0.9125688888888889 , f1:0.952768354483394 ,mcc:  0.5770408158171642, recall_score:0.9566666666666667
+06/12/2025 15:27:16 - INFO - __main__ - accuracy: 0.9508333333333333 , auc: 0.883106177802369 , f1:0.94319693067933 ,mcc:  0.5123040700995953, recall_score:0.9508333333333333
+06/12/2025 15:27:34 - INFO - __main__ - accuracy: 0.95 , auc: 0.9110978717770496 , f1:0.946314791403287 ,mcc:  0.5533098864148657, recall_score:0.95
